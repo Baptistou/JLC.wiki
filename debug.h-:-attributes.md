@@ -43,7 +43,7 @@ Defines C++ attributes as preprocessor macro in order to be compatible accross c
 |--------------------|-------------------------------------------------------------------------------------------------|
 | FALLTHROUGH        | Specifies that the fall through from the previous case label is intentional and should not be diagnosed by the compiler. |
 
-### Example
+### Examples
 
 ```cpp
 NODISCARD NOTHROW PURE
