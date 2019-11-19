@@ -45,9 +45,12 @@ Defines C++ attributes as preprocessor macro in order to be compatible accross c
 
 ### Examples
 
+Use of attributes in function definition :
 ```cpp
+#include "JLC/debug.h"
+
 NODISCARD NOTHROW PURE
-constexpr int abs(int val){ return (val<0)? -val : val; }
+constexpr int abs(int val) noexcept { return (val<0)? -val : val; }
 ```
 
 ### See also
