@@ -15,7 +15,7 @@ None.
 
 ### Content
 
-| Name               | Description                                                                                     |
+| Page               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[attributes \| debug.h : attributes]] | Defines a set of C++ attributes as preprocessor macros in order to be compatible accross compilers and language versions. |
 | [[keywords \| debug.h : keywords]] | Defines a set of C++ keywords as preprocessor macros in order to be compatible with older language versions. |
