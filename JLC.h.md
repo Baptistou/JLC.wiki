@@ -1,11 +1,17 @@
+```cpp
+#include "JLC/JLC.h"
+```
+
 ### Description
 
-**Includes JLC and required standard librairies.**
+Includes JLC and required standard librairies.
 
-Including ```JLC.h``` in a .cpp file enables every features of JLC according to C++ language version and defines them into namespace *JLC*.
+```JLC.h``` enables every features of JLC according to C++ language version and defines them into namespace ```JLC```.
 You also have the possibility to include only a subset of JLC by including each file individually in which case you will need to include prerequired files in order to enable their features. Every JLC files define its own namespace.
 
-Note : ```<functional>```, ```<initializer_list>``` and ```<regex>``` are only enabled starting from C++11.
+### Requirements
+
+```<functional>```, ```<initializer_list>``` and ```<regex>``` features are only enabled starting from C++11.
 
 ### Implementation
 
@@ -55,7 +61,7 @@ namespace JLC {
 #endif //JLC_H
 ```
 
-### Example
+### Examples
 
 Enable every features of JLC :
 ```cpp
