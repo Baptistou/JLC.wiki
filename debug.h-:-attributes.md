@@ -5,7 +5,7 @@
 
 ### Description
 
-Defines C++ attributes as preprocessor macro in order to be compatible accross compilers and language versions.
+Defines a set of C++ attributes as preprocessor macros in order to be compatible accross compilers and language versions.
 
 ### Generic attributes
 
