@@ -5,8 +5,13 @@
 ### Description
 
 Executes pragma directives to enable a set of compiler diagnostics.
+These diagnostics cannot be overriden by compiler commmand line arguments.
 
-### Warnings enabled
+### Requirements
+
+The macro ```DEBUG``` must be defined to enable the diagnostics.
+
+### Enabled diagnostics
 
 ```
 -Wall
@@ -184,7 +189,7 @@ Executes pragma directives to enable a set of compiler diagnostics.
 -Wzero-as-null-pointer-constant
 ```
 
-### Warnings disabled
+### Disabled diagnostics
 
 ```
 -Weffc++
@@ -198,6 +203,18 @@ Executes pragma directives to enable a set of compiler diagnostics.
 -Wswitch-enum
 -Wtemplates
 -Wvirtual-inheritance
+```
+
+### Examples
+
+```cpp
+//debug diagnostics enabled
+g++ -c test.cpp -DDEBUG
+clang++ -c test.cpp -DDEBUG
+
+//debug diagnostics disabled --> command line arguments can be used
+g++ -c test.cpp -Wall -Wextra -Wno-parentheses
+clang++ -c test.cpp -Wall -Wextra -Wno-parentheses
 ```
 
 ### See also
