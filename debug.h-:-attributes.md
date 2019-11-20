@@ -47,7 +47,7 @@ Defines a set of C++ attributes as preprocessor macros in order to be compatible
 
 Use of attributes in function definition :
 ```cpp
-#include "JLC/debug.h"
+#include <JLC/debug.h>
 
 NODISCARD NOTHROW PURE
 constexpr int abs(int val) noexcept { return (val<0)? -val : val; }
