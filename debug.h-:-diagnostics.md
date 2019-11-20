@@ -112,7 +112,6 @@ The macro ```DEBUG``` must be defined to enable the diagnostics.
 -Wnull-dereference
 -Wopenmp-simd
 -Woverloaded-virtual
--Wpedantic
 -Wpessimizing-move
 -Wplacement-new=2
 -Wpmf-conversions
@@ -194,14 +193,17 @@ The macro ```DEBUG``` must be defined to enable the diagnostics.
 ```
 -Weffc++
 -Wfloat-equal
+-Wlong-long
 -Wmultiple-inheritance
 -Wnamespaces
 -Wold-style-cast
 -Woverlength-strings
 -Wparentheses
+-Wpedantic
 -Wsign-promo
 -Wswitch-enum
 -Wtemplates
+-Wvariadic-macros
 -Wvirtual-inheritance
 ```
 
