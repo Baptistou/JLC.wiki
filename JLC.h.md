@@ -31,13 +31,9 @@ You also have the possibility to include only a subset of JLC by including each 
 #include <iostream>
 #include <iterator>
 #include <stdexcept>
-#ifdef __cpp_lambdas
-#include <functional>
-#endif
-#ifdef __cpp_initializer_lists
-#include <initializer_list>
-#endif
 #if __cplusplus >= 201103L
+#include <functional>
+#include <initializer_list>
 #include <regex>
 #endif
 
@@ -82,9 +78,9 @@ OR enable only minimal requirement for [[String|string.h]] :
 #include <iostream>
 #include <iterator>
 #include <stdexcept>
-#include "JLC/debug.h"
-#include "JLC/functions.h"
-#include "JLC/string.h"
+#include <JLC/debug.h>
+#include <JLC/functions.h>
+#include <JLC/string.h>
 
 int main(){
     String str = "Hello Github !";
