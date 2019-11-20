@@ -1,5 +1,5 @@
 ```cpp
-#include "JLC/debug.h"
+#include <JLC/debug.h>
 ```
 
 ### Description
