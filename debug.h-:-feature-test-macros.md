@@ -1,7 +1,5 @@
 ```cpp
-#ifndef __cpp_feature
 #define __cpp_feature /* implementation defined */
-#endif
 ```
 
 ### Description
@@ -24,7 +22,6 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 | 2011          | __cpp_deleted_functions           | deleted functions                                                |
 | 2011          | __cpp_explicit_conversion         | explicit specifier on conversion operators                       |
 | 2011          | __cpp_generalized_initializers    | generalized initializers                                         |
-| 2011          | __cpp_impl_regex                  | regular expressions ```std::regex```                             |
 | 2011          | __cpp_implicit_moves              | implicit moves on function return                                |
 | 2011          | __cpp_inheriting_constructors     | inheriting constructors                                          |
 | 2011          | __cpp_initializer_lists           | initializer_lists                                                |
@@ -38,6 +35,7 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 | 2011          | __cpp_range_based_for             | range based for loop                                             |
 | 2011          | __cpp_raw_strings                 | raw string literals ```R"string"```                              |
 | 2011          | __cpp_ref_qualifiers              | member function reference qualifiers                             |
+| 2011          | __cpp_regex                       | regular expressions ```std::regex```                             |
 | 2011          | __cpp_rvalue_references           | rvalue references (&&)                                           |
 | 2011          | __cpp_static_assert               | function ```static_assert(bool)```                               |
 | 2011          | __cpp_strong_enums                | types ```enum class {}``` and ```enum struct {}```               |
@@ -93,13 +91,17 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 ### Examples
 
 ```cpp
+#include <JLC/debug.h>
+
 #ifdef __cpp_lambdas
 #include <functional>
 #endif
+
 #ifdef __cpp_initializer_lists
 #include <initializer_list>
 #endif
-#ifdef __cpp_impl_regex
+
+#ifdef __cpp_regex
 #include <regex>
 #endif
 ```
