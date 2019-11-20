@@ -4,7 +4,7 @@
 
 ### Description
 
-Utility for compiler diagnostic, feature test preprocessing, attributes and I/O manipulation.
+Utility for compiler diagnostics, feature tests, attributes, keywords and I/O manipulations.
 
 ```debug.h``` consists mainly of macro definitions and preprocessor directives that are used throughout all JLC files for cross-compiler and language compatibility purpose.
 It also provides compiler diagnostics and I/O utility functions for debugging purpose.
