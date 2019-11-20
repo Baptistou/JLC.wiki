@@ -1,5 +1,5 @@
 ```cpp
-#include "JLC/JLC.h"
+#include <JLC/JLC.h>
 ```
 
 ### Description
@@ -7,7 +7,7 @@
 Includes JLC and required standard librairies.
 
 ```JLC.h``` enables every features of JLC according to C++ language version and defines them into namespace ```JLC```.
-You also have the possibility to include only a subset of JLC by including each file individually in which case you will need to include prerequired files in order to enable their features. Every JLC files define its own namespace.
+You also have the possibility to include only a subset of JLC by including each file individually in which case you will need to include prerequired files in order to enable their features. Every JLC files define their own namespace and they can be safely included inside another namespace.
 
 ### Requirements
 
@@ -61,7 +61,7 @@ namespace JLC {
 
 Enable every features of JLC :
 ```cpp
-#include "JLC/JLC.h"
+#include <JLC/JLC.h>
 using namespace JLC;
 
 int main(){
