@@ -4,7 +4,7 @@ std::ios& enable(std::ios &ios) noexcept;
 
 ### Description
 
-Sets debug flag to ```debug::on``` in iostream.
+Sets debug flag to ```debug::on``` in iostream. Calls the function [[debug::flag \| debug.h : debug : flag]].
 
 ### Parameters
 
