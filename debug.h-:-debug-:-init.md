@@ -1,0 +1,65 @@
+```cpp
+std::ios& init(std::ios &ios) noexcept;
+```
+
+### Description
+
+Initializes iostream to its default state.
+
+```debug::init``` also permits to set debug flag according to the macro ```DEBUG``` which can be defined before include or as compiler command line argument ```-DDEBUG=value```. If no value is set, the macro ```DEBUG``` expands to value ```1```.
+
+The following elements are initialized :
+
+| Element            | Value                                                                                           |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| [[debug::flag \| debug.h : debug : flag]] | if macro ```DEBUG``` is defined then ```debug::level<DEBUG>``` else ```debug::off``` |
+| ios.exceptions     | disabled with ```debug::noexcept_on_fail```                                                     |
+| ios.fill           | whitespace character ```' '```                                                                  |
+| ios.flags          | ```std::ios::skipws \| std::ios::dec```                                                         |
+| ios.precision      | ```6```                                                                                         |
+
+### Parameters
+
+* ```ios``` --> reference to an iostream object.
+
+### Return value
+
+Returns a reference to ```ios``` passed in argument.
+
+### Exceptions
+
+Never throws exception.
+
+### Examples
+
+Every programs should start as below :
+```cpp
+#include <iostream>
+#include <JLC/debug.h>
+
+int main(){
+    std::cout << debug::init;
+    std::cin >> debug::init;
+}
+```
+
+Then we can control our debug flag through compiler command line arguments :
+```
+//diagnostics and debug flag disabled
+g++ -c test.cpp
+
+//diagnostics and debug flag enabled
+clang++ -c test.cpp -DDEBUG
+
+//diagnostics enabled and debug flag disabled
+g++ -c test.cpp -DDEBUG=0
+
+//diagnostics enabled and debug flag set to level3
+clang++ -c test.cpp -DDEBUG=3
+```
+
+### See also
+
+* [[debug.h : debug]]
+* [[debug.h : debug : flag]]
+* [[debug.h : debug : level]]
