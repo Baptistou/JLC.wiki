@@ -20,9 +20,9 @@ enum flag_type { off, on, level1=1, level2=2, level3=3 };
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[disable \| debug.h : debug : disable]] | Sets debug flag to ```off``` in iostream.                                 |
-| [[enable \| debug.h : debug : enable]] | Sets debug flag to ```on``` in iostream.                                    |
-| [[except_on_fail \| debug.h : debug : except_on_fail]] | Enables iostream exceptions on ```badbit``` and ```failbit```. |
+| [[disable \| debug.h : debug : disable]] | Sets debug flag to ```debug::off``` in iostream.                          |
+| [[enable \| debug.h : debug : enable]] | Sets debug flag to ```debug::on``` in iostream.                             |
+| [[except_on_fail \| debug.h : debug : except_on_fail]] | Enables iostream exceptions on ```std::badbit``` and ```std::failbit```. |
 | [[noexcept_on_fail \| debug.h : debug : noexcept_on_fail]] | Disables iostream exceptions.                           |
 | [[flag \| debug.h : debug : flag]] | Returns debug flag from iostream.                                               |
 | [[init \| debug.h : debug : init]] | Initializes iostream to its default state.                                      |
