@@ -7,7 +7,7 @@ std::ios& save(std::ios &ios) noexcept;
 Saves current iostream properties.
 
 [[debug::flag \| debug.h : debug : flag]], ```ios.exceptions```, ```ios.fill```, ```ios.flags``` and ```ios.precision``` are saved, ```ios``` state is unchanged.
-Then these properties can be restored by calling [[debug::reset | debug.h : debug : reset]].
+Then these properties can be restored by calling the function [[debug::reset | debug.h : debug : reset]].
 Next call to ```debug::save``` replaces the previously saved properties.
 Typical usage of this function is to apply some iostream properties temporarily.
 
