@@ -13,9 +13,10 @@ The following elements are initialized :
 | Element            | Value                                                                                           |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[debug::flag \| debug.h : debug : flag]] | if macro ```DEBUG``` is defined then ```debug::level<DEBUG>``` else ```debug::off``` |
-| ios.exceptions     | disabled with ```debug::noexcept_on_fail```                                                     |
+| ios.clear          | ```std::goodbit```                                                                              |
+| ios.exceptions     | disabled like ```debug::noexcept_on_fail```                                                     |
 | ios.fill           | whitespace character ```' '```                                                                  |
-| ios.flags          | ```std::ios::skipws \| std::ios::dec```                                                         |
+| ios.flags          | ```std::dec \| std::skipws```                                                                   |
 | ios.precision      | ```6```                                                                                         |
 
 ### Parameters
