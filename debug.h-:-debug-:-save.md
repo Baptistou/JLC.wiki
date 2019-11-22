@@ -30,9 +30,6 @@ In the following example, we overload operator<< and apply specific formatting w
 #include <iostream>
 #include <JLC/debug.h>
 
-#include <iostream>
-#include <JLC/debug.h>
-
 struct Object {
     int data;
     friend std::ostream& operator<<(std::ostream &out, const Object &obj){
