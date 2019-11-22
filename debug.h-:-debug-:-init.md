@@ -4,13 +4,13 @@ std::ios& init(std::ios &ios) noexcept;
 
 ### Description
 
-Initializes iostream to its default state.
+Initializes iostream properties to their default value.
 
 ```debug::init``` also permits to set debug flag according to the macro ```DEBUG``` which can be defined before include or as compiler command line argument ```-DDEBUG=value```. If no value is set, the macro ```DEBUG``` expands to value ```1```.
 
-The following elements are initialized :
+The following properties are initialized :
 
-| Element            | Value                                                                                           |
+| Name               | Value                                                                                           |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[debug::flag \| debug.h : debug : flag]] | if macro ```DEBUG``` is defined then ```debug::level<DEBUG>``` else ```debug::off``` |
 | ios.clear          | ```std::goodbit```                                                                              |
@@ -33,7 +33,7 @@ Never throws exception.
 
 ### Examples
 
-Every programs should start as below :
+If a program starts as below :
 ```cpp
 #include <iostream>
 #include <JLC/debug.h>
