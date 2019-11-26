@@ -4,7 +4,7 @@
 
 ### Description
 
-Utility for ISO 8601 date/time, period and interval manipulation.
+Utility for [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time, period and interval manipulation.
 
 ### Requirements
 
