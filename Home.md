@@ -1,6 +1,6 @@
 Welcome to the JLC wiki !
 
-| Page               | Description                                                                                     |
+| File               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[array.h]]        | Definition of fixed-size iterable container class.                                              |
 | [[calendar.h]]     | Utility for ISO 8601 date/time, period and interval manipulation.                               |
