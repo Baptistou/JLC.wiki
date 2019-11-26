@@ -15,7 +15,7 @@ None.
 
 ### Content
 
-| Page               | Description                                                                                     |
+| Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[attributes \| debug.h : attributes]] | Defines a set of C++ attributes as preprocessor macros in order to be compatible accross compilers and language versions. |
 | [[debug \| debug.h : debug]] | Defines the namespace ```debug``` and provides utility functions for I/O manipulation. |
