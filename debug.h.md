@@ -11,7 +11,8 @@ It also provides compiler diagnostics and I/O utility functions for debugging pu
 
 ### Requirements
 
-None.
+- (Mandatory) None.
+- (Optional) ```<iostream>``` provide additional features.
 
 ### Content
 
