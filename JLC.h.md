@@ -12,7 +12,7 @@ Every JLC files define their own namespace and they can be safely included insid
 
 ### Requirements
 
-```<functional>```, ```<initializer_list>``` and ```<regex>``` features are only enabled starting from C++11.
+```<functional>```, ```<initializer_list>``` and ```<regex>``` features are enabled from C++11.
 
 ### Implementation
 
