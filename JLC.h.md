@@ -42,6 +42,7 @@ Every JLC files define their own namespace and they can be safely included insid
 namespace JLC {
 #include "debug.h"
 #include "functions.h"
+#include "array.h"
 #include "calendar.h"
 #include "collection.h"
 #include "containers.h"
