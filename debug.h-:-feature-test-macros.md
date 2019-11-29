@@ -21,6 +21,7 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 | 2011          | __cpp_delegating_constructors     | delegating constructors                                          |
 | 2011          | __cpp_deleted_functions           | deleted functions                                                |
 | 2011          | __cpp_explicit_conversion         | explicit specifier on conversion operators                       |
+| 2011          | __cpp_forwarding_references       | forwarding references                                            |
 | 2011          | __cpp_generalized_initializers    | generalized initializers                                         |
 | 2011          | __cpp_implicit_moves              | implicit moves on function return                                |
 | 2011          | __cpp_inheriting_constructors     | inheriting constructors                                          |
