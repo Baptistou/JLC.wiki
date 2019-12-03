@@ -14,7 +14,7 @@ Once modifications are completed, a range can then be transformed into a [[strea
 ### Requirements
 
 - (Mandatory) ```<cstdio>```, ```<cstdlib>```, ```<iostream>```, ```<iterator>```, ```<stdexcept>```, ```<JLC/debug.h>```, ```<JLC/functions.h>``` and ```<JLC/collection.h>``` must be included.
-- (Optional) ```<functional>``` and ```<initializer_list>``` provide additional features from C++11.
+- (Optional) ```<functional>``` provides additional features from C++11.
 
 ### Content
 
