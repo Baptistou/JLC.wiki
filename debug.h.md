@@ -12,7 +12,9 @@ It also provides compiler diagnostics and I/O utility functions for debugging pu
 ### Requirements
 
 - (Mandatory) None.
-- (Optional) ```<iostream>``` provide additional features.
+- (Optional) ```<iostream>``` provides I/O debug features.
+- ```DEBUG``` macro enables diagnostics and sets default I/O init value.
+- ```EXPERIMENTAL``` macro enables experimental features.
 
 ### Content
 
