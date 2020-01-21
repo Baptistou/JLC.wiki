@@ -9,7 +9,7 @@ Defines a set of C++ keywords as preprocessor macros in order to be compatible w
 ### Implementation
 
 ```cpp
-//C++11 final/override specifiers
+//C++11 final & override specifiers
 #ifndef __cpp_override_control
 #define final
 #define override
@@ -26,14 +26,19 @@ Defines a set of C++ keywords as preprocessor macros in order to be compatible w
 #define NULL nullptr
 #endif
 
-//C++14 constant expressions
+//C++14 constant expression specifier
 #ifndef __cpp_relaxed_constexpr
 #define constexpr
 #endif
 
-//C++20 immediate functions
+//C++20 immediate function specifier
 #ifndef __cpp_consteval
 #define consteval
+#endif
+
+//C++20 static initialization specifier
+#ifndef __cpp_constinit
+#define constinit
 #endif
 ```
 
