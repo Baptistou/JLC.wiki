@@ -85,7 +85,6 @@ The macro ```DEBUG``` must be defined to enable the diagnostics.
 -Wint-to-pointer-cast
 -Winvalid-offsetof
 -Winvalid-pch
--Wliteral-suffix
 -Wlogical-not-parentheses
 -Wlogical-op
 -Wlto-type-mismatch
@@ -180,7 +179,6 @@ The macro ```DEBUG``` must be defined to enable the diagnostics.
 -Wunused-variable
 -Wuseless-cast
 -Wvarargs
--Wvariadic-macros
 -Wvirtual-move-assign
 -Wvla
 -Wvolatile-register-var
@@ -193,6 +191,7 @@ The macro ```DEBUG``` must be defined to enable the diagnostics.
 ```
 -Weffc++
 -Wfloat-equal
+-Wliteral-suffix
 -Wlong-long
 -Wmultiple-inheritance
 -Wnamespaces
