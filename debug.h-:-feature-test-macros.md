@@ -37,6 +37,7 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 | 2011          | __cpp_raw_strings                 | raw string literals ```R"string"```                              |
 | 2011          | __cpp_ref_qualifiers              | member function reference qualifiers                             |
 | 2011          | __cpp_regex                       | regular expressions ```std::regex```                             |
+| 2011          | __cpp_reserved_user_defined_literals | user defined literals with reserved identifier (GCC only)     |
 | 2011          | __cpp_rvalue_references           | rvalue references (&&)                                           |
 | 2011          | __cpp_static_assert               | function ```static_assert(bool)```                               |
 | 2011          | __cpp_strong_enums                | types ```enum class {}``` and ```enum struct {}```               |
