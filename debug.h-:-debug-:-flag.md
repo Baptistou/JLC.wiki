@@ -36,7 +36,8 @@ struct Object {
             out << "SOME DEBUG INFO";
             out << obj.data;
             return out;
-        case debug::off : return out << obj.data;}
+        case debug::off :
+            return out << obj.data;}
     }
 };
 ```
@@ -44,6 +45,4 @@ struct Object {
 ### See also
 
 * [[debug.h : debug]]
-* [[debug.h : debug : disable]]
-* [[debug.h : debug : enable]]
-* [[debug.h : debug : level]]
+* [[debug.h : debug : flag_type]]
