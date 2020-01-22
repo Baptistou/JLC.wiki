@@ -12,9 +12,9 @@ The standard library ```<iostream>``` must be included.
 
 ### Member types
 
-```cpp
-enum flag_type { off, on, level1=1, level2=2, level3=3 };
-```
+| Name               | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| [[flag_type \| debug.h : debug : flag_type]] | Defines debug I/O flags.                                              |
 
 ### Member functions
 
