@@ -50,6 +50,24 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[period_to_clock \| calendar.h : calendar: period_to_clock]] | Converts a period representation to ```clock_type```. |
 | [[plus \| calendar.h : calendar: plus]] | Sum operation on ```clock_type``` and ```datetime_type```.                 |
 
+### Member namespaces
+
+| Name               | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| [[constants \| calendar.h : calendar : constants]] | Contains all calendar constants.                                |
+| [[typenames \| calendar.h : calendar : typenames]] | Contains all calendar typenames.                                |
+| [[year \| calendar.h : calendar : year_type]] | Contains ```year_type```.                                            |
+| [[month \| calendar.h : calendar : month_type]] | Contains ```month_type```.                                         |
+| [[week_of_year \| calendar.h : calendar : week_of_year_type]] | Contains ```week_of_year_type```.                    |
+| [[week_of_month \| calendar.h : calendar : week_of_month_type]] | Contains ```week_of_month_type```.                 |
+| [[day_of_year \| calendar.h : calendar : day_of_year_type]] | Contains ```day_of_year_type```.                       |
+| [[day_of_month \| calendar.h : calendar : day_of_month_type]] | Contains ```day_of_month_type```.                    |
+| [[day_of_week \| calendar.h : calendar : day_of_week_type]] | Contains ```day_of_week_type```.                       |
+| [[hour \| calendar.h : calendar : hour_type]] | Contains ```hour_type```.                                            |
+| [[minute \| calendar.h : calendar : minute_type]] | Contains ```minute_type```.                                      |
+| [[second \| calendar.h : calendar : second_type]] | Contains ```second_type```.                                      |
+| [[milli \| calendar.h : calendar : milli_type]] | Contains ```milli_type```.                                         |
+
 ### See also
 
 * [[calendar.h]]
