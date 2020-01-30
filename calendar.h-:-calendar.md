@@ -33,22 +33,23 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[clock_to_datetime \| calendar.h : calendar: clock_to_datetime]] | Converts ```clock_type``` to ```datetime_type```. |
-| [[compare \| calendar.h : calendar: compare]] | Compares two ```datetime_type```.                                    |
-| [[datetime_to_clock \| calendar.h : calendar: datetime_to_clock]] | Converts a date/time representation to ```clock_type```. |
-| [[divide \| calendar.h : calendar: divide]] | Division operation on ```clock_type```.                                |
-| [[equals \| calendar.h : calendar: equals]] | Returns true if two ```datetime_type``` are equal.                     |
-| [[is_date \| calendar.h : calendar: is_date]] | Returns true if the specified date representation is valid ISO 8601. |
-| [[is_datetime \| calendar.h : calendar: is_datetime]] | Returns true if the specified date/time representation is valid ISO 8601. |
-| [[is_leap_year \| calendar.h : calendar: is_leap_year]] | Returns true if the specified year is a gregorian leap year. |
-| [[is_nan \| calendar.h : calendar: is_nan]] | Returns true if the specified ```clock_type``` equals ```CLOCK_NAN```. |
-| [[is_time \| calendar.h : calendar: is_time]] | Returns true if the specified time representation is valid ISO 8601. |
-| [[make_datetime \| calendar.h : calendar: make_datetime]] | Creates a valid ISO 8601 ```datetime_type```.            |
-| [[minus \| calendar.h : calendar: minus]] | Subtract operation on ```clock_type``` and ```datetime_type```.          |
-| [[modulo \| calendar.h : calendar: modulo]] | Modulo operation on ```clock_type```.                                  |
-| [[multiply \| calendar.h : calendar: multiply]] | Multiply operation on ```clock_type``` and ```datetime_type```.    |
-| [[period_to_clock \| calendar.h : calendar: period_to_clock]] | Converts a period representation to ```clock_type```. |
-| [[plus \| calendar.h : calendar: plus]] | Sum operation on ```clock_type``` and ```datetime_type```.                 |
+| [[clock_to_datetime \| calendar.h : calendar : clock_to_datetime]] | Converts ```clock_type``` to ```datetime_type```. |
+| [[compare \| calendar.h : calendar : compare]] | Compares two ```datetime_type```.                                    |
+| [[datetime_to_clock \| calendar.h : calendar : datetime_to_clock]] | Converts a date/time representation to ```clock_type```. |
+| [[divide \| calendar.h : calendar : divide]] | Division operation on ```clock_type```.                                |
+| [[equals \| calendar.h : calendar : equals]] | Returns true if two ```datetime_type``` are equal.                     |
+| [[is_date \| calendar.h : calendar : is_date]] | Returns true if the specified date representation is valid ISO 8601. |
+| [[is_datetime \| calendar.h : calendar : is_datetime]] | Returns true if the specified date/time representation is valid ISO 8601. |
+| [[is_leap_year \| calendar.h : calendar : is_leap_year]] | Returns true if the specified year is a gregorian leap year. |
+| [[is_nan \| calendar.h : calendar : is_nan]] | Returns true if the specified ```clock_type``` equals ```CLOCK_NAN```. |
+| [[is_time \| calendar.h : calendar : is_time]] | Returns true if the specified time representation is valid ISO 8601. |
+| [[make_datetime \| calendar.h : calendar : make_datetime]] | Creates a valid ISO 8601 ```datetime_type```.            |
+| [[minus \| calendar.h : calendar : minus]] | Subtract operation on ```clock_type``` and ```datetime_type```.          |
+| [[modulo \| calendar.h : calendar : modulo]] | Modulo operation on ```clock_type```.                                  |
+| [[multiply \| calendar.h : calendar : multiply]] | Multiply operation on ```clock_type``` and ```datetime_type```.    |
+| [[operator>> \| calendar.h : calendar : operators]] <br> [[operator<< \| calendar.h : calendar : operators]] | I/O stream operators for calendar types. |
+| [[period_to_clock \| calendar.h : calendar : period_to_clock]] | Converts a period representation to ```clock_type```. |
+| [[plus \| calendar.h : calendar : plus]] | Sum operation on ```clock_type``` and ```datetime_type```.                 |
 
 ### Member namespaces
 
