@@ -30,6 +30,12 @@ The standard library ```<iostream>``` must be included.
 | [[reset \| debug.h : debug : reset]] | Resets current iostream properties to their previously saved value.           |
 | [[save \| debug.h : debug : save]] | Saves current iostream properties.                                              |
 
+### Member namespaces
+
+| Name               | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| [[flags \| debug.h : debug : flag_type]] | Contains ```flag_type```.                                                 |
+
 ### See also
 
 * [[debug.h]]
