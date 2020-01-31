@@ -29,6 +29,13 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[second_type \| calendar.h : calendar : second_type]] | Defines integer type to store the representation of seconds in a minute. |
 | [[milli_type \| calendar.h : calendar : milli_type]] | Defines integer type to store the representation of milliseconds in a second. |
 
+### Member constants
+
+| Name               | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| [[month \| calendar.h : calendar : month_type]] | Defines constants from ```january``` to ```december```.            |
+| [[day_of_week \| calendar.h : calendar : day_of_week_type]] | Defines constants from ```monday``` to ```sunday```.   |
+
 ### Member functions
 
 | Name               | Description                                                                                     |
