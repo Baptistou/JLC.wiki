@@ -23,14 +23,14 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[operator"" \| calendar.h : calendar : literals]] | (EXPERIMENTAL) Returns a ```Date``` object from literal.        |
+| [[operator"" \| calendar.h : date : literals]] | (EXPERIMENTAL) Returns a ```Date``` object from literal.        |
 
 ### Member namespaces
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[constants \| calendar.h : calendar : constant_type]] | Contains all date constants.                                |
-| [[literals \| calendar.h : calendar : literals]] | (EXPERIMENTAL) Contains all literal operators.                    |
+| [[constants \| calendar.h : date : constant_type]] | Contains all date constants.                                |
+| [[literals \| calendar.h : date : literals]] | (EXPERIMENTAL) Contains all literal operators.                    |
 
 ### See also
 
