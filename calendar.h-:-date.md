@@ -16,7 +16,7 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[constant_type \| calendar.h : date : constant_type]] | Defines ```Date``` constant type.                           |
-| [[Date\| calendar.h : class date]] | Defines a container class of a date/time representation.                        |
+| [[Date\| calendar.h : date : date]] | Defines a container class of a date/time representation.                        |
 | [[null_type \| calendar.h : date : null_type]] | Defines type to build a default ```Date``` object.                  |
 
 ### Member functions
