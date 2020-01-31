@@ -8,7 +8,7 @@ Defines typename ```flag_type``` and constants used by debug functions.
 
 ### Constants
 
-The following constants are accessible through namespaces ```debug``` and ```debug::flags```;
+The following constants are accessible through namespaces ```debug``` and ```debug::flags``` :
 
 | Name               | Value              | Description                                                                |
 |--------------------|--------------------|----------------------------------------------------------------------------|
