@@ -22,14 +22,14 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[operator"" \| calendar.h : calendar : literals]] | Returns a ```Date``` object from literal.                       |
+| [[operator"" \| calendar.h : calendar : literals]] | (EXPERIMENTAL) Returns a ```Date``` object from literal.        |
 
 ### Member namespaces
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[constants \| calendar.h : calendar : constants]] | Contains all date constants.                                    |
-| [[literals \| calendar.h : calendar : literals]] | Contains all literal operators.                                   |
+| [[literals \| calendar.h : calendar : literals]] | (EXPERIMENTAL) Contains all literal operators.                    |
 
 ### See also
 
