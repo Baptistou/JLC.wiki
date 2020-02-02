@@ -8,7 +8,7 @@ Defines typename ```constant_type``` and date/time constants.
 
 ### Constants
 
-The following constants are accessible through namespaces ```calendar``` and ```calendar::constants```.
+The following constants are accessible through namespaces ```date``` and ```date::constants```.
 
 | Name               | Value              | Description                                                                |
 |--------------------|--------------------|----------------------------------------------------------------------------|
