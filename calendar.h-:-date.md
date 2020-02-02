@@ -16,21 +16,24 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[constant_type \| calendar.h : date : constant_type]] | Defines ```Date``` constant type.                           |
-| [[Date\| calendar.h : date : date]] | Defines a container class of a date/time representation.                        |
+| [[Date\| calendar.h : date : date]] | Defines a container class of a date/time representation.                       |
+| [[exception \| calendar.h : date : exceptions]] | Defines ```Date``` exception.                                      |
+| [[invalid_format \| calendar.h : date : exceptions]] | Defines ```Date``` exception.                                 |
+| [[not_a_date \| calendar.h : date : exceptions]] | Defines ```Date``` exception.                                     |
 | [[null_type \| calendar.h : date : null_type]] | Defines type to build a default ```Date``` object.                  |
 
 ### Member functions
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[operator"" \| calendar.h : date : literals]] | (EXPERIMENTAL) Returns a ```Date``` object from literal.        |
+| [[operator"" \| calendar.h : date : literals]] | (EXPERIMENTAL) Returns a ```Date``` object from literal.            |
 
 ### Member namespaces
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| [[constants \| calendar.h : date : constant_type]] | Contains all date constants.                                |
-| [[literals \| calendar.h : date : literals]] | (EXPERIMENTAL) Contains all literal operators.                    |
+| [[constants \| calendar.h : date : constant_type]] | Contains all date constants.                                    |
+| [[literals \| calendar.h : date : literals]] | (EXPERIMENTAL) Contains all literal operators.                        |
 
 ### See also
 
