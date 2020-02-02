@@ -12,13 +12,13 @@ The following constants are accessible through namespaces ```date``` and ```date
 
 | Name               | Value              | Description                                                                |
 |--------------------|--------------------|----------------------------------------------------------------------------|
-| year               | ```0002-01-01T00:00:00``` | A duration of one year.                                             |
-| month              | ```0001-02-01T00:00:00``` | A duration of one month.                                            |
-| week               | ```0001-01-08T00:00:00``` | A duration of one week.                                             |
-| day                | ```0001-01-02T00:00:00``` | A duration of one day.                                              |
-| hour               | ```0001-01-01T01:00:00``` | A duration of one hour.                                             |
-| minute             | ```0001-01-01T00:01:00``` | A duration of one minute.                                           |
-| second             | ```0001-01-01T00:00:01``` | A duration of one second.                                           |
+| year               | ```0002-01-01T00:00:00``` | A duration of one year = 12 months = 365 or 366 days.               |
+| month              | ```0001-02-01T00:00:00``` | A duration of one month = 28 to 31 days.                            |
+| week               | ```0001-01-08T00:00:00``` | A duration of one week = 7 days.                                    |
+| day                | ```0001-01-02T00:00:00``` | A duration of one day = 24 hours.                                   |
+| hour               | ```0001-01-01T01:00:00``` | A duration of one hour = 60 minutes.                                |
+| minute             | ```0001-01-01T00:01:00``` | A duration of one minute = 60 seconds.                              |
+| second             | ```0001-01-01T00:00:01``` | A duration of one second = 1000 milliseconds.                       |
 | milli              | ```0001-01-01T00:00:00.001``` | A duration of one millisecond.                                  |
 
 ### Examples
