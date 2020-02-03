@@ -16,7 +16,7 @@ Defines the namespace ```period``` and provides types, constants, exceptions and
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[constant_type \| calendar.h : period : constant_type]] | Defines ```Period``` constant type.                       |
-| [[Period\| calendar.h : period : Period]] | Defines a container class of a period/duration representation.           |
+| [[Period \| calendar.h : period : Period]] | Defines a container class of a period/duration representation.           |
 | [[exception \| calendar.h : exceptions]] | Defines ```Period``` exception.                                           |
 | [[invalid_format \| calendar.h : exceptions]] | Defines ```Period``` exception.                                      |
 | [[not_a_period \| calendar.h : exceptions]] | Defines ```Period``` exception.                                        |
