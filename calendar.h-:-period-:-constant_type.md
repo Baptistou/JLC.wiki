@@ -1,5 +1,5 @@
 ```cpp
-namespace period::constants { typedef /* implementation defined */ constant_type; }
+namespace period::constants { typedef Period const constant_type; }
 ```
 
 ### Description
