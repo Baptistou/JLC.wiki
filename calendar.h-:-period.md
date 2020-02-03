@@ -1,5 +1,5 @@
 ```cpp
-namespace period { /* ... */ }
+namespace period { /* declarations */ }
 ```
 
 ### Description
