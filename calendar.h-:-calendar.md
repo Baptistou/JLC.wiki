@@ -1,5 +1,5 @@
 ```cpp
-namespace calendar { /* ... */ }
+namespace calendar { /* declarations */ }
 ```
 
 ### Description
