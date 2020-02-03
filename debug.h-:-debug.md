@@ -1,5 +1,5 @@
 ```cpp
-namespace debug { /* ... */ }
+namespace debug { /* declarations */ }
 ```
 
 ### Description
