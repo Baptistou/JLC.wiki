@@ -1,5 +1,5 @@
 ```cpp
-namespace date::constants { typedef /* implementation defined */ constant_type; }
+namespace date::constants { typedef Date const constant_type; }
 ```
 
 ### Description
