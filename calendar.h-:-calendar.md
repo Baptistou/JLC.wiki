@@ -17,7 +17,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 |--------------------|-------------------------------------------------------------------------------------------------|
 | [[clock_type \| calendar.h : calendar : clock_type]] | Defines integer type to store duration representation.        |
 | [[datetime_type \| calendar.h : calendar : datetime_type]] | Defines structure to store date/time representation.    |
-| [[year_type \| calendar.h : calendar : year_type]] | Defines integer type to store the representation of gregorian years. |
+| [[year_type \| calendar.h : calendar : year_type]] | Defines integer type to store the representation of Gregorian years. |
 | [[month_type \| calendar.h : calendar : month_type]] | Defines integer type to store the representation of months in a year. |
 | [[week_of_year_type \| calendar.h : calendar : week_of_year_type]] | Defines integer type to store the representation of weeks in a year. |
 | [[week_of_month_type \| calendar.h : calendar : week_of_month_type]] | Defines integer type to store the representation of weeks in a month. |
@@ -40,7 +40,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[equals \| calendar.h : calendar : equals]] | Returns true if two ```datetime_type``` are equal.                     |
 | [[is_date \| calendar.h : calendar : is_date]] | Returns true if the specified date representation is valid ISO 8601. |
 | [[is_datetime \| calendar.h : calendar : is_datetime]] | Returns true if the specified date/time representation is valid ISO 8601. |
-| [[is_leap_year \| calendar.h : calendar : is_leap_year]] | Returns true if the specified year is a gregorian leap year. |
+| [[is_leap_year \| calendar.h : calendar : is_leap_year]] | Returns true if the specified year is a Gregorian leap year. |
 | [[is_nan \| calendar.h : calendar : is_nan]] | Returns true if the specified ```clock_type``` equals ```CLOCK_NAN```. |
 | [[is_time \| calendar.h : calendar : is_time]] | Returns true if the specified time representation is valid ISO 8601. |
 | [[make_datetime \| calendar.h : calendar : make_datetime]] | Creates a valid ISO 8601 ```datetime_type```.            |
