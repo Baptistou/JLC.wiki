@@ -11,9 +11,9 @@ Defines type to build a default ```Interval``` object.
 
 The following statements are equivalent but the first better expresses the intent :
 ```cpp
-Interval interval1 = interval::empty;           //empty interval
-Interval interval2 = {};                        //C++11 default initialization
-Interval interval3 = Interval();                //default interval
+Interval interval1 = interval::empty;   //empty interval
+Interval interval2 = {};                //C++11 default initialization
+Interval interval3 = Interval();        //default interval
 ```
 
 ### See also
