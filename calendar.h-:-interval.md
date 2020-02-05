@@ -38,4 +38,4 @@ None.
 
 * [[calendar.h]]
 * [[calendar.h : interval : Interval]]
-* https://en.wikipedia.org/wiki/ISO_8601
+* https://en.wikipedia.org/wiki/Interval_(mathematics)
