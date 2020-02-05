@@ -46,3 +46,4 @@ int main(){
 
 * [[calendar.h : date]]
 * [[calendar.h : period : constant_type]]
+* [[calendar.h : interval : constant_type]]
