@@ -24,8 +24,8 @@ The following constants are accessible through namespaces ```interval``` and ```
 using namespace JLC;
 
 int main(){
-    constexpr Interval interval1 = (Interval){ interval::min, Date(1,2,3) };
-    constexpr Interval interval2 = (Interval){ Date(1,2,3), interval::max };
+    constexpr Interval interval1 = Interval(interval::min,Date(1,2,3));
+    constexpr Interval interval2 = Interval(Date(1,2,3),interval::max);
     constexpr Interval interval3 = interval::minmax;
     std::cout << interval1 << std::endl;
     std::cout << interval2 << std::endl;
