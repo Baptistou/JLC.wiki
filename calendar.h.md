@@ -18,7 +18,7 @@ Utility for [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time, period
 | [[calendar \| calendar.h : calendar]] | Defines the namespace ```calendar``` and provides types, constants, exceptions and utility functions for calendar algorithm. |
 | [[date \| calendar.h : date]] | Defines the namespace ```date``` and provides types, constants, exceptions and utility functions for date/time manipulation. |
 | [[Date \| calendar.h : date : Date]] | Defines a container class of a date/time representation.                      |
-| [[exceptions \| calendar.h : exceptions]] | Provides a set of exceptions used within Date/Interval/Period classes.   |
+| [[exceptions \| calendar.h : exceptions]] | Provides a set of exceptions used within ```Date```, ```Interval``` and ```Period``` classes. |
 | [[interval \| calendar.h : interval]] | Defines the namespace ```interval``` and provides types, constants, exceptions and utility functions for interval manipulation. |
 | [[Interval \| calendar.h : interval : Interval]] | Defines of a container class of a range of date/time representations. |
 | [[macros \| calendar.h : macros]] | Provides a set of constants as preprocessor macros.                              |
