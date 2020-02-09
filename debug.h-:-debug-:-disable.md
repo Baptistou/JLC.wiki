@@ -32,6 +32,6 @@ int main(){
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : enable]]
-* [[debug.h : debug : flag]]
+- [[debug.h : debug]]
+- [[debug.h : debug : enable]]
+- [[debug.h : debug : flag]]
