@@ -8,7 +8,7 @@ Definition of lazy-evaluable container class extending Collection.
 
 The main purpose of class Stream is to provide methods to perform search and sorting operations on a set of elements.
 Thanks to lazy evaluation, multiple operations can be chained and executed at efficient cost when collecting the result.
-Zero-sized streams are valid and may be dereferenced as an [[optional | containers.h : optional : optional]].
+Zero-sized streams are valid and may be dereferenced as an [[Optional | containers.h : optional : Optional]].
 
 ### Requirements
 
@@ -20,8 +20,8 @@ Zero-sized streams are valid and may be dereferenced as an [[optional | containe
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[stream \| stream.h : stream]]                  | Defines the namespace ```stream``` and provides types, constants, exceptions and utility functions for stream manipulation. |
-| [[Stream \| stream.h : stream : stream]]         | Defines the class ```Stream``` and provides stream methods.       |
-| [[collectors \| stream.h : collectors]]          | Provides classes for stream collect operations.                   |
+| [[Stream \| stream.h : stream : Stream]]         | Defines the class ```Stream``` and provides stream methods.       |
+| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 
