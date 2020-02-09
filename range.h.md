@@ -21,8 +21,8 @@ Once modifications are completed, a range can then be transformed into a [[strea
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[range \| range.h : range]]                     | Defines the namespace ```range``` and provides types, constants, exceptions and utility functions for rangemanipulation. |
-| [[Range\| range.h : range : range]]              | Defines the class ```Range``` and provides range methods.         |
-| [[collectors \| range.h : collectors]]           | Provides classes for stream collect operations.                   |
+| [[Range\| range.h : range : Range]]              | Defines the class ```Range``` and provides range methods.         |
+| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 
