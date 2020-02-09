@@ -18,14 +18,14 @@ Once modifications are completed, a queue can then be transformed into a [[strea
 
 ### Content
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| [[queue \| queue.h : queue]] | Defines the namespace ```queue``` and provides types, constants, exceptions and utility functions for queue manipulation. |
-| [[Queue \| queue.h : queue : queue]] | Defines the class ```Queue``` and provides queue methods. |
-| [[collectors \| queue.h : collectors]] | Provides classes for stream collect operations. |
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[queue \| queue.h : queue]]                     | Defines the namespace ```queue``` and provides types, constants, exceptions and utility functions for queue manipulation. |
+| [[Queue \| queue.h : queue : queue]]             | Defines the class ```Queue``` and provides queue methods.         |
+| [[collectors \| queue.h : collectors]]           | Provides classes for stream collect operations.                   |
 
 ### See also
 
-* [[collection.h]]
-* [[stack.h]]
-* [[stream.h]]
+- [[collection.h]]
+- [[stack.h]]
+- [[stream.h]]
