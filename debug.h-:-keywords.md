@@ -53,5 +53,5 @@ constexpr int abs(int val) noexcept { return (val<0)? -val : val; }
 
 ### See also
 
-* [[debug.h]]
-* https://en.cppreference.com/w/cpp/keyword
+- [[debug.h]]
+- https://en.cppreference.com/w/cpp/keyword
