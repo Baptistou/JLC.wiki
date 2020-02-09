@@ -10,7 +10,7 @@ By default, iostream exceptions are disabled.
 
 ### Parameters
 
-* ```ios``` --> reference to an iostream object.
+- ```ios``` --> reference to an iostream object.
 
 ### Return value
 
