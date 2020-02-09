@@ -8,7 +8,7 @@ Sets debug flag to ```debug::on``` in iostream. Calls the function [[debug::flag
 
 ### Parameters
 
-* ```ios``` --> reference to an iostream object.
+- ```ios``` --> reference to an iostream object.
 
 ### Return value
 
