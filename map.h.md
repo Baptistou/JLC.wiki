@@ -21,8 +21,8 @@ Once modifications are completed, a map can then be transformed into a [[stream 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[map \| map.h : map]]                           | Defines the namespace ```map``` and provides types, constants, exceptions and utility functions for map manipulation. |
-| [[Map \| map.h : map : map]]                     | Defines the class ```Map``` and provides map methods.             |
-| [[collectors \| map.h : collectors]]             | Provides classes for stream collect operations.                   |
+| [[Map \| map.h : map : Map]]                     | Defines the class ```Map``` and provides map methods.             |
+| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 
