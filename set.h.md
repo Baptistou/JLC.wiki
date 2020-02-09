@@ -17,13 +17,13 @@ Once modifications are completed, a set can then be transformed into a [[stream 
 
 ### Content
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| [[set \| set.h : set]] | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
-| [[Set \| set.h : set : set]] | Defines the class ```Set``` and provides set methods. |
-| [[collectors \| set.h : collectors]] | Provides classes for stream collect operations. |
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[set \| set.h : set]]                           | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
+| [[Set \| set.h : set : set]]                     | Defines the class ```Set``` and provides set methods.             |
+| [[collectors \| set.h : collectors]]             | Provides classes for stream collect operations.                   |
 
 ### See also
 
-* [[collection.h]]
-* [[stream.h]]
+- [[collection.h]]
+- [[stream.h]]
