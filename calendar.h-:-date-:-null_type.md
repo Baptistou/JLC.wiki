@@ -22,6 +22,6 @@ Date date7 = Date("0001-01-01");             //ISO 8601
 
 ### See also
 
-* [[calendar.h : date]]
-* [[calendar.h : period : null_type]]
-* https://en.wikipedia.org/wiki/ISO_8601
+- [[calendar.h : date]]
+- [[calendar.h : period : null_type]]
+- https://en.wikipedia.org/wiki/ISO_8601
