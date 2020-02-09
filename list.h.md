@@ -18,13 +18,13 @@ Once modifications are completed, a list can then be transformed into a [[stream
 
 ### Content
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| [[list \| list.h : list]] | Defines the namespace ```list``` and provides types, constants, exceptions and utility functions for list manipulation. |
-| [[List \| list.h : list : list]] | Defines the class ```List``` and provides list methods. |
-| [[collectors \| list.h : collectors]] | Provides classes for stream collect operations. |
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[list \| list.h : list]]                        | Defines the namespace ```list``` and provides types, constants, exceptions and utility functions for list manipulation. |
+| [[List \| list.h : list : list]]                 | Defines the class ```List``` and provides list methods.           |
+| [[collectors \| list.h : collectors]]            | Provides classes for stream collect operations.                   |
 
 ### See also
 
-* [[collection.h]]
-* [[stream.h]]
+- [[collection.h]]
+- [[stream.h]]
