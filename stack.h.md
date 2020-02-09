@@ -21,8 +21,8 @@ Once modifications are completed, a stack can then be transformed into a [[strea
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[stack \| stack.h : stack]]                     | Defines the namespace ```stack``` and provides types, constants, exceptions and utility functions for stack manipulation. |
-| [[Stack \| stack.h : stack : stack]]             | Defines the class ```Stack``` and provides stack methods.         |
-| [[collectors \| stack.h : collectors]]           | Provides classes for stream collect operations.                   |
+| [[Stack \| stack.h : stack : Stack]]             | Defines the class ```Stack``` and provides stack methods.         |
+| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 
