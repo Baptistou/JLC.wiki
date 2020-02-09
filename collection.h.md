@@ -25,7 +25,7 @@ Zero-sized collections are valid but cannot be dereferenced.
 | [[Collection \| collection.h : collection : Collection]] | Defines the class ```Collection``` and provides collection methods. |
 | [[collectors \| collection.h : collectors]]      | Defines the namespace ```collectors``` and provides classes for stream collect operations. |
 | [[linkednode \| collection.h : linkednode]]      | Defines the namespace ```linkednode``` and provides utility functions for linked node manipulation. |
-| [[LinkedNode \| collection.h : linkednode: Linkednode]] | Defines the class ```LinkedNode``` and provides linked node methods. |
+| [[LinkedNode \| collection.h : linkednode: LinkedNode]] | Defines the class ```LinkedNode``` and provides linked node methods. |
 
 ### See also
 
