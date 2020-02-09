@@ -110,5 +110,5 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 
 ### See also
 
-* [[debug.h]]
-* https://en.cppreference.com/w/cpp/feature_test
+- [[debug.h]]
+- https://en.cppreference.com/w/cpp/feature_test
