@@ -10,11 +10,11 @@ Defines typename ```constant_type``` and interval constants.
 
 The following constants are accessible through namespaces ```interval``` and ```interval::constants```.
 
-| Name               | Value              | Description                                                                |
-|--------------------|--------------------|----------------------------------------------------------------------------|
-| max                | ```292277025-08-18T07:12:55.807``` | The maximum ```Date``` value of the right extremity of an ```Interval```. |
-| min                | ```0001-01-01T00:00:00``` | The minimum ```Date``` value of the left extremity of an ```Interval```. |
-| minmax             | ```0001-01-01T00:00:00/292277025-08-18T07:12:55.807``` | The largest possible ```Interval```.   |
+| Name          | Value                             | Description                                                      |
+|---------------|-----------------------------------|------------------------------------------------------------------|
+| max           | ```292277025-08-18T07:12:55.807``` | The maximum ```Date``` value of the right extremity of an ```Interval```. |
+| min           | ```0001-01-01T00:00:00```         | The minimum ```Date``` value of the left extremity of an ```Interval```. |
+| minmax        | ```0001-01-01T00:00:00/292277025-08-18T07:12:55.807``` | The largest possible ```Interval```.        |
 
 ### Examples
 
@@ -40,6 +40,6 @@ int main(){
 
 ### See also
 
-* [[calendar.h : interval]]
-* [[calendar.h : date : constant_type]]
-* [[calendar.h : period : constant_type]]
+- [[calendar.h : interval]]
+- [[calendar.h : date : constant_type]]
+- [[calendar.h : period : constant_type]]
