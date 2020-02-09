@@ -21,4 +21,4 @@ String is compatible with C-strings and C++ ```std::string```.
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[string \| string.h : string]]                  | Defines the namespace ```string``` and provides types, constants, exceptions and utility functions for string manipulation. |
-| [[String \| string.h : string : string]]         | Defines the class ```String``` and provides string methods.       |
+| [[String \| string.h : string : String]]         | Defines the class ```String``` and provides string methods.       |
