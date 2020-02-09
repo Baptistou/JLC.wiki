@@ -13,7 +13,7 @@ Typical usage of this function is to apply some iostream properties temporarily.
 
 ### Parameters
 
-* ```ios``` --> reference to an iostream object.
+- ```ios``` --> reference to an iostream object.
 
 ### Return value
 
@@ -40,5 +40,5 @@ struct Object {
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : reset]]
+- [[debug.h : debug]]
+- [[debug.h : debug : reset]]
