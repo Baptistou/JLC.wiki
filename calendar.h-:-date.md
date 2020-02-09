@@ -13,30 +13,30 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 
 ### Member types
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
 | [[constant_type \| calendar.h : date : constant_type]] | Defines ```Date``` constant type.                           |
-| [[Date \| calendar.h : date : Date]] | Defines a container class of a date/time representation.                      |
-| [[exception \| calendar.h : exceptions]] | Defines ```Date``` exception.                                             |
-| [[invalid_format \| calendar.h : exceptions]] | Defines ```Date``` exception.                                        |
-| [[not_a_date \| calendar.h : exceptions]] | Defines ```Date``` exception.                                            |
-| [[null_type \| calendar.h : date : null_type]] | Defines type to build a default ```Date``` object.                  |
+| [[Date \| calendar.h : date : Date]]             | Defines a container class of a date/time representation.          |
+| [[exception \| calendar.h : exceptions]]         | Defines ```Date``` exception.                                     |
+| [[invalid_format \| calendar.h : exceptions]]    | Defines ```Date``` exception.                                     |
+| [[not_a_date \| calendar.h : exceptions]]        | Defines ```Date``` exception.                                     |
+| [[null_type \| calendar.h : date : null_type]]   | Defines type to build a default ```Date``` object.                |
 
 ### Member functions
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| [[operator"" \| calendar.h : date : literals]] | (EXPERIMENTAL) Returns a ```Date``` object from literal.            |
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[operator"" \| calendar.h : date : literals]]   | (EXPERIMENTAL) Returns a ```Date``` object from literal.          |
 
 ### Member namespaces
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
 | [[constants \| calendar.h : date : constant_type]] | Contains all date constants.                                    |
-| [[literals \| calendar.h : date : literals]] | (EXPERIMENTAL) Contains all literal operators.                        |
+| [[literals \| calendar.h : date : literals]]     | (EXPERIMENTAL) Contains all literal operators.                    |
 
 ### See also
 
-* [[calendar.h]]
-* [[calendar.h : date : Date]]
-* https://en.wikipedia.org/wiki/ISO_8601
+- [[calendar.h]]
+- [[calendar.h : date : Date]]
+- https://en.wikipedia.org/wiki/ISO_8601
