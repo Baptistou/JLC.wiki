@@ -17,11 +17,11 @@ Zero-sized arrays are valid but cannot be dereferenced.
 
 ### Content
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| [[array \| array.h : array]] | Defines the namespace ```array``` and provides types, constants, exceptions and utility functions for array manipulation. |
-| [[Array \| array.h : array : array]] | Defines the class ```Array``` and provides array methods.                     |
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[array \| array.h : array]]                     | Defines the namespace ```array``` and provides types, constants, exceptions and utility functions for array manipulation. |
+| [[Array \| array.h : array : Array]]             | Defines the class ```Array``` and provides array methods.         |
 
 ### See also
 
-* [[collection.h]]
+- [[collection.h]]
