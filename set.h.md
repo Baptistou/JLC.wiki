@@ -20,8 +20,8 @@ Once modifications are completed, a set can then be transformed into a [[stream 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[set \| set.h : set]]                           | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
-| [[Set \| set.h : set : set]]                     | Defines the class ```Set``` and provides set methods.             |
-| [[collectors \| set.h : collectors]]             | Provides classes for stream collect operations.                   |
+| [[Set \| set.h : set : Set]]                     | Defines the class ```Set``` and provides set methods.             |
+| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 
