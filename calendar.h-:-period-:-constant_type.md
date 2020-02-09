@@ -44,6 +44,6 @@ int main(){
 
 ### See also
 
-* [[calendar.h : date]]
-* [[calendar.h : date : constant_type]]
-* [[calendar.h : interval : constant_type]]
+- [[calendar.h : date]]
+- [[calendar.h : date : constant_type]]
+- [[calendar.h : interval : constant_type]]
