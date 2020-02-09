@@ -61,6 +61,6 @@ clang++ -c test.cpp -DDEBUG=3
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : flag]]
-* [[debug.h : debug : level]]
+- [[debug.h : debug]]
+- [[debug.h : debug : flag]]
+- [[debug.h : debug : level]]
