@@ -21,8 +21,8 @@ Once modifications are completed, a queue can then be transformed into a [[strea
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
 | [[queue \| queue.h : queue]]                     | Defines the namespace ```queue``` and provides types, constants, exceptions and utility functions for queue manipulation. |
-| [[Queue \| queue.h : queue : queue]]             | Defines the class ```Queue``` and provides queue methods.         |
-| [[collectors \| queue.h : collectors]]           | Provides classes for stream collect operations.                   |
+| [[Queue \| queue.h : queue : Queue]]             | Defines the class ```Queue``` and provides queue methods.         |
+| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 
