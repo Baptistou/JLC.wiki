@@ -8,8 +8,8 @@ Sets debug flag to the specified level in iostream. Calls the function [[debug::
 
 ### Parameters
 
-* ```flag``` --> integer between 0 and 3 corresponding to the level of debug (0 = ```debug::off```, N = ```debug::levelN```).
-* ```ios``` --> reference to an iostream object.
+- ```flag``` --> integer between 0 and 3 corresponding to the level of debug (0 = ```debug::off```, N = ```debug::levelN```).
+- ```ios``` --> reference to an iostream object.
 
 ### Return value
 
@@ -33,7 +33,7 @@ int main(){
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : disable]]
-* [[debug.h : debug : enable]]
-* [[debug.h : debug : flag]]
+- [[debug.h : debug]]
+- [[debug.h : debug : disable]]
+- [[debug.h : debug : enable]]
+- [[debug.h : debug : flag]]
