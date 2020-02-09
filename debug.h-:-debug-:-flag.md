@@ -11,7 +11,7 @@ Typical usage of this function is to output debug information inside an iostream
 
 ### Parameters
 
-* ```ios``` --> reference to an iostream object.
+- ```ios``` --> reference to an iostream object.
 
 ### Return value
 
