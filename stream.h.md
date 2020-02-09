@@ -17,13 +17,13 @@ Zero-sized streams are valid and may be dereferenced as an [[optional | containe
 
 ### Content
 
-| Name               | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| [[stream \| stream.h : stream]] | Defines the namespace ```stream``` and provides types, constants, exceptions and utility functions for stream manipulation. |
-| [[Stream \| stream.h : stream : stream]] | Defines the class ```Stream``` and provides stream methods. |
-| [[collectors \| stream.h : collectors]] | Provides classes for stream collect operations. |
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[stream \| stream.h : stream]]                  | Defines the namespace ```stream``` and provides types, constants, exceptions and utility functions for stream manipulation. |
+| [[Stream \| stream.h : stream : stream]]         | Defines the class ```Stream``` and provides stream methods.       |
+| [[collectors \| stream.h : collectors]]          | Provides classes for stream collect operations.                   |
 
 ### See also
 
-* [[collection.h]]
-* [[containers.h]]
+- [[collection.h]]
+- [[containers.h]]
