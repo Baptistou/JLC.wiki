@@ -47,6 +47,6 @@ INPUT ERROR
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : flag]]
-* [[debug.h : debug : except_on_fail]]
+- [[debug.h : debug]]
+- [[debug.h : debug : flag]]
+- [[debug.h : debug : except_on_fail]]
