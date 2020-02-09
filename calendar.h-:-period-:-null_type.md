@@ -21,6 +21,6 @@ Period period6 = Period("PT0S");                   //ISO 8601
 
 ### See also
 
-* [[calendar.h : period]]
-* [[calendar.h : date : null_type]]
-* https://en.wikipedia.org/wiki/ISO_8601
+- [[calendar.h : period]]
+- [[calendar.h : date : null_type]]
+- https://en.wikipedia.org/wiki/ISO_8601
