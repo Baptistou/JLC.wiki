@@ -47,6 +47,6 @@ terminate called after throwing an instance of 'std::__ios_failure'
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : flag]]
-* [[debug.h : debug : noexcept_on_fail]]
+- [[debug.h : debug]]
+- [[debug.h : debug : flag]]
+- [[debug.h : debug : noexcept_on_fail]]
