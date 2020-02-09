@@ -220,5 +220,5 @@ clang++ -c test.cpp -Wall -Wextra -Wno-parentheses
 
 ### See also
 
-* [[debug.h]]
-* https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
+- [[debug.h]]
+- https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
