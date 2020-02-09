@@ -10,18 +10,18 @@ Initializes iostream properties to their default value.
 
 The following properties are initialized :
 
-| Name               | Value                                                                                           |
-|--------------------|-------------------------------------------------------------------------------------------------|
+| Name                    | Value                                                                                      |
+|-------------------------|--------------------------------------------------------------------------------------------|
 | [[debug::flag \| debug.h : debug : flag]] | if macro ```DEBUG``` is defined then ```debug::level<DEBUG>``` else ```debug::off``` |
-| ios.clear          | ```std::goodbit```                                                                              |
-| ios.exceptions     | disabled like ```debug::noexcept_on_fail```                                                     |
-| ios.fill           | whitespace character ```' '```                                                                  |
-| ios.flags          | ```std::dec \| std::skipws```                                                                   |
-| ios.precision      | ```6```                                                                                         |
+| ios.clear               | ```std::goodbit```                                                                         |
+| ios.exceptions          | disabled like ```debug::noexcept_on_fail```                                                |
+| ios.fill                | whitespace character ```' '```                                                             |
+| ios.flags               | ```std::dec \| std::skipws```                                                              |
+| ios.precision           | ```6```                                                                                    |
 
 ### Parameters
 
-* ```ios``` --> reference to an iostream object.
+- ```ios``` --> reference to an iostream object.
 
 ### Return value
 
