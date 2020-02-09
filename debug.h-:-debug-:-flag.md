@@ -44,5 +44,5 @@ struct Object {
 
 ### See also
 
-* [[debug.h : debug]]
-* [[debug.h : debug : flag_type]]
+- [[debug.h : debug]]
+- [[debug.h : debug : flag_type]]
