@@ -8,7 +8,7 @@ Definition of unique-constrained container class extending Collection.
 
 The main purpose of class Set is to provide setter methods to build a set of distinct elements i.e. elements that cannot equal another element within the same set through the operator ```==```.
 Zero-sized sets are valid but cannot be dereferenced.
-Once modifications are completed, a set can then be transformed into a [[stream | stream.h : stream : stream]] to perform search and sorting operations.
+Once modifications are completed, a set can then be transformed into a [[stream | stream.h ~ stream ~ Stream]] to perform search and sorting operations.
 
 ### Requirements
 
@@ -19,9 +19,9 @@ Once modifications are completed, a set can then be transformed into a [[stream 
 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
-| [[set \| set.h : set]]                           | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
-| [[Set \| set.h : set : Set]]                     | Defines the class ```Set``` and provides set methods.             |
-| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
+| [[set \| set.h ~ set]]                           | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
+| [[Set \| set.h ~ set ~ Set]]                     | Defines the class ```Set``` and provides set methods.             |
+| [[collectors \| collection.h ~ collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 

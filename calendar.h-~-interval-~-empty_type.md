@@ -18,5 +18,5 @@ Interval interval3 = Interval();        //default interval
 
 ### See also
 
-- [[calendar.h : interval]]
+- [[calendar.h ~ interval]]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)

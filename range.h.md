@@ -9,7 +9,7 @@ Definition of range-based iterable container class extending Collection.
 The main purpose of class Range is to provide constructors to build an index-based set of elements by applying a specific operation such as incrementation from a begin value to an end value.
 Elements are accessible through the bracket operator ```[]``` at unique index within range starting from ```0``` to ```size-1```.
 Zero-sized ranges are valid but cannot be dereferenced and infinite ranges are not valid.
-Once modifications are completed, a range can then be transformed into a [[stream | stream.h : stream : stream]] to perform search and sorting operations.
+Once modifications are completed, a range can then be transformed into a [[stream | stream.h ~ stream ~ Stream]] to perform search and sorting operations.
 
 ### Requirements
 
@@ -20,9 +20,9 @@ Once modifications are completed, a range can then be transformed into a [[strea
 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
-| [[range \| range.h : range]]                     | Defines the namespace ```range``` and provides types, constants, exceptions and utility functions for rangemanipulation. |
-| [[Range\| range.h : range : Range]]              | Defines the class ```Range``` and provides range methods.         |
-| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
+| [[range \| range.h ~ range]]                     | Defines the namespace ```range``` and provides types, constants, exceptions and utility functions for rangemanipulation. |
+| [[Range\| range.h ~ range ~ Range]]              | Defines the class ```Range``` and provides range methods.         |
+| [[collectors \| collection.h ~ collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 

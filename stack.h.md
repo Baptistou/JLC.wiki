@@ -7,9 +7,9 @@
 Definition of LIFO container class extending Collection.
 
 LIFO = Last In First Out.
-A stack is a constrained set of elements similar to a list but provides a subset of setter methods ([[push | stack.h : stack : push]] and [[pop | stack.h : stack : pop]]) and gives only access to its last element.
+A stack is a constrained set of elements similar to a list but provides a subset of setter methods ([[push | stack.h ~ stack ~ push]] and [[pop | stack.h ~ stack ~ pop]]) and gives only access to its last element.
 Zero-sized stacks are valid but cannot be dereferenced.
-Once modifications are completed, a stack can then be transformed into a [[stream | stream.h : stream : stream]] to perform search and sorting operations.
+Once modifications are completed, a stack can then be transformed into a [[stream | stream.h ~ stream ~ Stream]] to perform search and sorting operations.
 
 ### Requirements
 
@@ -20,9 +20,9 @@ Once modifications are completed, a stack can then be transformed into a [[strea
 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
-| [[stack \| stack.h : stack]]                     | Defines the namespace ```stack``` and provides types, constants, exceptions and utility functions for stack manipulation. |
-| [[Stack \| stack.h : stack : Stack]]             | Defines the class ```Stack``` and provides stack methods.         |
-| [[collectors \| collection.h : collectors]]      | Provides classes for stream collect operations.                   |
+| [[stack \| stack.h ~ stack]]                     | Defines the namespace ```stack``` and provides types, constants, exceptions and utility functions for stack manipulation. |
+| [[Stack \| stack.h ~ stack ~ Stack]]             | Defines the class ```Stack``` and provides stack methods.         |
+| [[collectors \| collection.h ~ collectors]]      | Provides classes for stream collect operations.                   |
 
 ### See also
 

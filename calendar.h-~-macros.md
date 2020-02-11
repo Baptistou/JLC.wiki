@@ -40,5 +40,5 @@ Provides a set of constants as preprocessor macros.
 ### See also
 
 - [[calendar.h]]
-- [[calendar.h : calendar : clock_type]]
+- [[calendar.h ~ calendar ~ clock_type]]
 - https://en.wikipedia.org/wiki/ISO_8601

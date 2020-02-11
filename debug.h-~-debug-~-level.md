@@ -4,7 +4,7 @@ template <short flag> std::ios& level(std::ios &ios) noexcept;
 
 ### Description
 
-Sets debug flag to the specified level in iostream. Calls the function [[debug::flag \| debug.h : debug : flag]].
+Sets debug flag to the specified level in iostream. Calls the function [[debug::flag \| debug.h ~ debug ~ flag]].
 
 ### Parameters
 
@@ -17,7 +17,7 @@ Returns a reference to ```ios``` passed in argument.
 
 ### Exceptions
 
-Never throws exception. If call to [[debug::flag \| debug.h : debug : flag]] fails, the debug flag is unchanged and the iostream state is set to ```std::badbit```.
+Never throws exception. If call to [[debug::flag \| debug.h ~ debug ~ flag]] fails, the debug flag is unchanged and the iostream state is set to ```std::badbit```.
 
 ### Examples
 
@@ -33,7 +33,7 @@ int main(){
 
 ### See also
 
-- [[debug.h : debug]]
-- [[debug.h : debug : disable]]
-- [[debug.h : debug : enable]]
-- [[debug.h : debug : flag]]
+- [[debug.h ~ debug]]
+- [[debug.h ~ debug ~ disable]]
+- [[debug.h ~ debug ~ enable]]
+- [[debug.h ~ debug ~ flag]]

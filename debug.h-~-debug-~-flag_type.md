@@ -40,5 +40,5 @@ switch(debug::flag(cout)){
 
 ### See also
 
-- [[debug.h : debug]]
-- [[debug.h : debug : flag]]
+- [[debug.h ~ debug]]
+- [[debug.h ~ debug ~ flag]]

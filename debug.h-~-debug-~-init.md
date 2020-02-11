@@ -12,7 +12,7 @@ The following properties are initialized :
 
 | Name                    | Value                                                                                      |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [[debug::flag \| debug.h : debug : flag]] | if macro ```DEBUG``` is defined then ```debug::level<DEBUG>``` else ```debug::off``` |
+| [[debug::flag \| debug.h ~ debug ~ flag]] | if macro ```DEBUG``` is defined then ```debug::level<DEBUG>``` else ```debug::off``` |
 | ios.clear               | ```std::goodbit```                                                                         |
 | ios.exceptions          | disabled like ```debug::noexcept_on_fail```                                                |
 | ios.fill                | whitespace character ```' '```                                                             |
@@ -61,6 +61,6 @@ clang++ -c test.cpp -DDEBUG=3
 
 ### See also
 
-- [[debug.h : debug]]
-- [[debug.h : debug : flag]]
-- [[debug.h : debug : level]]
+- [[debug.h ~ debug]]
+- [[debug.h ~ debug ~ flag]]
+- [[debug.h ~ debug ~ level]]

@@ -40,6 +40,6 @@ int main(){
 
 ### See also
 
-- [[calendar.h : interval]]
-- [[calendar.h : date : constant_type]]
-- [[calendar.h : period : constant_type]]
+- [[calendar.h ~ interval]]
+- [[calendar.h ~ date ~ constant_type]]
+- [[calendar.h ~ period ~ constant_type]]
