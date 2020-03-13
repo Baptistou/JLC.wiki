@@ -4,7 +4,7 @@ bool debug::verify(std::istream &ios) noexcept;
 
 ### Description
 
-Checks I/O state flag and flushes input if needed.
+Checks and clears I/O failbit then flushes input stream.
 
 Typical usage of this function is to apply user input validation inside a loop.
 
@@ -14,7 +14,7 @@ Typical usage of this function is to apply user input validation inside a loop.
 
 ### Return value
 
-Returns the state of input stream.
+Returns true if the failbit of input stream is set else false.
 
 ### Exceptions
 
