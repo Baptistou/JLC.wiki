@@ -1,5 +1,5 @@
 ```cpp
-namespace debug::flags { typedef /* implementation defined */ flag_type; }
+namespace debug::flags { enum flag_type /* implementation defined */ }
 ```
 
 ### Description
