@@ -27,6 +27,23 @@ The helper function [[make_datetime | calendar.h ~ calendar ~ make_datetime]] pe
 
 ### Examples
 
+```cpp
+#include <iostream>
+#include "JLC.h"
+using namespace JLC;
+using typename calendar::datetime_type;
+
+int main(){
+    constexpr datetime_type datetime = calendar::make_datetime(2012,12,12);
+    std::cout << "Day of year : " << datetime.yday << std::endl;
+    std::cout << "Week of year : " << datetime.yweek << std::endl;
+}
+```
+```
+Day of year : 347
+Week of year : 50
+```
+
 ### See also
 
 - [[calendar.h]]
