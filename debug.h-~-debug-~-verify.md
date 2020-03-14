@@ -14,7 +14,7 @@ Typical usage of this function is to apply user input validation inside a loop.
 
 ### Return value
 
-Returns true if the failbit or badbit of input stream is set else false.
+Returns true if the failbit or badbit of input stream is set else returns false.
 
 ### Exceptions
 
