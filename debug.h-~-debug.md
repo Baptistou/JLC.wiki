@@ -29,7 +29,7 @@ The standard library ```<iostream>``` must be included.
 | [[level \| debug.h ~ debug ~ level]]             | Sets debug flag to the specified level in iostream.               |
 | [[reset \| debug.h ~ debug ~ reset]]             | Resets current iostream properties to their previously saved value. |
 | [[save \| debug.h ~ debug ~ save]]               | Saves current iostream properties.                                |
-| [[verify \| debug.h ~ debug ~ verify]]           | Checks and clears I/O failbit then flushes input stream.          |
+| [[verify \| debug.h ~ debug ~ verify]]           | Checks and clears I/O state then flushes input stream.          |
 
 ### Member namespaces
 
