@@ -6,7 +6,7 @@ namespace calendar::year { typedef /* implementation defined */ year_type; }
 
 Defines integer type to store the representation of Gregorian years.
 
-An ISO 8601 valid ```year_type``` must have a value between 1 and 292277025, in which case it can be safely casted to a ```year``` parameter such as ```datetime_type``` or ```Date``` constructor, otherwise it is undefined behaviour.
+An ISO 8601 valid ```year_type``` must have a value between 1 and 292277025, in which case it can be safely handled as a ```year``` parameter such as in ```datetime_type``` or ```Date``` constructor, otherwise it is undefined behaviour.
 
 ### Member functions
 
