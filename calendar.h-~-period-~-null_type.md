@@ -12,7 +12,7 @@ From its mathematical definition, an interval for which the two endpoints are eq
 As a result, a zero or null period is an abstract concept i.e. a period of time ellapsed between two dates which are equal is not a period.
 
 Even if a null period is in a valid state i.e. its manipulation will never throw exceptions as opposed to a null string, keep in mind that it has a special meaning of "default value", "uninitialized value" or "no value".
-Moreover, the ISO 8601 representation of a null period is not specified, thus it might be represented in different ways such as ```PT0S```, ```PT0M```, ```PT0H```, ```P0D``` ect. For consistency, we use ```NULL``` to represent a null period.
+Moreover, the ISO 8601 representation of a null period is not specified, thus it might be represented in different ways such as ```PT0S```, ```PT0M```, ```PT0H```, ```P0D```, ```P0Y``` ect. For consistency, we use ```NULL``` to represent a null period.
 
 ### Examples
 
