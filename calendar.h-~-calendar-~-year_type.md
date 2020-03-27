@@ -19,7 +19,7 @@ An ISO 8601 valid ```year_type``` must have a value between 1 and 292277025, in 
 In the following example, we create a valid date with the year specified by user input :
 ```cpp
 #include <iostream>
-#include "JLC.h"
+#include <JLC/JLC.h>
 using namespace JLC;
 using namespace calendar::year;
 
