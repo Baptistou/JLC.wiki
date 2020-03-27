@@ -35,6 +35,9 @@ int main(){
 ```
 month = test
 month = 0
+month = 2
+0001-02-01T00:00:00
+
 month = february
 0001-02-01T00:00:00
 ```
