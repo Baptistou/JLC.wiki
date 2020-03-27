@@ -13,7 +13,7 @@ An empty interval is one of the following :
 - ]a,a[ = ø
 - a>b => [a,b] = ø
 
-An empty interval is not in a valid state thus its manipulation might throw [[empty_interval | calendar.h ~ interval ~ exceptions]] exception.
+An empty interval is not in a valid state thus its manipulation might throw [[empty_interval | calendar.h ~ exceptions]] exception.
 
 ### Examples
 
@@ -27,5 +27,5 @@ Interval interval3 = Interval();        //default interval
 ### See also
 
 - [[calendar.h ~ interval]]
-- [[calendar.h ~ interval ~ exceptions]]
+- [[calendar.h ~ exceptions]]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)
