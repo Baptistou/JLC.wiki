@@ -24,15 +24,15 @@ using namespace JLC;
 using namespace calendar::week_of_year;
 
 int main(){
-    Date today = Date::now();
-    week_of_year_type yweek = today.week_of_year();
+    const Date today = Date::now();
+    const week_of_year_type yweek = today.week_of_year();
     std::cout << today << std::endl;
-    std::cout << "week of year = " << yweek << std::endl;
+    std::cout << yweek << std::endl;
 }
 ```
 ```
 2020-03-27T11:29:19
-week of year = 13
+13
 ```
 
 ### See also
