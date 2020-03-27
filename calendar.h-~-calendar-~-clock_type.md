@@ -18,7 +18,7 @@ using namespace JLC;
 using typename calendar::clock_type;
 
 int main(){
-    const Date today = Date::local();
+    const Date today = Date::now();
     const clock_type clock = today.to_clock();
     std::cout << today << std::endl;
     std::cout << clock << std::endl;
