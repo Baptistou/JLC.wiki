@@ -29,7 +29,7 @@ The helper function [[make_datetime | calendar.h ~ calendar ~ make_datetime]] pe
 
 ```cpp
 #include <iostream>
-#include "JLC.h"
+#include <JLC/JLC.h>
 using namespace JLC;
 using typename calendar::datetime_type;
 
