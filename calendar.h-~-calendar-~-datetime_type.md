@@ -24,7 +24,7 @@ The helper function [[make_datetime | calendar.h ~ calendar ~ make_datetime]] pe
 | min                     | integer from 0 to 59    | Minute                                                           |
 | sec                     | integer from 0 to 59    | Second                                                           |
 | milli                   | integer from 0 to 999   | Millisecond                                                      |
-| utctz                   | integer from -1800 to 1800 | UTC time zone                                                 |
+| utctz                   | integer from -1800 to +1800 | UTC time zone                                                |
 
 ### Examples
 
