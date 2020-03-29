@@ -1,5 +1,5 @@
 ```cpp
-constexpr datetime_type make_datetime(int year, int month=1, int day=1, int hour=0, int min=0, int sec=0, int milli=0) noexcept;
+constexpr datetime_type make_datetime(int year, int month=1, int day=1, int hour=0, int min=0, int sec=0, int milli=0, int utctz=0) noexcept;
 ```
 
 ### Description
@@ -18,6 +18,7 @@ Creates a valid ISO 8601 ```datetime_type```.
 - ```min``` --> Minute from 0 to 59
 - ```sec``` --> Second from 0 to 59
 - ```milli``` --> Millisecond from 0 to 999
+- ```utctz``` --> UTC time zone from -1800 to +1800
 
 ### Return value
 
@@ -37,13 +38,13 @@ using typename calendar::datetime_type;
 
 int main(){
     constexpr datetime_type datetime = calendar::make_datetime(2012,12,12);
-    std::cout << "Day of year : " << datetime.yday << std::endl;
-    std::cout << "Week of year : " << datetime.yweek << std::endl;
+    std::cout << "Day of year = " << datetime.yday << std::endl;
+    std::cout << "Week of year = " << datetime.yweek << std::endl;
 }
 ```
 ```
-Day of year : 347
-Week of year : 50
+Day of year = 347
+Week of year = 50
 ```
 
 ### See also
