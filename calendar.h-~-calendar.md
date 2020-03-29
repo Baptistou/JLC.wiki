@@ -28,6 +28,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[minute_type \| calendar.h ~ calendar ~ minute_type]] | Defines integer type to store the representation of minutes in an hour. |
 | [[second_type \| calendar.h ~ calendar ~ second_type]] | Defines integer type to store the representation of seconds in a minute. |
 | [[milli_type \| calendar.h ~ calendar ~ milli_type]] | Defines integer type to store the representation of milliseconds in a second. |
+| [[timezone_type \| calendar.h ~ calendar ~ timezone_type]] | Defines integer type to store UTC time zone information. |
 
 ### Member functions
 
@@ -43,13 +44,16 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[is_leap_year \| calendar.h ~ calendar ~ is_leap_year]] | Returns true if the specified year is a Gregorian leap year. |
 | [[is_nan \| calendar.h ~ calendar ~ is_nan]]     | Returns true if the specified ```clock_type``` equals ```CLOCK_NAN```. |
 | [[is_time \| calendar.h ~ calendar ~ is_time]]   | Returns true if the specified time representation is valid ISO 8601. |
+| [[is_timezone \| calendar.h ~ calendar ~ is_timezone]] | Returns true if the specified UTC time zone information is valid ISO 8601. |
 | [[make_datetime \| calendar.h ~ calendar ~ make_datetime]] | Creates a valid ISO 8601 ```datetime_type```.           |
+| [[make_timezone \| calendar.h ~ calendar ~ make_timezone]] | Creates a valid ISO 8601 ```timezone_type```.           |
 | [[minus \| calendar.h ~ calendar ~ minus]]       | Subtract operation on ```clock_type``` and ```datetime_type```.   |
 | [[modulo \| calendar.h ~ calendar ~ modulo]]     | Modulo operation on ```clock_type```.                             |
 | [[multiply \| calendar.h ~ calendar ~ multiply]] | Multiply operation on ```clock_type``` and ```datetime_type```.   |
 | [[operator>> \| calendar.h ~ calendar ~ operators]] <br> [[operator<< \| calendar.h ~ calendar ~ operators]] | I/O stream operators for calendar types. |
 | [[period_to_clock \| calendar.h ~ calendar ~ period_to_clock]] | Converts a period representation to ```clock_type```. |
 | [[plus \| calendar.h ~ calendar ~ plus]]         | Sum operation on ```clock_type``` and ```datetime_type```.        |
+| [[timezone_to_clock \| calendar.h ~ calendar ~ timezone_to_clock]] | Converts a UTC time zone information to ```clock_type```. |
 
 ### Member namespaces
 
@@ -68,6 +72,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[minute \| calendar.h ~ calendar ~ minute_type]] | Contains ```minute_type```.                                      |
 | [[second \| calendar.h ~ calendar ~ second_type]] | Contains ```second_type```.                                      |
 | [[milli \| calendar.h ~ calendar ~ milli_type]]  | Contains ```milli_type```.                                        |
+| [[timezone \| calendar.h ~ calendar ~ timezone_type]]  | Contains ```timezone_type```.                               |
 
 ### See also
 
