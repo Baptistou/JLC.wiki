@@ -46,7 +46,6 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [[is_time \| calendar.h ~ calendar ~ is_time]]   | Returns true if the specified time representation is valid ISO 8601. |
 | [[is_timezone \| calendar.h ~ calendar ~ is_timezone]] | Returns true if the specified UTC time zone information is valid ISO 8601. |
 | [[make_datetime \| calendar.h ~ calendar ~ make_datetime]] | Creates a valid ISO 8601 ```datetime_type```.           |
-| [[make_timezone \| calendar.h ~ calendar ~ make_timezone]] | Creates a valid ISO 8601 ```timezone_type```.           |
 | [[minus \| calendar.h ~ calendar ~ minus]]       | Subtract operation on ```clock_type``` and ```datetime_type```.   |
 | [[modulo \| calendar.h ~ calendar ~ modulo]]     | Modulo operation on ```clock_type```.                             |
 | [[multiply \| calendar.h ~ calendar ~ multiply]] | Multiply operation on ```clock_type``` and ```datetime_type```.   |
