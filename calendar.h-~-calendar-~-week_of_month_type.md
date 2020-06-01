@@ -6,7 +6,7 @@ namespace calendar::week_of_month { typedef /* implementation defined */ week_of
 
 Defines integer type to store the representation of weeks in a month.
 
-An ISO 8601 valid ```week_of_month_type``` must have a value between 1 and 5, in which case it can be safely handled as a ```mweek``` parameter such as in ```datetime_type``` structure, otherwise it is undefined behaviour.
+An ISO 8601 valid ```week_of_month_type``` must have a value between 1 and 5, in which case it can be safely handled as a ```mweek``` parameter such as in ```datetime_type``` structure, otherwise the program is ill-formed.
 
 ### Member functions
 
