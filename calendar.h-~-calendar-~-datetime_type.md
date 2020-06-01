@@ -8,6 +8,7 @@ Defines structure to store date/time representation.
 
 Not all members below need to be initialized in order to be handled by calendar functions.
 The helper function [[make_datetime | calendar.h ~ calendar ~ make_datetime]] permits to easily initialize a ```datetime_type``` structure by calculating default values for other members.
+If one member is initialized with a value outside of its predefined range or if the resulting ```datetime_type``` does not represent a valid ISO 8601 date, the program is ill-formed and might result in undefined behaviour.
 
 ### Member variables
 
