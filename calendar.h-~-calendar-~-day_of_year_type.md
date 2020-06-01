@@ -6,7 +6,7 @@ namespace calendar::day_of_year { typedef /* implementation defined */ day_of_ye
 
 Defines integer type to store the representation of days in a year.
 
-An ISO 8601 valid ```day_of_year_type``` must have a value between 1 and 366, in which case it can be safely handled as a ```yday``` parameter such as in ```datetime_type``` structure, otherwise it is undefined behaviour.
+An ISO 8601 valid ```day_of_year_type``` must have a value between 1 and 366, in which case it can be safely handled as a ```yday``` parameter such as in ```datetime_type``` structure, otherwise the program is ill-formed.
 
 ### Member functions
 
