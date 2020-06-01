@@ -1,0 +1,43 @@
+```cpp
+namespace calendar::week_of_month { typedef /* implementation defined */ week_of_month_type; }
+```
+
+### Description
+
+Defines integer type to store the representation of weeks in a month.
+
+An ISO 8601 valid ```week_of_month_type``` must have a value between 1 and 5, in which case it can be safely handled as a ```mweek``` parameter such as in ```datetime_type``` structure, otherwise it is undefined behaviour.
+
+### Member functions
+
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [[operator>> \| calendar.h ~ calendar ~ operators]] <br> [[operator<< \| calendar.h ~ calendar ~ operators]] | I/O stream operators for calendar types. |
+
+### Examples
+
+In the following example, we display today's week of month :
+```cpp
+#include <iostream>
+#include <JLC/JLC.h>
+using namespace JLC;
+using namespace calendar::week_of_month;
+
+int main(){
+    const Date today = Date::now();
+    const week_of_month_type mweek = today.week_of_month();
+    std::cout << today << std::endl;
+    std::cout << mweek << std::endl;
+}
+```
+```
+2020-03-27T11:29:19+0000
+4
+```
+
+### See also
+
+- [[calendar.h ~ calendar]]
+- [[calendar.h ~ calendar ~ datetime_type]]
+- [[calendar.h ~ calendar ~ Date]]
+- https://en.wikipedia.org/wiki/ISO_8601
