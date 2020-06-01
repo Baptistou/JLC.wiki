@@ -40,5 +40,4 @@ int main(){
 - [[calendar.h ~ calendar]]
 - [[calendar.h ~ calendar ~ datetime_type]]
 - [[calendar.h ~ calendar ~ Date]]
-- [[debug.h ~ debug ~ verify]]
 - https://en.wikipedia.org/wiki/ISO_8601
