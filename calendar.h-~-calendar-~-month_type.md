@@ -6,7 +6,7 @@ namespace calendar::month { typedef /* implementation defined */ month_type; }
 
 Defines integer type to store the representation of months in a year.
 
-An ISO 8601 valid ```month_type``` must have a value between 1 and 12, in which case it can be safely handled as a ```month``` parameter such as in ```datetime_type``` or ```Date``` constructor, otherwise it is undefined behaviour.
+An ISO 8601 valid ```month_type``` must have a value between 1 and 12, in which case it can be safely handled as a ```month``` parameter such as in ```datetime_type``` or ```Date``` constructor, otherwise the program is ill-formed..
 
 ### Member functions
 
