@@ -12,9 +12,9 @@ The following constants are accessible through namespaces ```interval``` and ```
 
 | Name          | Value                             | Description                                                      |
 |---------------|-----------------------------------|------------------------------------------------------------------|
-| max           | ```292277025-08-18T07:12:55.807``` | The maximum ```Date``` value of the right extremity of an ```Interval```. |
-| min           | ```0001-01-01T00:00:00```         | The minimum ```Date``` value of the left extremity of an ```Interval```. |
-| minmax        | ```0001-01-01T00:00:00/292277025-08-18T07:12:55.807``` | The largest possible ```Interval```.        |
+| max           | ```292277025-08-18T07:12:55.807+0000``` | The maximum ```Date``` value of the right extremity of an ```Interval```. |
+| min           | ```0001-01-01T00:00:00+0000```    | The minimum ```Date``` value of the left extremity of an ```Interval```. |
+| minmax        | ```0001-01-01T00:00:00+0000/292277025-08-18T07:12:55.807+0000``` | The largest possible ```Interval```.        |
 
 ### Examples
 
@@ -33,9 +33,9 @@ int main(){
 }
 ```
 ```
-0001-01-01T00:00:00 => 0001-02-03T00:00:00
-0001-02-03T00:00:00 => 292277025-08-18T07:12:55.807
-0001-01-01T00:00:00 => 292277025-08-18T07:12:55.807
+0001-01-01T00:00:00+0000 => 0001-02-03T00:00:00+0000
+0001-02-03T00:00:00+0000 => 292277025-08-18T07:12:55.807+0000
+0001-01-01T00:00:00+0000 => 292277025-08-18T07:12:55.807+0000
 ```
 
 ### See also
