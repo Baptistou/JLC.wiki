@@ -6,7 +6,7 @@ namespace calendar::week_of_year { typedef /* implementation defined */ week_of_
 
 Defines integer type to store the representation of weeks in a year.
 
-An ISO 8601 valid ```week_of_year_type``` must have a value between 1 and 53, in which case it can be safely handled as a ```yweek``` parameter such as in ```datetime_type``` structure, otherwise it is undefined behaviour.
+An ISO 8601 valid ```week_of_year_type``` must have a value between 1 and 53, in which case it can be safely handled as a ```yweek``` parameter such as in ```datetime_type``` structure, otherwise the program is ill-formed.
 
 ### Member functions
 
