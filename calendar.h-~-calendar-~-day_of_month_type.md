@@ -6,7 +6,7 @@ namespace calendar::day_of_month { typedef /* implementation defined */ day_of_m
 
 Defines integer type to store the representation of days in a month.
 
-An ISO 8601 valid ```day_of_month_type``` must have a value between 1 and 31, in which case it can be safely handled as a ```mday``` parameter such as in ```datetime_type``` structure, otherwise the program is ill-formed.
+An ISO 8601 valid ```day_of_month_type``` must have a value between 1 and 31, in which case it can be safely handled as a ```mday``` parameter such as in ```datetime_type``` structure or ```Date``` constructor, otherwise the program is ill-formed.
 
 ### Member functions
 
