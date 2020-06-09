@@ -6,7 +6,7 @@ std::ios& reset(std::ios &ios) noexcept;
 
 Resets current iostream properties to their previously saved value.
 
-You must call the function [[debug::save | debug.h ~ debug ~ save]] before calling ```debug::reset```.
+You must call the function [debug::save] before calling ```debug::reset```.
 The state of ```ios``` is unchanged, all other properties are replaced.
 Typical usage of this function is to apply some iostream properties temporarily.
 
@@ -20,11 +20,12 @@ Returns a reference to ```ios``` passed in argument.
 
 ### Exceptions
 
-Never throws exception. If [[debug::save | debug.h ~ debug ~ save]] has never been called, behaviour is undefined.
+Never throws exception. If [debug::save] has never been called, behaviour is undefined.
 
 ### Examples
 
-In the following example, we overload operator<< and apply specific formatting without affecting the rest of our program :
+In the following example, we overload ```operator<<``` and apply specific formatting without affecting the rest of our program.
+
 ```cpp
 #include <iostream>
 #include <JLC/debug.h>
@@ -39,5 +40,8 @@ struct Object {
 
 ### See also
 
-- [[debug.h ~ debug]]
-- [[debug.h ~ debug ~ save]]
+- [debug namespace]
+- [debug::save]
+
+[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
+[debug::save]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-save

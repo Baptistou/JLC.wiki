@@ -7,9 +7,9 @@
 Definition of FIFO container class extending Collection.
 
 FIFO = First In First Out.
-A queue is a constrained set of elements similar to a list but provides a subset of setter methods ([[push | queue.h ~ queue ~ push]] and [[shift | queue.h ~ queue ~ shift]]) and gives only access to its first element.
+A queue is a constrained set of elements similar to a list but provides a subset of setter methods ([push] and [shift]) and gives only access to its first element.
 Zero-sized queues are valid but cannot be dereferenced.
-Once modifications are completed, a queue can then be transformed into a [[stream | stream.h ~ stream ~ Stream]] to perform search and sorting operations.
+Once modifications are completed, a queue can then be transformed into a [stream] to perform search and sorting operations.
 
 ### Requirements
 
@@ -18,14 +18,23 @@ Once modifications are completed, a queue can then be transformed into a [[strea
 
 ### Content
 
-| Name                                             | Description                                                       |
-|--------------------------------------------------|-------------------------------------------------------------------|
-| [[queue \| queue.h ~ queue]]                     | Defines the namespace ```queue``` and provides types, constants, exceptions and utility functions for queue manipulation. |
-| [[Queue \| queue.h ~ queue ~ Queue]]             | Defines the class ```Queue``` and provides queue methods.         |
-| [[collectors \| collection.h ~ collectors]]      | Provides classes for stream collect operations.                   |
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [queue]                 | Defines the namespace ```queue``` and provides types, constants, exceptions and utility functions for queue manipulation. |
+| [Queue]                 | Defines the class ```Queue``` and provides queue methods.                                  |
+| [collectors]            | Provides classes for [stream] collect operations.                                          |
 
 ### See also
 
-- [[collection.h]]
-- [[stack.h]]
-- [[stream.h]]
+- [collection]
+- [stack]
+- [stream]
+
+[Queue]: https://github.com/Baptistou/JLC/wiki/queue.h-~-queue-~-Queue
+[collection]: https://github.com/Baptistou/JLC/wiki/collection.h
+[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
+[push]: https://github.com/Baptistou/JLC/wiki/queue.h-~-queue-~-push
+[queue]: https://github.com/Baptistou/JLC/wiki/queue.h-~-queue
+[shift]: https://github.com/Baptistou/JLC/wiki/queue.h-~-queue-~-shift
+[stack]: https://github.com/Baptistou/JLC/wiki/stack.h
+[stream]: https://github.com/Baptistou/JLC/wiki/stream.h

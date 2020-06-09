@@ -61,7 +61,8 @@ namespace JLC {
 
 ### Examples
 
-Enable every features of JLC :
+Enable every features of JLC
+
 ```cpp
 #include <JLC/JLC.h>
 using namespace JLC;
@@ -71,7 +72,9 @@ int main(){
     std::cout << str << std::endl;
 }
 ```
-OR enable only minimal requirement for [[String|string.h]] :
+
+OR enable only minimal requirement for [string].
+
 ```cpp
 #include <cctype>
 #include <cstdio>
@@ -89,6 +92,9 @@ int main(){
     std::cout << str << std::endl;
 }
 ```
+
 ```
 Hello Github !
 ```
+
+[string]: https://github.com/Baptistou/JLC/wiki/string.h

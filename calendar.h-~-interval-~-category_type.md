@@ -37,6 +37,7 @@ int main(){
     std::cout << interval4 << std::endl;
 }
 ```
+
 ```
 0001-02-03T00:00:00.001+0000 => 0004-05-05T23:59:59.999+0000
 0001-02-03T00:00:00.001+0000 => 0004-05-06T00:00:00+0000
@@ -46,5 +47,7 @@ int main(){
 
 ### See also
 
-- [[calendar.h ~ interval]]
+- [interval namespace]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)
+
+[interval namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval

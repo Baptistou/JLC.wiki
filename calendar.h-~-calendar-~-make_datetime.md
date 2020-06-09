@@ -4,7 +4,7 @@ constexpr datetime_type make_datetime(int year, int month=1, int day=1, int hour
 
 ### Description
 
-Creates a valid ISO 8601 ```datetime_type```.
+Creates a valid [ISO 8601] [datetime_type][calendar::datetime_type].
 
 ### Parameters
 
@@ -22,7 +22,7 @@ Creates a valid ISO 8601 ```datetime_type```.
 
 ### Return value
 
-If the specified parameters represent a valid ISO 8601 date, returns a ```datetime_type``` object with all its members initialized, otherwise returns a default initialized ```datetime_type```.
+If the specified parameters represent a valid [ISO 8601] date, returns a valid [datetime_type][calendar::datetime_type] object with all its members initialized, otherwise returns a default initialized [datetime_type][calendar::datetime_type].
 
 ### Exceptions
 
@@ -42,6 +42,7 @@ int main(){
     std::cout << "Week of year = " << datetime.yweek << std::endl;
 }
 ```
+
 ```
 Day of year = 347
 Week of year = 50
@@ -49,7 +50,10 @@ Week of year = 50
 
 ### See also
 
-- [[calendar.h]]
-- [[calendar.h ~ calendar ~ clock_type]]
-- [[calendar.h ~ calendar ~ datetime_type]]
-- https://en.wikipedia.org/wiki/ISO_8601
+- [ISO 8601]
+- [calendar namespace]
+- [calendar::datetime_type]
+
+[ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
+[calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type

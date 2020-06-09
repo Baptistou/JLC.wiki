@@ -20,7 +20,8 @@ The following constants are accessible through namespaces ```debug``` and ```deb
 
 ### Examples
 
-Debug flags are essentially used within ```switch``` statements such as below example :
+Debug flags are essentially used within ```switch``` statements such as below example.
+
 ```cpp
 switch(debug::flag(cout)){
     default :
@@ -40,5 +41,8 @@ switch(debug::flag(cout)){
 
 ### See also
 
-- [[debug.h ~ debug]]
-- [[debug.h ~ debug ~ flag]]
+- [debug namespace]
+- [debug::flag]
+
+[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
+[debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag

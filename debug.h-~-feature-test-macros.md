@@ -62,7 +62,7 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 | 2014          | __cpp_variable_templates          | variable templates                                               |
 | 2017          | __cpp_aggregate_bases             | extension to aggregate initialization                            |
 | 2017          | __cpp_aligned_new                 | dynamic memory allocation for over-aligned data                  |
-| 2017          | __cpp_capture_star_this           | lambda capture of *this by value as ```[=,*this]```              |
+| 2017          | __cpp_capture_star_this           | lambda capture of ```*this``` by value as ```[=,*this]```        |
 | 2017          | __cpp_deduction_guides            | class template deduction guides                                  |
 | 2017          | __cpp_enumerator_attributes       | attributes on enumerators                                        |
 | 2017          | __cpp_fold_expressions            | fold expressions                                                 |
@@ -110,5 +110,7 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 
 ### See also
 
-- [[debug.h]]
+- [debug.h]
 - https://en.cppreference.com/w/cpp/feature_test
+
+[debug]: https://github.com/Baptistou/JLC/wiki/debug.h

@@ -6,17 +6,18 @@ namespace calendar::month { typedef /* implementation defined */ month_type; }
 
 Defines integer type to store the representation of months in a year.
 
-An ISO 8601 valid ```month_type``` must have a value between 1 and 12, in which case it can be safely handled as a ```month``` parameter such as in ```datetime_type``` or ```Date``` constructor, otherwise the program is ill-formed.
+An [ISO 8601] valid ```month_type``` must have a value between 1 and 12, in which case it can be safely handled as a ```month``` parameter such as in [datetime_type][calendar::datetime_type] or [Date] constructor, otherwise the program is ill-formed.
 
 ### Member functions
 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
-| [[operator>> \| calendar.h ~ calendar ~ operators]] <br> [[operator<< \| calendar.h ~ calendar ~ operators]] | I/O stream operators for calendar types. |
+| [operator>> <br> operator<<][operators]          | I/O stream operators for calendar types.                          |
 
 ### Examples
 
-In the following example, we create a valid date with the month specified by user input :
+In the following example, we create a valid date with the month specified by user input.
+
 ```cpp
 #include <iostream>
 #include <JLC/JLC.h>
@@ -32,6 +33,7 @@ int main(){
     std::cout << Date(1,month) << std::endl;
 }
 ```
+
 ```
 month = test
 month = 0
@@ -42,10 +44,15 @@ month = february
 0001-02-01T00:00:00+0000
 ```
 
-### See also
+- [Date]
+- [ISO 8601]
+- [calendar namespace]
+- [calendar::datetime_type]
+- [debug::verify]
 
-- [[calendar.h ~ calendar]]
-- [[calendar.h ~ calendar ~ datetime_type]]
-- [[calendar.h ~ calendar ~ Date]]
-- [[debug.h ~ debug ~ verify]]
-- https://en.wikipedia.org/wiki/ISO_8601
+[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
+[ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
+[calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[debug::verify]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-verify
+[operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators

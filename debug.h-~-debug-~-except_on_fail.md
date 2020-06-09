@@ -22,7 +22,8 @@ Never throws exception.
 
 ### Examples
 
-An example of use is to throw exception when user input does not match the required type :
+An example of use is to throw exception when user input does not match the required type.
+
 ```cpp
 #include <iostream>
 #include <JLC/debug.h>
@@ -34,6 +35,7 @@ int main(){
     std::cout << num << std::endl;
 }
 ```
+
 ```
 >./test.exe
 number = 42
@@ -47,6 +49,10 @@ terminate called after throwing an instance of 'std::__ios_failure'
 
 ### See also
 
-- [[debug.h ~ debug]]
-- [[debug.h ~ debug ~ flag]]
-- [[debug.h ~ debug ~ noexcept_on_fail]]
+- [debug namespace]
+- [debug::flag]
+- [debug::noexcept_on_fail]
+
+[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
+[debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag
+[debug::noexcept_on_fail]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-noexcept_on_fail

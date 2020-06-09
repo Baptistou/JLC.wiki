@@ -23,7 +23,8 @@ If allocation fails, the iostream state is set to ```std::badbit``` which may th
 
 ### Examples
 
-In the following example, we overload ```operator<<``` and display debug information according to debug flag :
+In the following example, we overload ```operator<<``` and display debug information according to debug flag.
+
 ```cpp
 #include <iostream>
 #include <JLC/debug.h>
@@ -44,5 +45,8 @@ struct Object {
 
 ### See also
 
-- [[debug.h ~ debug]]
-- [[debug.h ~ debug ~ flag_type]]
+- [debug namespace]
+- [debug::flag_type]
+
+[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
+[debug::flag_type]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag_type

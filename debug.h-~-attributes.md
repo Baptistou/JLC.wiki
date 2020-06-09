@@ -45,7 +45,8 @@ Defines a set of C++ attributes as preprocessor macros in order to be compatible
 
 ### Examples
 
-Use of attributes in function definition :
+Use of attributes in function definition.
+
 ```cpp
 #include <JLC/debug.h>
 
@@ -55,6 +56,8 @@ constexpr int abs(int val) noexcept { return (val<0)? -val : val; }
 
 ### See also
 
-- [[debug.h]]
+- [debug]
 - https://en.cppreference.com/w/cpp/language/attributes
 - https://gcc.gnu.org/onlinedocs/gcc/Attribute-Syntax.html
+
+[debug]: https://github.com/Baptistou/JLC/wiki/debug.h

@@ -13,67 +13,117 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 
 ### Member types
 
-| Name                                             | Description                                                       |
-|--------------------------------------------------|-------------------------------------------------------------------|
-| [[clock_type \| calendar.h ~ calendar ~ clock_type]] | Defines integer type to store duration representation.        |
-| [[datetime_type \| calendar.h ~ calendar ~ datetime_type]] | Defines structure to store date/time representation.    |
-| [[year_type \| calendar.h ~ calendar ~ year_type]] | Defines integer type to store the representation of Gregorian years. |
-| [[month_type \| calendar.h ~ calendar ~ month_type]] | Defines integer type to store the representation of months in a year. |
-| [[week_of_year_type \| calendar.h ~ calendar ~ week_of_year_type]] | Defines integer type to store the representation of weeks in a year. |
-| [[week_of_month_type \| calendar.h ~ calendar ~ week_of_month_type]] | Defines integer type to store the representation of weeks in a month. |
-| [[day_of_year_type \| calendar.h ~ calendar ~ day_of_year_type]] | Defines integer type to store the representation of days in a year. |
-| [[day_of_month_type \| calendar.h ~ calendar ~ day_of_month_type]] | Defines integer type to store the representation of days in a month. |
-| [[day_of_week_type \| calendar.h ~ calendar ~ day_of_week_type]] | Defines integer type to store the representation of days of week. |
-| [[hour_type \| calendar.h ~ calendar ~ hour_type]] | Defines integer type to store the representation of hours in a day. |
-| [[minute_type \| calendar.h ~ calendar ~ minute_type]] | Defines integer type to store the representation of minutes in an hour. |
-| [[second_type \| calendar.h ~ calendar ~ second_type]] | Defines integer type to store the representation of seconds in a minute. |
-| [[milli_type \| calendar.h ~ calendar ~ milli_type]] | Defines integer type to store the representation of milliseconds in a second. |
-| [[timezone_type \| calendar.h ~ calendar ~ timezone_type]] | Defines integer type to store UTC time zone information. |
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [clock_type]            | Defines integer type to store duration representation.                                     |
+| [datetime_type]         | Defines structure to store date/time representation.                                       |
+| [year_type]             | Defines integer type to store the representation of Gregorian years.                       |
+| [month_type]            | Defines integer type to store the representation of months in a year.                      |
+| [week_of_year_type]     | Defines integer type to store the representation of weeks in a year.                       |
+| [week_of_month_type]    | Defines integer type to store the representation of weeks in a month.                      |
+| [day_of_year_type]      | Defines integer type to store the representation of days in a year.                        |
+| [day_of_month_type]     | Defines integer type to store the representation of days in a month.                       |
+| [day_of_week_type]      | Defines integer type to store the representation of days of week.                          |
+| [hour_type]             | Defines integer type to store the representation of hours in a day.                        |
+| [minute_type]           | Defines integer type to store the representation of minutes in an hour.                    |
+| [second_type]           | Defines integer type to store the representation of seconds in a minute.                   |
+| [milli_type]            | Defines integer type to store the representation of milliseconds in a second.              |
+| [timezone_type]         | Defines integer type to store UTC time zone information.                                   |
 
 ### Member functions
 
-| Name                                             | Description                                                       |
-|--------------------------------------------------|-------------------------------------------------------------------|
-| [[clock_to_datetime \| calendar.h ~ calendar ~ clock_to_datetime]] | Converts ```clock_type``` to ```datetime_type```. |
-| [[compare \| calendar.h ~ calendar ~ compare]]   | Compares two ```datetime_type```.                                 |
-| [[datetime_to_clock \| calendar.h ~ calendar ~ datetime_to_clock]] | Converts a date/time representation to ```clock_type```. |
-| [[divide \| calendar.h ~ calendar ~ divide]]     | Division operation on ```clock_type```.                           |
-| [[equals \| calendar.h ~ calendar ~ equals]]     | Returns true if two ```datetime_type``` are equal.                |
-| [[is_date \| calendar.h ~ calendar ~ is_date]]   | Returns true if the specified date representation is valid ISO 8601. |
-| [[is_datetime \| calendar.h ~ calendar ~ is_datetime]] | Returns true if the specified date/time representation is valid ISO 8601. |
-| [[is_leap_year \| calendar.h ~ calendar ~ is_leap_year]] | Returns true if the specified year is a Gregorian leap year. |
-| [[is_nan \| calendar.h ~ calendar ~ is_nan]]     | Returns true if the specified ```clock_type``` equals ```CLOCK_NAN```. |
-| [[is_time \| calendar.h ~ calendar ~ is_time]]   | Returns true if the specified time representation is valid ISO 8601. |
-| [[is_timezone \| calendar.h ~ calendar ~ is_timezone]] | Returns true if the specified UTC time zone information is valid ISO 8601. |
-| [[make_datetime \| calendar.h ~ calendar ~ make_datetime]] | Creates a valid ISO 8601 ```datetime_type```.           |
-| [[minus \| calendar.h ~ calendar ~ minus]]       | Subtract operation on ```clock_type``` and ```datetime_type```.   |
-| [[modulo \| calendar.h ~ calendar ~ modulo]]     | Modulo operation on ```clock_type```.                             |
-| [[multiply \| calendar.h ~ calendar ~ multiply]] | Multiply operation on ```clock_type``` and ```datetime_type```.   |
-| [[operator>> \| calendar.h ~ calendar ~ operators]] <br> [[operator<< \| calendar.h ~ calendar ~ operators]] | I/O stream operators for calendar types. |
-| [[period_to_clock \| calendar.h ~ calendar ~ period_to_clock]] | Converts a period representation to ```clock_type```. |
-| [[plus \| calendar.h ~ calendar ~ plus]]         | Sum operation on ```clock_type``` and ```datetime_type```.        |
-| [[timezone_to_clock \| calendar.h ~ calendar ~ timezone_to_clock]] | Converts a UTC time zone information to ```clock_type```. |
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [clock_to_datetime]     | Converts [clock_type] to [datetime_type].                                                  |
+| [compare]               | Compares two [datetime_type].                                                              |
+| [datetime_to_clock]     | Converts a date/time representation to [clock_type].                                       |
+| [divide]                | Division operation on [clock_type].                                                        |
+| [equals]                | Returns true if two [datetime_type] are equal.                                             |
+| [is_date]               | Returns true if the specified date representation is valid [ISO 8601].                     |
+| [is_datetime]           | Returns true if the specified date/time representation is valid [ISO 8601].                |
+| [is_leap_year]          | Returns true if the specified year is a Gregorian leap year.                               |
+| [is_nan]                | Returns true if the specified [clock_type] equals ```CLOCK_NAN```.                         |
+| [is_time]               | Returns true if the specified time representation is valid [ISO 8601].                     |
+| [is_timezone]           | Returns true if the specified UTC time zone information is valid [ISO 8601].               |
+| [make_datetime]         | Creates a valid [ISO 8601] [datetime_type].                                                |
+| [minus]                 | Subtract operation on [clock_type] and [datetime_type].                                    |
+| [modulo]                | Modulo operation on [clock_type].                                                          |
+| [multiply]              | Multiply operation on [clock_type] and [datetime_type].                                    |
+| [operator>> <br> operator<<][operators] | I/O stream operators for calendar types.                                   |
+| [period_to_clock]       | Converts a period representation to [clock_type].                                          |
+| [plus]                  | Sum operation on [clock_type] and [datetime_type].                                         |
+| [timezone_to_clock]     | Converts a UTC time zone information to [clock_type].                                      |
 
 ### Member namespaces
 
-| Name                                             | Description                                                       |
-|--------------------------------------------------|-------------------------------------------------------------------|
-| [[constants \| calendar.h ~ calendar ~ constants]] | Contains all calendar constants.                                |
-| [[typenames \| calendar.h ~ calendar ~ typenames]] | Contains all calendar typenames.                                |
-| [[year \| calendar.h ~ calendar ~ year_type]]    | Contains ```year_type```.                                         |
-| [[month \| calendar.h ~ calendar ~ month_type]]  | Contains ```month_type```.                                        |
-| [[week_of_year \| calendar.h ~ calendar ~ week_of_year_type]] | Contains ```week_of_year_type```.                    |
-| [[week_of_month \| calendar.h ~ calendar ~ week_of_month_type]] | Contains ```week_of_month_type```.                 |
-| [[day_of_year \| calendar.h ~ calendar ~ day_of_year_type]] | Contains ```day_of_year_type```.                       |
-| [[day_of_month \| calendar.h ~ calendar ~ day_of_month_type]] | Contains ```day_of_month_type```.                    |
-| [[day_of_week \| calendar.h ~ calendar ~ day_of_week_type]] | Contains ```day_of_week_type```.                       |
-| [[hour \| calendar.h ~ calendar ~ hour_type]]    | Contains ```hour_type```.                                         |
-| [[minute \| calendar.h ~ calendar ~ minute_type]] | Contains ```minute_type```.                                      |
-| [[second \| calendar.h ~ calendar ~ second_type]] | Contains ```second_type```.                                      |
-| [[milli \| calendar.h ~ calendar ~ milli_type]]  | Contains ```milli_type```.                                        |
-| [[timezone \| calendar.h ~ calendar ~ timezone_type]]  | Contains ```timezone_type```.                               |
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [constants]             | Contains all calendar constants.                                                           |
+| [typenames]             | Contains all calendar typenames.                                                           |
+| [year]                  | Contains [year_type].                                                                      |
+| [month]                 | Contains [month_type].                                                                     |
+| [week_of_year]          | Contains [week_of_year_type].                                                              |
+| [week_of_month]         | Contains [week_of_month_type].                                                             |
+| [day_of_year]           | Contains [day_of_year_type].                                                               |
+| [day_of_month]          | Contains [day_of_month_type].                                                              |
+| [day_of_week]           | Contains [day_of_week_type].                                                               |
+| [hour]                  | Contains [hour_type].                                                                      |
+| [minute]                | Contains [minute_type].                                                                    |
+| [second]                | Contains [second_type].                                                                    |
+| [milli]                 | Contains [milli_type].                                                                     |
+| [timezone]              | Contains [timezone_type].                                                                  |
 
 ### See also
 
-- [[calendar.h]]
-- https://en.wikipedia.org/wiki/ISO_8601
+- [ISO 8601]
+- [calendar]
+
+[ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h
+[clock_to_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_to_datetime
+[clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
+[compare]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-compare
+[constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-constants
+[datetime_to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_to_clock
+[datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[day_of_month]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_month_type
+[day_of_month_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_month_type
+[day_of_week]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_week_type
+[day_of_week_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_week_type
+[day_of_year]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_year_type
+[day_of_year_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_year_type
+[divide]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-divide
+[equals]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-equals
+[hour]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-hour_type
+[hour_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-hour_type
+[is_date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_date
+[is_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_datetime
+[is_leap_year]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_leap_year
+[is_nan]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_nan
+[is_time]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_time
+[is_timezone]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_timezone
+[make_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_datetime
+[milli]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-milli_type
+[milli_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-milli_type
+[minus]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-minus
+[minute]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-minute_type
+[minute_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-minute_type
+[modulo]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-modulo
+[month]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-month_type
+[month_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-month_type
+[multiply]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-multiply
+[operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators
+[period_to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-period_to_clock
+[plus]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-plus
+[second]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-second_type
+[second_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-second_type
+[timezone]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-timezone_type
+[timezone_to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-timezone_to_clock
+[timezone_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-timezone_type
+[typenames]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-typenames
+[week_of_month]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-week_of_month_type
+[week_of_month_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-week_of_month_type
+[week_of_year]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-week_of_year_type
+[week_of_year_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-week_of_year_type
+[year]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-year_type
+[year_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-year_type

@@ -13,15 +13,15 @@ Defines the namespace ```interval``` and provides types, constants, exceptions a
 
 ### Member types
 
-| Name                                             | Description                                                       |
-|--------------------------------------------------|-------------------------------------------------------------------|
-| [[category_type \| calendar.h ~ interval ~ category_type]] | Defines ```Interval``` category type.                   |
-| [[constant_type \| calendar.h ~ interval ~ constant_type]] | Defines ```Interval``` constant type.                   |
-| [[Interval \| calendar.h ~ interval ~ Interval]] | Defines a container class of a range of date/time representations. |
-| [[empty_interval \| calendar.h ~ exceptions]]    | Defines ```Interval``` exception.                                 |
-| [[empty_type \| calendar.h ~ interval ~ empty_type]] | Defines type to build a default ```Interval``` object.        |
-| [[exception \| calendar.h ~ exceptions]]         | Defines ```Interval``` exception.                                 |
-| [[not_an_interval \| calendar.h ~ exceptions]]   | Defines ```Interval``` exception.                                 |
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [category_type]         | Defines [Interval] category type.                                                          |
+| [constant_type]         | Defines [Interval] constant type.                                                          |
+| [Interval]              | Defines a container class of a range of date/time representations.                         |
+| [empty_interval][exceptions] | Defines [Interval] exception.                                                         |
+| [empty_type]            | Defines type to build a default [Interval] object.                                         |
+| [exception][exceptions] | Defines [Interval] exception.                                                              |
+| [not_an_interval][exceptions] | Defines [Interval] exception.                                                        |
 
 ### Member functions
 
@@ -29,13 +29,21 @@ None.
 
 ### Member namespaces
 
-| Name                                             | Description                                                       |
-|--------------------------------------------------|-------------------------------------------------------------------|
-| [[category \| calendar.h ~ interval ~ category_type]] | Contains all interval categories.                            |
-| [[constants \| calendar.h ~ interval ~ constant_type]] | Contains all interval constants.                            |
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [category]              | Contains all interval categories.                                                          |
+| [constants]             | Contains all interval constants.                                                           |
 
 ### See also
 
-- [[calendar.h]]
-- [[calendar.h ~ interval ~ Interval]]
+- [calendar]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)
+
+[Interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-Interval
+[calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h
+[category]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-category_type
+[category_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-category_type
+[constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-constant_type
+[constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-constant_type
+[empty_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-empty_type
+[exceptions]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-exceptions

@@ -23,7 +23,8 @@ The following constants are accessible through namespaces ```period``` and ```pe
 
 ### Examples
 
-```Date``` constants take into consideration gregorian calendar constraints in arithmetics whereas ```Period``` constants have fixed duration.
+[Date] constants take into consideration gregorian calendar constraints in arithmetics whereas [Period] constants have fixed duration.
+
 ```cpp
 #include <iostream>
 #include <JLC/JLC.h>
@@ -37,6 +38,7 @@ int main(){
     std::cout << date2 << std::endl;
 }
 ```
+
 ```
 2000-03-01T00:00:00+0000
 2000-03-03T00:00:00+0000
@@ -44,6 +46,14 @@ int main(){
 
 ### See also
 
-- [[calendar.h ~ date]]
-- [[calendar.h ~ date ~ constant_type]]
-- [[calendar.h ~ interval ~ constant_type]]
+- [Date]
+- [Period]
+- [date::constant_type]
+- [interval::constant_type]
+- [period namespace]
+
+[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
+[Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-Period
+[date::constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-constant_type
+[interval::constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-constant_type
+[period namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period

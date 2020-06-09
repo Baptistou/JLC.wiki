@@ -3,7 +3,7 @@ Welcome to the JLC wiki !
 | File                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
 | [[array.h]]             | Definition of fixed-size iterable container class.                                         |
-| [[calendar.h]]          | Utility for ISO 8601 date/time, period and interval manipulation.                          |
+| [[calendar.h]]          | Utility for [ISO 8601] date/time, period and interval manipulation.                        |
 | [[collection.h]]        | Definition of variable-size iterable container class implemented as singly-linked node list. |
 | [[containers.h]]        | Utility for container manipulation.                                                        |
 | [[debug.h]]             | Utility for compiler diagnostics, feature tests, attributes, keywords and I/O manipulation. |
@@ -17,3 +17,5 @@ Welcome to the JLC wiki !
 | [[stack.h]]             | Definition of LIFO container class extending Collection.                                   |
 | [[stream.h]]            | Definition of lazy-evaluable container class extending Collection.                         |
 | [[string.h]]            | Definition of character sequence container class.                                          |
+
+[ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601

@@ -5,15 +5,16 @@ static constexpr null_type null = null_type();
 
 ### Description
 
-Defines type to build a default ```Date``` object.
+Defines type to build a default [Date] object.
 
-A null date is the earliest possible date in Gregorian calendar i.e. the first date of *Anno Domini*.
-It is represented in ISO 8601 as ```0001-01-01T00:00:00+0000``` and is in a valid state, thus its manipulation never throws exceptions as opposed to a null string.
-Casting a null date to ```Period``` class results in a null period and vice-versa.
+A null [Date] is the earliest possible date in Gregorian calendar i.e. the first date of [Anno Domini].
+It is represented in [ISO 8601] as ```0001-01-01T00:00:00+0000``` and is in a valid state, thus its manipulation never throws exceptions as opposed to a null [String].
+Casting a null [Date] to [Period] results in a null [Period] and vice-versa.
 
 ### Examples
 
-The following statements are equivalent but the first better expresses the intent :
+The following statements are equivalent but the first better expresses the intent.
+
 ```cpp
 Date date1 = date::null;                     //null date equals to null period
 Date date2 = {};                             //C++11 default initialization
@@ -26,7 +27,18 @@ Date date7 = Date("0001-01-01");             //ISO 8601
 
 ### See also
 
-- [[calendar.h ~ date]]
-- [[calendar.h ~ period ~ null_type]]
-- https://en.wikipedia.org/wiki/ISO_8601
-- https://en.wikipedia.org/wiki/Anno_Domini
+- [Anno Domini]
+- [Date]
+- [ISO 8601]
+- [Period]
+- [String]
+- [date namespace]
+- [period::null_type]
+
+[Anno Domini]: https://en.wikipedia.org/wiki/Anno_Domini
+[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
+[ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-Period
+[String]: https://github.com/Baptistou/JLC/wiki/string.h
+[date namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date
+[period::null_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-null_type

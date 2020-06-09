@@ -22,7 +22,8 @@ Never throws exception.
 
 ### Examples
 
-In the following example, we check if user correctly inputs a number :
+In the following example, we check if user correctly inputs a number.
+
 ```cpp
 #include <iostream>
 #include <JLC/debug.h>
@@ -35,6 +36,7 @@ int main(){
     else std::cout << "INPUT ERROR" << std::endl;
 }
 ```
+
 ```
 >./test.exe
 number = 42
@@ -47,6 +49,10 @@ INPUT ERROR
 
 ### See also
 
-- [[debug.h ~ debug]]
-- [[debug.h ~ debug ~ flag]]
-- [[debug.h ~ debug ~ except_on_fail]]
+- [debug namespace]]
+- [debug::except_on_fail]
+- [debug::flag]
+
+[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
+[debug::except_on_fail]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-except_on_fail
+[debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag

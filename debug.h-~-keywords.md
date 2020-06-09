@@ -44,7 +44,8 @@ Defines a set of C++ keywords as preprocessor macros in order to be compatible w
 
 ### Examples
 
-The following code compiles in C++98 :
+The following code compiles in C++98.
+
 ```cpp
 #include <JLC/debug.h>
 
@@ -53,5 +54,7 @@ constexpr int abs(int val) noexcept { return (val<0)? -val : val; }
 
 ### See also
 
-- [[debug.h]]
+- [debug]
 - https://en.cppreference.com/w/cpp/keyword
+
+[debug]: https://github.com/Baptistou/JLC/wiki/debug.h

@@ -22,7 +22,8 @@ Never throws exception.
 
 ### Examples
 
-In the following example, we loop until user input a valid integer :
+In the following example, we loop until user input a valid integer.
+
 ```cpp
 #include <iostream>
 #include <JLC/debug.h>
@@ -36,6 +37,7 @@ int main(){
     std::cout << num << std::endl;
 }
 ```
+
 ```
 num = test
 num = 42
@@ -44,4 +46,6 @@ num = 42
 
 ### See also
 
-- [[debug.h ~ debug]]
+- [debug namespace]
+
+[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
