@@ -4,7 +4,7 @@ constexpr datetime_type make_datetime(int year, int month=1, int day=1, int hour
 
 ### Description
 
-Creates a valid [ISO 8601] [datetime_type][calendar::datetime_type].
+Initializes a valid [ISO 8601] [datetime_type][calendar::datetime_type] structure.
 
 ### Parameters
 
@@ -53,7 +53,9 @@ Week of year = 50
 - [ISO 8601]
 - [calendar namespace]
 - [calendar::datetime_type]
+- [calendar::make_duration]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[calendar::make_duration]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_duration
