@@ -20,8 +20,8 @@ Initializes a [duration_type][calendar::duration_type] structure.
 
 ### Return value
 
-Sums all specified parameters and returns a [duration_type][calendar::duration_type] object with all its members initialized.
-If the sum exceeds calendar max duration, returns a default initialized [duration_type][calendar::duration_type].
+Sums all the specified parameters and returns a [duration_type][calendar::duration_type] object with all its members initialized.
+If the sum exceeds the maximum value of a [duration_type][calendar::duration_type], returns a default initialized [duration_type][calendar::duration_type].
 
 ### Exceptions
 
