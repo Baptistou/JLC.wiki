@@ -35,11 +35,13 @@ int main(){
 ```
 
 ```
+>./test.exe
 wday = test
 wday = 0
 wday = 2
 Today is Tuesday
 
+>./test.exe
 wday = tuesday
 Today is Tuesday
 ```
