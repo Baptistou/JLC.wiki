@@ -9,6 +9,8 @@ Defines structure to store human-readable duration representation.
 The helper function [calendar::make_duration] permits to easily initialize a ```duration_type``` structure by calculating default values for other members.
 If one member is initialized with a value outside of its predefined range, the program is ill-formed and might result in undefined behaviour.
 
+The maximum value for a ```duration_type``` is ```P292471208Y7M4W2DT7H12M55.807S```.
+
 ### Member variables
 
 | Name               | Value                        | Description                                                      |
