@@ -4,7 +4,7 @@ struct datetime_type;
 
 ### Description
 
-Defines structure to store date/time representation.
+Defines structure to store human-readable date/time representation.
 
 Not all members below need to be initialized in order to be handled by calendar functions.
 The helper function [calendar::make_datetime] permits to easily initialize a ```datetime_type``` structure by calculating default values for other members.
@@ -52,9 +52,11 @@ Week of year = 50
 - [ISO 8601]
 - [calendar namespace]
 - [calendar::clock_type]
+- [calendar::duration_type]
 - [calendar::make_datetime]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
+[calendar::duration_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_type
 [calendar::make_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_datetime
