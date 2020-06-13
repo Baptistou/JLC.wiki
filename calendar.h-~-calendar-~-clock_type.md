@@ -4,7 +4,7 @@ typedef /* implementation defined */ clock_type;
 
 ### Description
 
-Defines integer type to store duration representation.
+Defines integer type to store raw time information.
 
 ```clock_type``` has a size of at least 64 bits and represents milliseconds within a range from ```CLOCK_MIN``` to ```CLOCK_MAX```.
 It is used internally by :
@@ -47,6 +47,7 @@ Unix Time = 1584090497000
 - [calendar macros]
 - [calendar namespace]
 - [calendar::datetime_type]
+- [calendar::duration_type]
 
 [Anno Domini]: https://en.wikipedia.org/wiki/Anno_Domini
 [Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
@@ -56,3 +57,4 @@ Unix Time = 1584090497000
 [calendar macros]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-macros
 [calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[calendar::duration_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_type
