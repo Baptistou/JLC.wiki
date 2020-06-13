@@ -15,8 +15,9 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [clock_type]            | Defines integer type to store duration representation.                                     |
-| [datetime_type]         | Defines structure to store date/time representation.                                       |
+| [clock_type]            | Defines integer type to store raw time information.                                        |
+| [datetime_type]         | Defines structure to store human-readable date/time representation.                        |
+| [duration_type]         | Defines structure to store human-readable duration representation.                         |
 | [year_type]             | Defines integer type to store the representation of Gregorian years.                       |
 | [month_type]            | Defines integer type to store the representation of months in a year.                      |
 | [week_of_year_type]     | Defines integer type to store the representation of weeks in a year.                       |
@@ -35,17 +36,20 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
 | [clock_to_datetime]     | Converts [clock_type] to [datetime_type].                                                  |
-| [compare]               | Compares two [datetime_type].                                                              |
-| [datetime_to_clock]     | Converts a date/time representation to [clock_type].                                       |
+| [clock_to_duration]     | Converts [clock_type] to [duration_type].                                                  |
+| [compare]               | Compares two [datetime_type] or [duration_type].                                           |
+| [datetime_to_clock]     | Converts a [datetime_type] to [clock_type].                                                |
+| [duration_to_clock]     | Converts a [duration_type] to [clock_type].                                                |
 | [divide]                | Division operation on [clock_type].                                                        |
-| [equals]                | Returns true if two [datetime_type] are equal.                                             |
+| [equals]                | Returns true if two [datetime_type] or [duration_type] are equal.                          |
 | [is_date]               | Returns true if the specified date representation is valid [ISO 8601].                     |
 | [is_datetime]           | Returns true if the specified date/time representation is valid [ISO 8601].                |
 | [is_leap_year]          | Returns true if the specified year is a Gregorian leap year.                               |
 | [is_nan]                | Returns true if the specified [clock_type] equals ```CLOCK_NAN```.                         |
 | [is_time]               | Returns true if the specified time representation is valid [ISO 8601].                     |
 | [is_timezone]           | Returns true if the specified UTC time zone information is valid [ISO 8601].               |
-| [make_datetime]         | Creates a valid [ISO 8601] [datetime_type].                                                |
+| [make_datetime]         | Initializes a valid [ISO 8601] [datetime_type] structure.                                  |
+| [make_duration]         | Initializes a [duration_type] structure.                                                   |
 | [minus]                 | Subtract operation on [clock_type] and [datetime_type].                                    |
 | [modulo]                | Modulo operation on [clock_type].                                                          |
 | [multiply]              | Multiply operation on [clock_type] and [datetime_type].                                    |
@@ -81,6 +85,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h
 [clock_to_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_to_datetime
+[clock_to_duration]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_to_duration
 [clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
 [compare]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-compare
 [constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-constants
@@ -93,6 +98,8 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 [day_of_year]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_year_type
 [day_of_year_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-day_of_year_type
 [divide]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-divide
+[duration_to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_to_clock
+[duration_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_type
 [equals]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-equals
 [hour]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-hour_type
 [hour_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-hour_type
@@ -103,6 +110,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 [is_time]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_time
 [is_timezone]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_timezone
 [make_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_datetime
+[make_duration]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_duration
 [milli]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-milli_type
 [milli_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-milli_type
 [minus]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-minus
