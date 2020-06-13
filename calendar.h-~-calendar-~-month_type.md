@@ -35,11 +35,13 @@ int main(){
 ```
 
 ```
+>./test.exe
 month = test
 month = 0
 month = 2
 0001-02-01T00:00:00+0000
 
+>./test.exe
 month = february
 0001-02-01T00:00:00+0000
 ```
