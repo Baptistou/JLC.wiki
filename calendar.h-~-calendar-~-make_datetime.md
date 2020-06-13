@@ -1,5 +1,5 @@
 ```cpp
-constexpr datetime_type make_datetime(int year, int month=1, int day=1, int hour=0, int min=0, int sec=0, int milli=0, int utctz=0) noexcept;
+constexpr datetime_type make_datetime(int year=1, int month=1, int day=1, int hour=0, int min=0, int sec=0, int milli=0, int utctz=0) noexcept;
 ```
 
 ### Description
@@ -8,10 +8,8 @@ Initializes a valid [ISO 8601] [datetime_type][calendar::datetime_type] structur
 
 ### Parameters
 
-(Mandatory)
-- ```year``` --> Year from 1 to 292277025
-
 (Optional)
+- ```year``` --> Year from 1 to 292277025
 - ```month``` --> Month from 1 to 12
 - ```day``` --> Day of month from 1 to 31
 - ```hour``` --> Hour from 0 to 23
