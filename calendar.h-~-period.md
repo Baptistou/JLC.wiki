@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace period { /* declarations */ }
 ```
 

@@ -1,4 +1,4 @@
-```cpp
+```c++
 std::ios& reset(std::ios &ios) noexcept;
 ```
 
@@ -26,7 +26,7 @@ Never throws exception. If [debug::save] has never been called, behaviour is und
 
 In the following example, we overload ```operator<<``` and apply specific formatting without affecting the rest of our program.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

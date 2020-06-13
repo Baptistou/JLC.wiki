@@ -1,4 +1,4 @@
-```cpp
+```c++
 #define KEYWORD /* implementation defined */
 ```
 
@@ -8,7 +8,7 @@ Defines a set of C++ keywords as preprocessor macros in order to be compatible w
 
 ### Implementation
 
-```cpp
+```c++
 //C++11 final & override specifiers
 #ifndef __cpp_override_control
 #define final
@@ -46,7 +46,7 @@ Defines a set of C++ keywords as preprocessor macros in order to be compatible w
 
 The following code compiles in C++98.
 
-```cpp
+```c++
 #include <JLC/debug.h>
 
 constexpr int abs(int val) noexcept { return (val<0)? -val : val; }

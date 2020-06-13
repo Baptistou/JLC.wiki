@@ -1,4 +1,4 @@
-```cpp
+```c++
 #include <JLC/JLC.h>
 ```
 
@@ -16,7 +16,7 @@ Every JLC files define their own namespace and they can be safely included insid
 
 ### Implementation
 
-```cpp
+```c++
 #ifndef JLC_H
 #define JLC_H
 
@@ -63,7 +63,7 @@ namespace JLC {
 
 Enable every features of JLC
 
-```cpp
+```c++
 #include <JLC/JLC.h>
 using namespace JLC;
 
@@ -75,7 +75,7 @@ int main(){
 
 OR enable only minimal requirement for [string].
 
-```cpp
+```c++
 #include <cctype>
 #include <cstdio>
 #include <cstdlib>

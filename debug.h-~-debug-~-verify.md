@@ -1,4 +1,4 @@
-```cpp
+```c++
 bool debug::verify(std::istream &ios) noexcept;
 ```
 
@@ -24,7 +24,7 @@ Never throws exception.
 
 In the following example, we loop until user input a valid integer.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

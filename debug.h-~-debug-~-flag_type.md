@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace debug::flags { enum flag_type /* implementation defined */ }
 ```
 
@@ -22,7 +22,7 @@ The following constants are accessible through namespaces ```debug``` and ```deb
 
 Debug flags are essentially used within ```switch``` statements such as below example.
 
-```cpp
+```c++
 switch(debug::flag(cout)){
     default :
     case debug::on : //...

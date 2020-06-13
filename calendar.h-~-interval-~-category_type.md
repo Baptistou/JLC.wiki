@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace interval::category { typedef /* implementation defined */ category_type; }
 ```
 
@@ -19,7 +19,7 @@ The following constants are accessible through namespaces ```interval``` and ```
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

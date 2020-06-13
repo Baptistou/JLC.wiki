@@ -1,4 +1,4 @@
-```cpp
+```c++
 struct datetime_type;
 ```
 
@@ -31,7 +31,7 @@ The maximum value for ```datetime_type``` is ```292277025-08-18T07:12:55.807+000
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

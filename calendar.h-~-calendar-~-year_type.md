@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace calendar::year { typedef /* implementation defined */ year_type; }
 ```
 
@@ -18,7 +18,7 @@ An [ISO 8601] valid ```year_type``` must have a value between 1 and 292277025, i
 
 In the following example, we create a valid date with the year specified by user input.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

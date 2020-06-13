@@ -1,4 +1,4 @@
-```cpp
+```c++
 std::ios& save(std::ios &ios) noexcept;
 ```
 
@@ -27,7 +27,7 @@ Never throws exception.
 
 In the following example, we overload operator<< and apply specific formatting without affecting the rest of our program.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

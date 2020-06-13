@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace calendar::day_of_week { typedef /* implementation defined */ day_of_week_type; }
 ```
 
@@ -18,7 +18,7 @@ An [ISO 8601] valid ```day_of_week_type``` must have a value between 1 and 7, in
 
 In the following example, the user inputs the day of the week.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

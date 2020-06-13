@@ -1,4 +1,4 @@
-```cpp
+```c++
 template <short flag> std::ios& level(std::ios &ios) noexcept;
 ```
 
@@ -21,7 +21,7 @@ Never throws exception. If call to [debug::flag] fails, the debug flag is unchan
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

@@ -1,4 +1,4 @@
-```cpp
+```c++
 typedef /* implementation defined */ clock_type;
 ```
 
@@ -16,7 +16,7 @@ It is used internally by :
 
 Displays total ellapsed milliseconds since [Anno Domini] and since [Unix Epoch].
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

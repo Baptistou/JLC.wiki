@@ -1,4 +1,4 @@
-```cpp
+```c++
 flag_type& flag(std::ios &ios);
 ```
 
@@ -25,7 +25,7 @@ If allocation fails, the iostream state is set to ```std::badbit``` which may th
 
 In the following example, we overload ```operator<<``` and display debug information according to debug flag.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace calendar::day_of_year { typedef /* implementation defined */ day_of_year_type; }
 ```
 
@@ -18,7 +18,7 @@ An [ISO 8601] valid ```day_of_year_type``` must have a value between 1 and 366, 
 
 In the following example, we display today's day of year.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

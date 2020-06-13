@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace calendar::week_of_year { typedef /* implementation defined */ week_of_year_type; }
 ```
 
@@ -18,7 +18,7 @@ An [ISO 8601] valid ```week_of_year_type``` must have a value between 1 and 53, 
 
 In the following example, we display today's week of year.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

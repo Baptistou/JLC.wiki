@@ -1,4 +1,4 @@
-```cpp
+```c++
 #include <JLC/map.h>
 ```
 

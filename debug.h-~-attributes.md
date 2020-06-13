@@ -1,4 +1,4 @@
-```cpp
+```c++
 #define ATTRIBUTE /* implementation defined */
 #define ATTRIBUTE(args...) /* implementation defined */
 ```
@@ -47,7 +47,7 @@ Defines a set of C++ attributes as preprocessor macros in order to be compatible
 
 Use of attributes in function definition.
 
-```cpp
+```c++
 #include <JLC/debug.h>
 
 NODISCARD NOTHROW PURE

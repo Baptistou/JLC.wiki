@@ -1,4 +1,4 @@
-```cpp
+```c++
 std::ios& except_on_fail(std::ios &ios) noexcept;
 ```
 
@@ -24,7 +24,7 @@ Never throws exception.
 
 An example of use is to throw exception when user input does not match the required type.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

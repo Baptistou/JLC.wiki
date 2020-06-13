@@ -1,4 +1,4 @@
-```cpp
+```c++
 struct duration_type;
 ```
 
@@ -26,7 +26,7 @@ The maximum value for a ```duration_type``` is ```P292471208Y7M4W2DT7H12M55.807S
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace interval::constants { typedef Interval const constant_type; }
 ```
 
@@ -18,7 +18,7 @@ The following constants are accessible through namespaces ```interval``` and ```
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include "JLC.h"
 using namespace JLC;

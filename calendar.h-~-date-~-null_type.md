@@ -1,4 +1,4 @@
-```cpp
+```c++
 typedef /* implementation defined */ null_type;
 static constexpr null_type null = null_type();
 ```
@@ -15,7 +15,7 @@ Casting a null [Date] to [Period] results in a null [Period] and vice-versa.
 
 The following statements are equivalent but the first better expresses the intent.
 
-```cpp
+```c++
 Date date1 = date::null;                     //null date equals to null period
 Date date2 = {};                             //C++11 default initialization
 Date date3 = Date();                         //default date

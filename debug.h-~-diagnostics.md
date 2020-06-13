@@ -1,4 +1,4 @@
-```cpp
+```c++
 #pragma GCC diagnostic warning /* implementation defined */
 ```
 
@@ -208,7 +208,7 @@ The macro ```DEBUG``` must be defined to enable the diagnostics.
 
 ### Examples
 
-```cpp
+```c++
 //debug diagnostics enabled
 g++ -c test.cpp -DDEBUG
 clang++ -c test.cpp -DDEBUG

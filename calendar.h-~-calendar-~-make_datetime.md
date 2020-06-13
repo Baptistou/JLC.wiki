@@ -1,4 +1,4 @@
-```cpp
+```c++
 constexpr datetime_type make_datetime(int year=1, int month=1, int day=1, int hour=0, int min=0, int sec=0, int milli=0, int utctz=0) noexcept;
 ```
 
@@ -28,7 +28,7 @@ Never throws exception.
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include "JLC.h"
 using namespace JLC;

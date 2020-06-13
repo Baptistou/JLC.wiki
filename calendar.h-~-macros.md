@@ -1,4 +1,4 @@
-```cpp
+```c++
 #define CONSTANT /* implementation defined */
 ```
 

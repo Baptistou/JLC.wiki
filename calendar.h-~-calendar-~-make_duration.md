@@ -1,4 +1,4 @@
-```cpp
+```c++
 constexpr duration_type make_duration(int year=0, int month=0, int week=0, int day=0, int hour=0, int min=0, int sec=0, int milli=0) noexcept;
 ```
 
@@ -29,7 +29,7 @@ Never throws exception.
 
 ### Examples
 
-```cpp
+```c++
 #include <iostream>
 #include "JLC.h"
 using namespace JLC;

@@ -1,4 +1,4 @@
-```cpp
+```c++
 std::ios& noexcept_on_fail(std::ios &ios) noexcept;
 ```
 
@@ -24,7 +24,7 @@ Never throws exception.
 
 In the following example, we check if user correctly inputs a number.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 

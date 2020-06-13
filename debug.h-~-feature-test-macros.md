@@ -1,4 +1,4 @@
-```cpp
+```c++
 #define __cpp_feature /* implementation defined */
 ```
 
@@ -92,7 +92,7 @@ Provides a set of preprocessor macros which detects the presence of C++ standard
 
 ### Examples
 
-```cpp
+```c++
 #include <JLC/debug.h>
 
 #ifdef __cpp_lambdas

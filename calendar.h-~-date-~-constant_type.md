@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace date::constants { typedef Date const constant_type; }
 ```
 
@@ -25,7 +25,7 @@ The following constants are accessible through namespaces ```date``` and ```date
 
 [Date] constants take into consideration gregorian calendar constraints in arithmetics whereas [Period] constants have fixed duration.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

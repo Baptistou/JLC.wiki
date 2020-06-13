@@ -1,4 +1,4 @@
-```cpp
+```c++
 typedef /* implementation defined */ empty_type;
 static constexpr empty_type empty = empty_type();
 ```
@@ -19,7 +19,7 @@ An empty interval is not in a valid state thus its manipulation might throw [emp
 
 The following statements are equivalent but the first better expresses the intent.
 
-```cpp
+```c++
 Interval interval1 = interval::empty;   //empty interval
 Interval interval2 = {};                //C++11 default initialization
 Interval interval3 = Interval();        //default interval

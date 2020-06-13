@@ -1,4 +1,4 @@
-```cpp
+```c++
 namespace calendar::month { typedef /* implementation defined */ month_type; }
 ```
 
@@ -18,7 +18,7 @@ An [ISO 8601] valid ```month_type``` must have a value between 1 and 12, in whic
 
 In the following example, we create a valid date with the month specified by user input.
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/JLC.h>
 using namespace JLC;

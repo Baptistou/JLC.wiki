@@ -1,4 +1,4 @@
-```cpp
+```c++
 struct exception;
 ```
 
@@ -55,7 +55,7 @@ calendar::exception
 
 ### Member functions
 
-```cpp
+```c++
 exception(const std::string &msg);           //(1)
 virtual ~exception() noexcept;               //(2)
 virtual const char* what() const noexcept;   //(3)
@@ -69,7 +69,7 @@ virtual const char* what() const noexcept;   //(3)
 
 The following example shows different ways to catch [Date] exceptions from the most specific to the most generic.
 
-```cpp
+```c++
 #include <JLC/JLC.h>
 using namespace JLC;
 

@@ -1,4 +1,4 @@
-```cpp
+```c++
 typedef /* implementation defined */ null_type;
 static constexpr null_type null = null_type();
 ```
@@ -18,7 +18,7 @@ Moreover, the [ISO 8601] representation of a null period is not specified, thus 
 
 The following statements are equivalent but the first better expresses the intent.
 
-```cpp
+```c++
 Period period1 = period::null;                     //null period equals to null date
 Period period2 = {};                               //C++11 default initialization
 Period period3 = Period();                         //default period

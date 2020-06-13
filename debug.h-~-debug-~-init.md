@@ -1,4 +1,4 @@
-```cpp
+```c++
 std::ios& init(std::ios &ios) noexcept;
 ```
 
@@ -35,7 +35,7 @@ Never throws exception.
 
 If a program starts as below
 
-```cpp
+```c++
 #include <iostream>
 #include <JLC/debug.h>
 
