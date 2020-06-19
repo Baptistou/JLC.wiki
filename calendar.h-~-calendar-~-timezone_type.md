@@ -6,7 +6,7 @@ namespace calendar::timezone { typedef /* implementation defined */ timezone_typ
 
 Defines integer type to store [UTC time zone] information.
 
-An [ISO 8601] valid ```timezone_type``` contains a sign (+ or -) and 1 to 4 digits, 2 digits representing hour offset in a range from -18 to +18 followed by 2 digits representing minute offset which must equals 00, 15, 30 or 45.
+An [ISO 8601] valid ```timezone_type``` is a signed (+ or -) integer containing 1 to 4 digits, 2 digits representing hour offset in a range from -18 to +18 followed by 2 digits representing minute offset which must equals 00, 15, 30 or 45.
 It can be safely handled as a ```utctz``` parameter such as in [datetime_type][calendar::datetime_type] or [Date] constructor, otherwise the program is ill-formed.
 
 For example :
