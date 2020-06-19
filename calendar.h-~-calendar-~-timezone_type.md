@@ -1,0 +1,74 @@
+```c++
+namespace calendar::timezone { typedef /* implementation defined */ timezone_type; }
+```
+
+### Description
+
+Defines integer type to store [UTC time zone] information.
+
+An [ISO 8601] valid ```timezone_type``` contains a sign (+ or -) and 1 to 4 digits, 2 digits representing hour offset in a range from -18 to +18 followed by 2 digits representing minute offset which must equals 00, 15, 30 or 45.
+It can be safely handled as a ```utctz``` parameter such as in [datetime_type][calendar::datetime_type] or [Date] constructor, otherwise the program is ill-formed.
+
+For example :
+- ```+0```, ```+100```, ```-315```, ```+1230```, ```-945``` are valid time zone offsets.
+- ```+1```, ```+10```, ```+123```, ```+1234```, ```-1900```, ```+1900``` are not valid time zone offsets.
+- ```-0500``` is in octal base thus not a valid time zone offset.
+
+### Member constants
+
+| Name               | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| ```UTC```          | Represents the zero or zulu [UTC time zone].                                                      |
+| ```UTCLTZ```       | Represents the local machine specific [UTC time zone], which equals to the current time zone plus [Daylight Saving Time]. |
+
+### Member functions
+
+| Name                                             | Description                                                       |
+|--------------------------------------------------|-------------------------------------------------------------------|
+| [operator+ <br> operator-][operators]            | Arithmetic operators for ```timezone_type```.                     |
+| [operator>> <br> operator<<][operators]          | I/O stream operators for calendar types.                          |
+
+### Examples
+
+In the following example, we display today's date in different time zones.
+
+```c++
+#include <iostream>
+#include <JLC/JLC.h>
+using namespace JLC;
+using namespace calendar::timezone;
+
+int main(){
+    const Date today = Date::now();
+    std::cout << "Local    = " << (today & UTCLTZ) << std::endl;
+    std::cout << "London   = " << (today & UTC) << std::endl;
+    std::cout << "New York = " << (today & UTC-500) << std::endl;
+    std::cout << "Tehran   = " << (today & UTC+330) << std::endl;
+    std::cout << "Sydney   = " << (today & UTC+1000) << std::endl;
+}
+```
+
+```
+Local    = 2020-06-19T14:02:27+0200
+London   = 2020-06-19T12:02:27+0000
+New York = 2020-06-19T07:02:27-0500
+Tehran   = 2020-06-19T15:32:27+0330
+Sydney   = 2020-06-19T22:02:27+1000
+```
+
+### See also
+
+- [Date]
+- [Daylight Saving Time]
+- [ISO 8601]
+- [UTC time zone]
+- [calendar namespace]
+- [calendar::datetime_type]
+
+[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
+[Daylight Saving Time]: https://en.wikipedia.org/wiki/Daylight_saving_time
+[ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[UTC time zone]: https://en.wikipedia.org/wiki/Time_zone
+[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
+[calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators
