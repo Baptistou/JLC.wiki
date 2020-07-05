@@ -49,10 +49,10 @@ terminate called after throwing an instance of 'std::__ios_failure'
 
 ### See also
 
-- [debug namespace]
 - [debug::flag]
 - [debug::noexcept_on_fail]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag
 [debug::noexcept_on_fail]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-noexcept_on_fail
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

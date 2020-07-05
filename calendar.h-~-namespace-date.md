@@ -15,24 +15,24 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [constant_type]         | Defines [Date] constant type.                                                              |
-| [Date]                  | Defines a container class of a date/time representation.                                   |
-| [exception][exceptions] | Defines [Date] exception.                                                                  |
-| [invalid_format][exceptions] | Defines [Date] exception.                                                             |
-| [not_a_date][exceptions] | Defines [Date] exception.                                                                 |
-| [null_type]             | Defines type to build a default [Date] object.                                             |
+| [class Date]            | Defines a container class of a date/time representation.                                   |
+| [constant_type]         | Defines [class Date] constant type.                                                        |
+| [exception][exceptions] | Defines [class Date] exception.                                                            |
+| [invalid_format][exceptions] | Defines [class Date] exception.                                                       |
+| [not_a_date][exceptions] | Defines [class Date] exception.                                                           |
+| [null_type]             | Defines type to build a default [class Date] object.                                       |
 
 ### Member functions
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [operator""][literals]  | (EXPERIMENTAL) Returns a [Date] object from literal.                                       |
+| [operator""][literals]  | (EXPERIMENTAL) Returns a [class Date] object from literal.                                 |
 
 ### Member namespaces
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [constants]             | Contains all date constants.                                                               |
+| [constants]             | Contains all [class Date] constants.                                                       |
 | [literals]              | (EXPERIMENTAL) Contains all literal operators.                                             |
 
 ### See also
@@ -40,9 +40,9 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 - [ISO 8601]
 - [calendar]
 
-[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h
+[class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
 [constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-constant_type
 [constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-constant_type
 [exceptions]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-exceptions

@@ -8,9 +8,9 @@ Defines integer type to store raw time information.
 
 ```clock_type``` has a size of at least 64 bits and represents milliseconds within a range from ```CLOCK_MIN``` to ```CLOCK_MAX```.
 It is used internally by :
-- [Date] --> it stores the time ellapsed since [Anno Domini].
-- [Interval] --> it stores the duration between two dates.
-- [Period] --> it provides human-readable API for ```clock_type```.
+- [class Date] --> it stores the time ellapsed since [Anno Domini].
+- [class Interval] --> it stores the duration between two dates.
+- [class Period] --> it provides human-readable API for ```clock_type```.
 
 ### Examples
 
@@ -40,21 +40,21 @@ Unix Time = 1584090497000
 ### See also
 
 - [Anno Domini]
-- [Date]
-- [Interval]
-- [Period]
 - [Unix Epoch]
 - [calendar macros]
-- [calendar namespace]
 - [calendar::datetime_type]
 - [calendar::duration_type]
+- [class Date]
+- [class Interval]
+- [class Period]
+- [namespace calendar]
 
 [Anno Domini]: https://en.wikipedia.org/wiki/Anno_Domini
-[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
-[Interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-Interval
-[Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-Period
 [Unix Epoch]: https://en.wikipedia.org/wiki/Unix_time
 [calendar macros]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-macros
-[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
 [calendar::duration_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_type
+[class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
+[class Interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Interval
+[class Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Period
+[namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar

@@ -19,17 +19,15 @@ Once modifications are completed, a set can then be transformed into a [stream] 
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [set]                   | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
-| [Set]                   | Defines the class ```Set``` and provides set methods.                                      |
-| [collectors]            | Provides classes for [stream] collect operations.                                          |
+| [class Set]             | Defines the class ```Set``` and provides set methods.                                      |
+| [namespace set]         | Defines the namespace ```set``` and provides types, constants, exceptions and utility functions for set manipulation. |
 
 ### See also
 
 - [collection]
 - [stream]
 
-[Set]: https://github.com/Baptistou/JLC/wiki/set.h-~-set-~-Set
+[class Set]: https://github.com/Baptistou/JLC/wiki/set.h-~-class-Set
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[set]: https://github.com/Baptistou/JLC/wiki/set.h-~-set
+[namespace set]: https://github.com/Baptistou/JLC/wiki/set.h-~-namespace-set
 [stream]: https://github.com/Baptistou/JLC/wiki/stream.h

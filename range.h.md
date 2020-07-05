@@ -20,17 +20,15 @@ Once modifications are completed, a range can then be transformed into a [stream
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [range]                 | Defines the namespace ```range``` and provides types, constants, exceptions and utility functions for rangemanipulation. |
-| [Range]                 | Defines the class ```Range``` and provides range methods.                                  |
-| [collectors]            | Provides classes for [stream] collect operations.                                          |
+| [class Range]           | Defines the class ```Range``` and provides range methods.                                  |
+| [namespace range]       | Defines the namespace ```range``` and provides types, constants, exceptions and utility functions for rangemanipulation. |
 
 ### See also
 
 - [collection]
 - [stream]
 
-[Range]: https://github.com/Baptistou/JLC/wiki/range.h-~-range-~-Range
+[class Range]: https://github.com/Baptistou/JLC/wiki/range.h-~-class-Range
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[range]: https://github.com/Baptistou/JLC/wiki/range.h-~-range
+[namespace range]: https://github.com/Baptistou/JLC/wiki/range.h-~-namespace-range
 [stream]: https://github.com/Baptistou/JLC/wiki/stream.h

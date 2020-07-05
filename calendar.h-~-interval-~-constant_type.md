@@ -12,9 +12,9 @@ The following constants are accessible through namespaces ```interval``` and ```
 
 | Name          | Value                             | Description                                                      |
 |---------------|-----------------------------------|------------------------------------------------------------------|
-| max           | ```292277025-08-18T07:12:55.807+0000``` | The maximum ```Date``` value of the right extremity of an [Interval]. |
-| min           | ```0001-01-01T00:00:00+0000```    | The minimum ```Date``` value of the left extremity of an [Interval]. |
-| minmax        | ```0001-01-01T00:00:00+0000/292277025-08-18T07:12:55.807+0000``` | The largest possible [Interval].        |
+| max           | ```292277025-08-18T07:12:55.807+0000``` | The maximum value of the right extremity of a [class Interval]. |
+| min           | ```0001-01-01T00:00:00+0000```    | The minimum value of the left extremity of a [class Interval].   |
+| minmax        | ```0001-01-01T00:00:00+0000/292277025-08-18T07:12:55.807+0000``` | The largest possible [class Interval]. |
 
 ### Examples
 
@@ -41,10 +41,12 @@ int main(){
 
 ### See also
 
+- [class Interval]
 - [date::constant_type]
-- [interval namespace]
+- [namespace interval]
 - [period::constant_type]
 
+[class Interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Interval
 [date::constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-constant_type
-[interval namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval
+[namespace interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-interval
 [period::constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-constant_type

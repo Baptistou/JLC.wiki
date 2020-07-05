@@ -47,7 +47,7 @@ int main(){
 
 ### See also
 
-- [interval namespace]
+- [namespace interval]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)
 
-[interval namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval
+[namespace interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-interval

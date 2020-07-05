@@ -19,13 +19,13 @@ Zero-sized arrays are valid but cannot be dereferenced.
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [array]                 | Defines the namespace ```array``` and provides types, constants, exceptions and utility functions for array manipulation. |
-| [Array]                 | Defines the class ```Array``` and provides array methods.                                  |
+| [class Array]           | Defines the class ```Array``` and provides array methods.                                  |
+| [namespace array]       | Defines the namespace ```array``` and provides types, constants, exceptions and utility functions for array manipulation. |
 
 ### See also
 
 - [collection]
 
-[Array]: https://github.com/Baptistou/JLC/wiki/array.h-~-array-~-Array
-[array]: https://github.com/Baptistou/JLC/wiki/array.h-~-array
+[class Array]: https://github.com/Baptistou/JLC/wiki/array.h-~-class-Array
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
+[namespace array]: https://github.com/Baptistou/JLC/wiki/array.h-~-namespace-array

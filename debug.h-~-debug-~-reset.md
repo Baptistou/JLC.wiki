@@ -40,8 +40,8 @@ struct Object {
 
 ### See also
 
-- [debug namespace]
 - [debug::save]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [debug::save]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-save
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

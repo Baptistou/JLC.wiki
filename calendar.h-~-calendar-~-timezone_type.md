@@ -7,7 +7,7 @@ namespace calendar::timezone { typedef /* implementation defined */ timezone_typ
 Defines integer type to store [UTC time zone] information.
 
 An [ISO 8601] valid ```timezone_type``` is a signed (+ or -) integer containing 1 to 4 digits, 2 digits representing hour offset in a range from -18 to +18 followed by 2 digits representing minute offset which must equals 00, 15, 30 or 45.
-It can be safely handled as a ```utctz``` parameter such as in [datetime_type][calendar::datetime_type] or [Date] constructor, otherwise the program is ill-formed.
+It can be safely handled as a ```utctz``` parameter such as in [datetime_type][calendar::datetime_type] or [class Date] constructor, otherwise the program is ill-formed.
 
 For example :
 - ```+0```, ```+100```, ```-315```, ```+1230```, ```-945``` are valid time zone offsets.
@@ -58,17 +58,17 @@ Sydney   = 2020-06-19T22:02:27+1000
 
 ### See also
 
-- [Date]
 - [Daylight Saving Time]
 - [ISO 8601]
 - [UTC time zone]
-- [calendar namespace]
 - [calendar::datetime_type]
+- [class Date]
+- [namespace calendar]
 
-[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
 [Daylight Saving Time]: https://en.wikipedia.org/wiki/Daylight_saving_time
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [UTC time zone]: https://en.wikipedia.org/wiki/Time_zone
-[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
+[namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
 [operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators

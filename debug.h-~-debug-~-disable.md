@@ -32,10 +32,10 @@ int main(){
 
 ### See also
 
-- [debug namespace]
 - [debug::enable]
 - [debug::flag]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [debug::enable]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-enable
 [debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

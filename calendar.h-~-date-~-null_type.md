@@ -5,11 +5,11 @@ static constexpr null_type null = null_type();
 
 ### Description
 
-Defines type to build a default [Date] object.
+Defines type to build a default [class Date] object.
 
-A null [Date] is the earliest possible date in Gregorian calendar i.e. the first date of [Anno Domini].
-It is represented in [ISO 8601] as ```0001-01-01T00:00:00+0000``` and is in a valid state, thus its manipulation never throws exceptions as opposed to a null [String].
-Casting a null [Date] to [Period] results in a null [Period] and vice-versa.
+A null [date][class Date] is the earliest possible date in Gregorian calendar i.e. the first date of [Anno Domini].
+It is represented in [ISO 8601] as ```0001-01-01T00:00:00+0000``` and is in a valid state, thus its manipulation never throws exceptions as opposed to a null [string].
+Casting a null [date][class Date] to a [period][class Period] results in a null [period][class Period] and vice-versa.
 
 ### Examples
 
@@ -28,17 +28,17 @@ Date date7 = Date("0001-01-01");             //ISO 8601
 ### See also
 
 - [Anno Domini]
-- [Date]
 - [ISO 8601]
-- [Period]
-- [String]
-- [date namespace]
+- [class Date]
+- [class Period]
+- [namespace date]
 - [period::null_type]
+- [string]
 
 [Anno Domini]: https://en.wikipedia.org/wiki/Anno_Domini
-[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
-[Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-Period
-[String]: https://github.com/Baptistou/JLC/wiki/string.h
-[date namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date
+[class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
+[class Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Period
+[namespace date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-date
 [period::null_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-null_type
+[string]: https://github.com/Baptistou/JLC/wiki/string.h

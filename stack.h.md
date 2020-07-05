@@ -7,7 +7,7 @@
 Definition of LIFO container class extending Collection.
 
 LIFO = Last In First Out.
-A stack is a constrained set of elements similar to a list but provides a subset of setter methods ([push] and [pop]) and gives only access to its last element.
+A stack is a constrained set of elements similar to a list but provides a subset of setter methods ([stack::push] and [stack::pop]) and gives only access to its last element.
 Zero-sized stacks are valid but cannot be dereferenced.
 Once modifications are completed, a stack can then be transformed into a [stream] to perform search and sorting operations.
 
@@ -20,9 +20,8 @@ Once modifications are completed, a stack can then be transformed into a [stream
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [stack]                 | Defines the namespace ```stack``` and provides types, constants, exceptions and utility functions for stack manipulation. |
-| [Stack]                 | Defines the class ```Stack``` and provides stack methods.                                  |
-| [collectors]            | Provides classes for [stream] collect operations.                                          |
+| [class Stack]           | Defines the class ```Stack``` and provides stack methods.                                  |
+| [namespace stack]       | Defines the namespace ```stack``` and provides types, constants, exceptions and utility functions for stack manipulation. |
 
 ### See also
 
@@ -30,11 +29,10 @@ Once modifications are completed, a stack can then be transformed into a [stream
 - [queue]
 - [stream]
 
-[Stack]: https://github.com/Baptistou/JLC/wiki/stack.h-~-stack-~-Stack
+[class Stack]: https://github.com/Baptistou/JLC/wiki/stack.h-~-class-Stack
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[pop]: https://github.com/Baptistou/JLC/wiki/stack.h-~-stack-~-pop
-[push]: https://github.com/Baptistou/JLC/wiki/stack.h-~-stack-~-push
+[namespace stack]: https://github.com/Baptistou/JLC/wiki/stack.h-~-namespace-stack
 [queue]: https://github.com/Baptistou/JLC/wiki/queue.h
-[stack]: https://github.com/Baptistou/JLC/wiki/stack.h-~-stack
+[stack::pop]: https://github.com/Baptistou/JLC/wiki/stack.h-~-stack-~-pop
+[stack::push]: https://github.com/Baptistou/JLC/wiki/stack.h-~-stack-~-push
 [stream]: https://github.com/Baptistou/JLC/wiki/stream.h

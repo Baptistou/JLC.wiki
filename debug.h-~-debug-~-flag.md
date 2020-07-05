@@ -45,8 +45,8 @@ struct Object {
 
 ### See also
 
-- [debug namespace]
 - [debug::flag_type]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [debug::flag_type]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag_type
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

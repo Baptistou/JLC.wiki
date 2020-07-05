@@ -4,7 +4,7 @@ namespace period::constants { typedef Period const constant_type; }
 
 ### Description
 
-Defines typename ```constant_type``` and period constants.
+Defines typename ```constant_type``` and [class Period] constants.
 
 ### Constants
 
@@ -23,7 +23,7 @@ The following constants are accessible through namespaces ```period``` and ```pe
 
 ### Examples
 
-[Date] constants take into consideration gregorian calendar constraints in arithmetics whereas [Period] constants have fixed duration.
+[date][namespace date] constants take into consideration Gregorian calendar constraints in arithmetics whereas [period][namespace period] constants have fixed duration.
 
 ```c++
 #include <iostream>
@@ -46,14 +46,14 @@ int main(){
 
 ### See also
 
-- [Date]
-- [Period]
+- [class Period]
 - [date::constant_type]
 - [interval::constant_type]
-- [period namespace]
+- [namespace date]
+- [namespace period]
 
-[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
-[Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-Period
+[class Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Period
 [date::constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-constant_type
 [interval::constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-constant_type
-[period namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period
+[namespace date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-date
+[namespace period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-period

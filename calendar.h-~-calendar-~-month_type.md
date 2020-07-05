@@ -6,7 +6,7 @@ namespace calendar::month { typedef /* implementation defined */ month_type; }
 
 Defines integer type to store the representation of months in a year.
 
-An [ISO 8601] valid ```month_type``` must have a value between 1 and 12, in which case it can be safely handled as a ```month``` parameter such as in [datetime_type][calendar::datetime_type] or [Date] constructor, otherwise the program is ill-formed.
+An [ISO 8601] valid ```month_type``` must have a value between 1 and 12, in which case it can be safely handled as a ```month``` parameter such as in [datetime_type][calendar::datetime_type] or [class Date] constructor, otherwise the program is ill-formed.
 
 ### Member functions
 
@@ -46,15 +46,15 @@ month = february
 0001-02-01T00:00:00+0000
 ```
 
-- [Date]
 - [ISO 8601]
-- [calendar namespace]
 - [calendar::datetime_type]
+- [class Date]
 - [debug::verify]
+- [namespace calendar]
 
-[Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-Date
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
-[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
 [debug::verify]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-verify
+[namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
 [operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators

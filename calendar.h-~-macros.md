@@ -13,7 +13,7 @@ Provides a set of constants as preprocessor macros.
 | CLOCK_MAX               | ```0x7FFFFFFFFFFFFFFFLL``` | The maximum value of [clock_type][calendar::clock_type].      |
 | CLOCK_MIN               | ```0x8000000000000001LL``` | The minimum value of [clock_type][calendar::clock_type].      |
 | CLOCK_NAN               | ```0x8000000000000000LL``` | The reserved value of [clock_type][calendar::clock_type] for *Not a Number* representation. |
-| CLOCK_UNIX_EPOCH        | ```62135596800000LL```  | Time elapsed from *Anno Domini* to *Unix Epoch* = 0001-01-01 => 1970-01-01. |
+| CLOCK_UNIX_EPOCH        | ```62135596800000LL```  | Time elapsed from [Anno Domini] to [Unix Epoch] = 0001-01-01 => 1970-01-01. |
 | CLOCK_GREGORIAN         | ```31556952000LL```     | An average duration of one Gregorian year = 365.2425 days.       |
 | CLOCK_YEAR              | ```31536000000LL```     | A duration of one year = 365 days.                               |
 | CLOCK_MONTH             | ```2678400000LL```      | A duration of one month = 31 days.                               |
@@ -39,10 +39,14 @@ Provides a set of constants as preprocessor macros.
 
 ### See also
 
+- [Anno Domini]
 - [ISO 8601]
+- [Unix Epoch]
 - [calendar::clock_type]
 - [calendar]
 
+[Anno Domini]: https://en.wikipedia.org/wiki/Anno_Domini
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[Unix Epoch]: https://en.wikipedia.org/wiki/Unix_time
 [calendar::clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
 [calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h

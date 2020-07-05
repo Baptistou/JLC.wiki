@@ -51,11 +51,11 @@ int main(){
 ### See also
 
 - [ISO 8601]
-- [calendar namespace]
 - [calendar::duration_type]
 - [calendar::make_datetime]
+- [namespace calendar]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
-[calendar namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar
 [calendar::duration_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_type
 [calendar::make_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_datetime
+[namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar

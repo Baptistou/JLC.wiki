@@ -5,14 +5,16 @@ static constexpr null_type null = null_type();
 
 ### Description
 
-Defines type to build a default [Period] object.
+Defines type to build a default [class Period] object.
 
 A period is the measurement of an interval of time between two dates.
 From its mathematical definition, an interval for which the two endpoints are equal is not an interval but a singleton.
 As a result, a zero or null period is an abstract concept i.e. a period of time ellapsed between two dates which are equal is not a period.
 
-Even if a null period is in a valid state i.e. its manipulation will never throw exceptions as opposed to a null string, keep in mind that it has a special meaning of "default value", "uninitialized value" or "no value".
-Moreover, the [ISO 8601] representation of a null period is not specified, thus it might be represented in different ways such as ```PT0S```, ```PT0M```, ```PT0H```, ```P0D```, ```P0Y``` ect. For consistency, we use ```NULL``` to represent a null period.
+Even if a null [period][class Period] is in a valid state i.e. its manipulation will never throw exceptions as opposed to a null [string], keep in mind that it has a special meaning of "default value", "uninitialized value" or "no value".
+Moreover, the [ISO 8601] representation of a null period is not specified, thus it might be represented in different ways such as ```PT0S```, ```PT0M```, ```PT0H```, ```P0D```, ```P0Y``` ect. For consistency, we use ```NULL``` to represent a null [period][class Period].
+
+Casting a null [period][class Period] to a [date][class Date] results in a null [date][class Date] and vice-versa.
 
 ### Examples
 
@@ -30,11 +32,14 @@ Period period6 = Period("PT0S");                   //ISO 8601
 ### See also
 
 - [ISO 8601]
+- [class Period]
 - [date::null_type]
-- [period namespace]
+- [namespace period]
+- [string]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
-[Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-Period
+[class Period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Period
 [date::null_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-null_type
-[period namespace]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period
+[namespace period]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-period
+[string]: https://github.com/Baptistou/JLC/wiki/string.h

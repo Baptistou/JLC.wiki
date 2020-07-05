@@ -63,10 +63,10 @@ clang++ -c test.cpp -DDEBUG=3
 
 ### See also
 
-- [debug namespace]
 - [debug::flag]
 - [debug::level]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag
 [debug::level]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-level
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

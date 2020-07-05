@@ -20,17 +20,15 @@ Once modifications are completed, a list can then be transformed into a [stream]
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [list]                  | Defines the namespace ```list``` and provides types, constants, exceptions and utility functions for list manipulation. |
-| [List]                  | Defines the class ```List``` and provides list methods.                                    |
-| [collectors]            | Provides classes for [stream] collect operations.                                          |
+| [class List]            | Defines the class ```List``` and provides list methods.                                    |
+| [namespace list]        | Defines the namespace ```list``` and provides types, constants, exceptions and utility functions for list manipulation. |
 
 ### See also
 
 - [collection]
 - [stream]
 
-[List]: https://github.com/Baptistou/JLC/wiki/list.h-~-list-~-List
+[class List]: https://github.com/Baptistou/JLC/wiki/list.h-~-class-List
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[list]: https://github.com/Baptistou/JLC/wiki/list.h-~-list
+[namespace list]: https://github.com/Baptistou/JLC/wiki/list.h-~-namespace-list
 [stream]: https://github.com/Baptistou/JLC/wiki/stream.h

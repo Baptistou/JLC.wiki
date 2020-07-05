@@ -19,17 +19,15 @@ Zero-sized streams are valid and may be dereferenced as an [optional].
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [stream]                | Defines the namespace ```stream``` and provides types, constants, exceptions and utility functions for stream manipulation. |
-| [Stream]                | Defines the class ```Stream``` and provides stream methods.                                |
-| [collectors]            | Provides classes for stream collect operations.                                            |
+| [class Stream]          | Defines the class ```Stream``` and provides stream methods.                                |
+| [namespace stream]      | Defines the namespace ```stream``` and provides types, constants, exceptions and utility functions for stream manipulation. |
 
 ### See also
 
 - [collection]
 - [optional]
 
-[Stream]: https://github.com/Baptistou/JLC/wiki/stream.h-~-stream-~-Stream
+[class Stream]: https://github.com/Baptistou/JLC/wiki/stream.h-~-class-Stream
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[optional]: https://github.com/Baptistou/JLC/wiki/containers.h-~-optional
-[stream]: https://github.com/Baptistou/JLC/wiki/stream.h-~-stream
+[namespace stream]: https://github.com/Baptistou/JLC/wiki/stream.h-~-namespace-stream
+[optional]: https://github.com/Baptistou/JLC/wiki/containers.h-~-namespace-optional

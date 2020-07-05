@@ -49,10 +49,10 @@ INPUT ERROR
 
 ### See also
 
-- [debug namespace]]
 - [debug::except_on_fail]
 - [debug::flag]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [debug::except_on_fail]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-except_on_fail
 [debug::flag]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-flag
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

@@ -20,9 +20,8 @@ Once modifications are completed, a map can then be transformed into a [stream] 
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [map]                   | Defines the namespace ```map``` and provides types, constants, exceptions and utility functions for map manipulation. |
-| [Map]                   | Defines the class ```Map``` and provides map methods.                                      |
-| [collectors]            | Provides classes for [stream] collect operations.                                          |
+| [class Map]             | Defines the class ```Map``` and provides map methods.                                      |
+| [namespace map]         | Defines the namespace ```map``` and provides types, constants, exceptions and utility functions for map manipulation. |
 
 ### See also
 
@@ -30,9 +29,8 @@ Once modifications are completed, a map can then be transformed into a [stream] 
 - [group]
 - [stream]
 
-[Map]: https://github.com/Baptistou/JLC/wiki/map.h-~-map-~-Map
+[class Map]: https://github.com/Baptistou/JLC/wiki/map.h-~-class-Map
 [collection]: https://github.com/Baptistou/JLC/wiki/collection.h
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[group]: https://github.com/Baptistou/JLC/wiki/containers.h-~-group
-[map]: https://github.com/Baptistou/JLC/wiki/map.h-~-map
+[group]: https://github.com/Baptistou/JLC/wiki/containers.h-~-namespace-group
+[namespace map]: https://github.com/Baptistou/JLC/wiki/map.h-~-namepsace-map
 [stream]: https://github.com/Baptistou/JLC/wiki/stream.h

@@ -21,13 +21,13 @@ It also provides compiler diagnostics and I/O utility functions for debugging pu
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
 | [attributes]            | Defines a set of C++ attributes as preprocessor macros in order to be compatible accross compilers and language versions. |
-| [debug]                 | Defines the namespace ```debug``` and provides utility functions for I/O manipulation.     |
 | [diagnostics]           | Executes pragma directives to enable a set of compiler diagnostics. |
 | [feature test macros]   | Provides a set of preprocessor macros which detects the presence of C++ standard features. |
 | [keywords]              | Defines a set of C++ keywords as preprocessor macros in order to be compatible with older language versions. |
+| [namespace debug]       | Defines the namespace ```debug``` and provides utility functions for I/O manipulation.     |
 
 [attributes]: https://github.com/Baptistou/JLC/wiki/debug.h-~-attributes
-[debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
 [diagnostics]: https://github.com/Baptistou/JLC/wiki/debug.h-~-diagnostics
 [feature test macros]: https://github.com/Baptistou/JLC/wiki/debug.h-~-feature-test-macros
 [keywords]: https://github.com/Baptistou/JLC/wiki/debug.h-~-keywords
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

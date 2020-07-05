@@ -21,11 +21,9 @@ Zero-sized collections are valid but cannot be dereferenced.
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [collection]            | Defines the namespace ```collection``` and provides types, constants, exceptions and utility functions for collection manipulation. |
-| [Collection]           | Defines the class ```Collection``` and provides collection methods.                         |
-| [collectors]           | Defines the namespace ```collectors``` and provides classes for stream collect operations.  |
-| [linkednode]           | Defines the namespace ```linkednode``` and provides utility functions for linked node manipulation. |
-| [LinkedNode]           | Defines the class ```LinkedNode``` and provides linked node methods.                        |
+| [class Collection]      | Defines the class ```Collection``` and provides collection methods.                        |
+| [namespace collection]  | Defines the namespace ```collection``` and provides types, constants, exceptions and utility functions for collection manipulation. |
+| [namespace collectors]  | Defines the namespace ```collectors``` and provides classes for stream collect operations. |
 
 ### See also
 
@@ -38,14 +36,12 @@ Zero-sized collections are valid but cannot be dereferenced.
 - [stack]
 - [stream]
 
-[Collection]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collection-~-Collection
-[LinkedNode]: https://github.com/Baptistou/JLC/wiki/collection.h-~-linkednode-~-LinkedNode
 [array]: https://github.com/Baptistou/JLC/wiki/array.h
-[collection]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collection
-[collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-collectors
-[linkednode]: https://github.com/Baptistou/JLC/wiki/collection.h-~-linkednode
+[class Collection]: https://github.com/Baptistou/JLC/wiki/collection.h-~-class-Collection
 [list]: https://github.com/Baptistou/JLC/wiki/list.h
 [map]: https://github.com/Baptistou/JLC/wiki/map.h
+[namespace collection]: https://github.com/Baptistou/JLC/wiki/collection.h-~-namespace-collection
+[namespace collectors]: https://github.com/Baptistou/JLC/wiki/collection.h-~-namespace-collectors
 [queue]: https://github.com/Baptistou/JLC/wiki/queue.h
 [range]: https://github.com/Baptistou/JLC/wiki/range.h
 [set]: https://github.com/Baptistou/JLC/wiki/set.h

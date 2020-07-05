@@ -46,6 +46,6 @@ num = 42
 
 ### See also
 
-- [debug namespace]
+- [namespace debug]
 
-[debug namespace]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug
+[namespace debug]: https://github.com/Baptistou/JLC/wiki/debug.h-~-namespace-debug

@@ -15,13 +15,13 @@ Defines the namespace ```interval``` and provides types, constants, exceptions a
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [category_type]         | Defines [Interval] category type.                                                          |
-| [constant_type]         | Defines [Interval] constant type.                                                          |
-| [Interval]              | Defines a container class of a range of date/time representations.                         |
-| [empty_interval][exceptions] | Defines [Interval] exception.                                                         |
-| [empty_type]            | Defines type to build a default [Interval] object.                                         |
-| [exception][exceptions] | Defines [Interval] exception.                                                              |
-| [not_an_interval][exceptions] | Defines [Interval] exception.                                                        |
+| [category_type]         | Defines [class Interval] category type.                                                    |
+| [class Interval]         | Defines a container class of a range of date/time representations.                        |
+| [constant_type]         | Defines [class Interval] constant type.                                                    |
+| [empty_interval][exceptions] | Defines [class Interval] exception.                                                   |
+| [empty_type]            | Defines type to build a default [class Interval] object.                                   |
+| [exception][exceptions] | Defines [class Interval] exception.                                                        |
+| [not_an_interval][exceptions] | Defines [class Interval] exception.                                                  |
 
 ### Member functions
 
@@ -31,18 +31,18 @@ None.
 
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| [category]              | Contains all interval categories.                                                          |
-| [constants]             | Contains all interval constants.                                                           |
+| [category]              | Contains all [class Interval] categories.                                                  |
+| [constants]             | Contains all [class Interval] constants.                                                   |
 
 ### See also
 
 - [calendar]
 - https://en.wikipedia.org/wiki/Interval_(mathematics)
 
-[Interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-Interval
 [calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h
 [category]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-category_type
 [category_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-category_type
+[class Interval]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Interval
 [constant_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-constant_type
 [constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-constant_type
 [empty_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-empty_type
