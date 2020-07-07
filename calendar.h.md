@@ -9,7 +9,7 @@ Utility for [ISO 8601] date/time, period and interval manipulation.
 ### Requirements
 
 - (Mandatory) ```<cstdio>```, ```<cstdlib>```, ```<iostream>```, ```<stdexcept>```, ```<JLC/debug.h>``` and ```<JLC/functions.h>``` must be included.
-- (Optional) ```<cstring>``` enables character sequence functions.
+- (Optional) ```<cstring>``` and ```<ctime>``` enables character sequence and local time functions.
 
 ### Content
 
