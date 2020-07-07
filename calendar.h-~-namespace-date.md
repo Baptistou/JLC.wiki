@@ -9,7 +9,7 @@ Defines the namespace ```date``` and provides types, constants, exceptions and u
 ### Requirements
 
 - (Mandatory) ```<cstdio>```, ```<cstdlib>```, ```<iostream>```, ```<stdexcept>```, ```<JLC/debug.h>``` and ```<JLC/functions.h>``` must be included.
-- (Optional) ```<cstring>``` enables character sequence functions.
+- (Optional) ```<cstring>``` and ```<ctime>``` enables character sequence and local time functions.
 
 ### Member types
 
