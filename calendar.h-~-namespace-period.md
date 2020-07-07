@@ -9,7 +9,7 @@ Defines the namespace ```period``` and provides types, constants, exceptions and
 ### Requirements
 
 - (Mandatory) ```<cstdio>```, ```<cstdlib>```, ```<iostream>```, ```<stdexcept>```, ```<JLC/debug.h>``` and ```<JLC/functions.h>``` must be included.
-- (Optional) ```<cstring>``` enables character sequence functions.
+- (Optional) ```<cstring>``` and ```<ctime>``` enables character sequence and local time functions.
 
 ### Member types
 
