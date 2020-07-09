@@ -12,7 +12,7 @@ An [ISO 8601] valid ```minute_type``` must have a value between 0 and 59, in whi
 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
-| [operator>> <br> operator<<][operators]          | I/O stream operators for calendar types.                          |
+| [operator>> <br> operator<<][operator IO]        | I/O stream operators for calendar types.                          |
 
 ### Examples
 
@@ -50,4 +50,4 @@ int main(){
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
 [class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
-[operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators
+[operator IO]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operator-IO

@@ -53,7 +53,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [minus]                 | Subtract operation on [clock_type] and [datetime_type].                                    |
 | [modulo]                | Modulo operation on [clock_type].                                                          |
 | [multiply]              | Multiply operation on [clock_type] and [datetime_type].                                    |
-| [operator>> <br> operator<<][operators] | I/O stream operators for calendar types.                                   |
+| [operator>> <br> operator<<][operator IO] | I/O stream operators for calendar types.                                 |
 | [period_to_clock]       | Converts a period representation to [clock_type].                                          |
 | [plus]                  | Sum operation on [clock_type] and [datetime_type].                                         |
 | [timezone_to_clock]     | Converts a UTC time zone information to [clock_type].                                      |
@@ -120,7 +120,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 [month]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-month_type
 [month_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-month_type
 [multiply]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-multiply
-[operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators
+[operator IO]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operator-IO
 [period_to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-period_to_clock
 [plus]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-plus
 [second]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-second_type

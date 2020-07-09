@@ -12,7 +12,7 @@ An [ISO 8601] valid ```year_type``` must have a value between 1 and 292277025, i
 
 | Name                                             | Description                                                       |
 |--------------------------------------------------|-------------------------------------------------------------------|
-| [operator>> <br> operator<<][operators]          | I/O stream operators for calendar types.                          |
+| [operator>> <br> operator<<][operator IO]        | I/O stream operators for calendar types.                          |
 
 ### Examples
 
@@ -54,4 +54,4 @@ year = 2012
 [class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
 [debug::verify]: https://github.com/Baptistou/JLC/wiki/debug.h-~-debug-~-verify
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
-[operators]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operators
+[operator IO]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operator-IO
