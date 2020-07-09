@@ -17,14 +17,6 @@ Defines a container class of a date/time representation.
 |-------------------------|--------------------------------------------------------------------------------------------|
 | [(constructor)]         | Constructs a new date.                                                                     |
 | (destructor)            | Destroys a date.                                                                           |
-| [operator bool]         | Returns true if date is not null.                                                          |
-| [operator clock_type]   | Returns date's internal clock.                                                             |
-| [operator datetime_type] | Returns date's internal datetime structure.                                               |
-| [operator=][operator assign] | Assigns a date.                                                                       |
-| [operator<=>][operator compare] | Compares two dates.                                                                |
-| [operator+ <br> operator- <br> operator* <br> operator+= <br> operator-=][operator arithmetic] | Arithmetics with date. |
-| [operator&][operator timezone] | Sets date's time zone.                                                              |
-| [operator>> <br> operator<<][operator IO] | I/O stream operators for dates.                                          |
 | [is_null]               | Returns true if date equals [date::null].                                                  |
 | [is_leap_year]          | Returns true if date is a Gregorian leap year.                                             |
 | [to_clock]              | Returns date's internal clock.                                                             |
@@ -45,6 +37,19 @@ Defines a container class of a date/time representation.
 | [now]                   | Returns current date.                                                                      |
 | [format]                | Returns date as string with the specified format.                                          |
 | [parse]                 | Constructs a new date from string with the specified format.                               |
+
+### Operators
+
+| Name                    | Description                                                                                |
+|-------------------------|--------------------------------------------------------------------------------------------|
+| [operator bool]         | Returns true if date is not null.                                                          |
+| [operator clock_type]   | Returns date's internal clock.                                                             |
+| [operator datetime_type] | Returns date's internal datetime structure.                                               |
+| [operator=][operator assign] | Assigns a date.                                                                       |
+| [operator<=>][operator compare] | Compares two dates.                                                                |
+| [operator+ <br> operator- <br> operator* <br> operator+= <br> operator-=][operator arithmetic] | Arithmetics with date. |
+| [operator&][operator timezone] | Sets date's time zone.                                                              |
+| [operator>> <br> operator<<][operator IO] | I/O stream operators for dates.                                          |
 
 ### See also
 
