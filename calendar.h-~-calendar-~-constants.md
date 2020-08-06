@@ -56,8 +56,8 @@ int main(){
 
 ### See also
 
+- [calendar::typenames]
 - [namespace calendar]
-- [typenames]
 
+[calendar::typenames]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-typenames
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
-[typenames]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-typenames
