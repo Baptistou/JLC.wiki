@@ -29,7 +29,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [minute_type]           | Defines integer type to store the representation of minutes in an hour.                    |
 | [second_type]           | Defines integer type to store the representation of seconds in a minute.                   |
 | [milli_type]            | Defines integer type to store the representation of milliseconds in a second.              |
-| [timezone_type]         | Defines integer type to store UTC time zone information.                                   |
+| [timezone_type]         | Defines integer type to store [UTC time zone] offset.                                      |
 
 ### Member functions
 
@@ -47,7 +47,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [is_leap_year]          | Returns true if the specified year is a Gregorian leap year.                               |
 | [is_nan]                | Returns true if the specified [clock_type] equals ```CLOCK_NAN```.                         |
 | [is_time]               | Returns true if the specified time representation is valid [ISO 8601].                     |
-| [is_timezone]           | Returns true if the specified UTC time zone information is valid [ISO 8601].               |
+| [is_timezone]           | Returns true if the specified [UTC time zone] offset is valid [ISO 8601].                  |
 | [make_datetime]         | Initializes a valid [ISO 8601] [datetime_type] structure.                                  |
 | [make_duration]         | Initializes a [duration_type] structure.                                                   |
 | [minus]                 | Subtract operation on [clock_type] and [datetime_type].                                    |
@@ -56,7 +56,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 | [operator>> <br> operator<<][operator IO] | I/O stream operators for calendar types.                                 |
 | [period_to_clock]       | Converts a period representation to [clock_type].                                          |
 | [plus]                  | Sum operation on [clock_type] and [datetime_type].                                         |
-| [timezone_to_clock]     | Converts a UTC time zone information to [clock_type].                                      |
+| [timezone_to_clock]     | Converts a [timezone_type] to [clock_type].                                                |
 
 ### Member namespaces
 
@@ -80,9 +80,11 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 ### See also
 
 - [ISO 8601]
+- [UTC time zone]
 - [calendar]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[UTC time zone]: https://en.wikipedia.org/wiki/Time_zone
 [calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h
 [clock_to_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_to_datetime
 [clock_to_duration]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_to_duration
