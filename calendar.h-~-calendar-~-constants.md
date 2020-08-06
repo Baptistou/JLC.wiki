@@ -29,7 +29,9 @@ using day_of_week::friday;
 using day_of_week::saturday;
 using day_of_week::sunday;
 using timezone::UTC;
+#ifdef CALENDAR_ENABLE_LOCALTIME
 using timezone::UTCLTZ;
+#endif
 ```
 
 ### Examples
