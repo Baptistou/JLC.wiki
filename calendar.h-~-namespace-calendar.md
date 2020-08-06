@@ -9,7 +9,7 @@ Defines the namespace ```calendar``` and provides types, constants, exceptions a
 ### Requirements
 
 - (Mandatory) ```<cstdio>```, ```<cstdlib>```, ```<iostream>```, ```<stdexcept>```, ```<JLC/debug.h>``` and ```<JLC/functions.h>``` must be included.
-- (Optional) ```<cstring>``` enables character sequence functions.
+- (Optional) ```<cstring>``` and ```<ctime>``` enables character sequence and local time functions.
 
 ### Member types
 
