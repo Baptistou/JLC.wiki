@@ -14,10 +14,10 @@ Returns true if the specified date representation is valid [ISO 8601].
 ### Parameters
 
 (Mandatory)
-- ```year``` --> Gregorian year.
-- ```month``` --> Month of year.
-- ```day``` --> Day of month.
-- ```str``` --> String representation of a date.
+- ```year``` --> Year
+- ```month``` --> Month
+- ```day``` --> Day of month
+- ```str``` --> String representation of a date
 
 ### Return value
 
