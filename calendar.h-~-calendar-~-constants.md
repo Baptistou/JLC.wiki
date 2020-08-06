@@ -34,6 +34,8 @@ using timezone::UTCLTZ;
 
 ### Examples
 
+A typical usage is to ommit the namespace specifier ```calendar::``` when using calendar constants such as below.
+
 ```c++
 #include <JLC/JLC.h>
 using namespace JLC;
