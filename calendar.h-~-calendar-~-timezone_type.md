@@ -14,12 +14,16 @@ For example :
 - ```+1```, ```+10```, ```+123```, ```+1234```, ```-1900```, ```+1900``` are not valid time zone offsets.
 - ```-0500``` is in octal base thus not a valid time zone offset.
 
+### Requirements
+
+```<ctime>``` is required to enable local time zone.
+
 ### Member constants
 
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| ```UTC```          | Represents the zero or zulu [UTC time zone].                                                      |
-| ```UTCLTZ```       | Represents the local machine specific [UTC time zone], which equals to the current time zone plus [Daylight Saving Time]. |
+| ```UTC```          | Represents the zero or zulu [UTC time zone].                                                    |
+| ```UTCLTZ```       | Represents the [UTC time zone] of local machine, which equals to the local time zone plus [Daylight Saving Time]. |
 
 ### Member functions
 
