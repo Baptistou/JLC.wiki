@@ -23,8 +23,8 @@ However, the string representation is always interpreted as decimal, thus ```"-0
 ### Parameters
 
 (Mandatory)
-- ```utctz``` --> [UTC time zone] offset.
-- ```str``` --> String representation of a time zone.
+- ```utctz``` --> [UTC time zone] offset
+- ```str``` --> String representation of a time zone
 
 ### Return value
 
