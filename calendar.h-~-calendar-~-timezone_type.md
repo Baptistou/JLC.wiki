@@ -4,7 +4,7 @@ namespace calendar::timezone { typedef /* implementation defined */ timezone_typ
 
 ### Description
 
-Defines integer type to store [UTC time zone] information.
+Defines integer type to store [UTC time zone] offset.
 
 An [ISO 8601] valid ```timezone_type``` is a signed (+ or -) integer containing 1 to 4 digits, 2 digits representing hour offset in a range from -18 to +18 followed by 2 digits representing minute offset which must equals 00, 15, 30 or 45.
 It can be safely handled as a ```utctz``` parameter such as in [datetime_type][calendar::datetime_type] or [class Date] constructor, otherwise the program is ill-formed.
@@ -62,6 +62,7 @@ Sydney   = 2020-06-19T22:02:27+1000
 - [ISO 8601]
 - [UTC time zone]
 - [calendar::datetime_type]
+- [calendar::is_timezone]
 - [class Date]
 - [namespace calendar]
 
@@ -69,6 +70,7 @@ Sydney   = 2020-06-19T22:02:27+1000
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [UTC time zone]: https://en.wikipedia.org/wiki/Time_zone
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[calendar::is_timezone]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_timezone
 [class Date]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-class-Date
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
 [operator IO]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-operator-IO
