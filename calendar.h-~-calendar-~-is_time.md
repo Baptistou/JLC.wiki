@@ -14,11 +14,11 @@ Returns true if the specified time representation is valid [ISO 8601].
 ### Parameters
 
 (Mandatory)
-- ```hour``` --> Hour in a day.
-- ```min``` --> Minute in a hour.
-- ```sec``` --> Second in a minute.
-- ```milli``` --> Millisecond in a second.
-- ```str``` --> String representation of a time.
+- ```hour``` --> Hour
+- ```min``` --> Minute
+- ```sec``` --> Second
+- ```milli``` --> Millisecond
+- ```str``` --> String representation of a time
 
 ### Return value
 
