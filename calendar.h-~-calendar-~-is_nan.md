@@ -23,7 +23,7 @@ Never throws exception.
 
 ```c++
 #include <iostream>
-#include "JLC.h"
+#include <JLC/JLC.h>
 using namespace JLC;
 
 int main(){
