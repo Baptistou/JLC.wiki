@@ -27,7 +27,7 @@ The maximum value for ```datetime_type``` is ```292277025-08-18T07:12:55.807+000
 | min                | integer from 0 to 59         | Minute                                                           |
 | sec                | integer from 0 to 59         | Second                                                           |
 | milli              | integer from 0 to 999        | Millisecond                                                      |
-| utctz              | integer from -1800 to +1800  | UTC time zone                                                    |
+| utctz              | integer from -1800 to +1800  | [UTC time zone]                                                  |
 
 ### Examples
 
@@ -52,13 +52,17 @@ Week of year = 50
 ### See also
 
 - [ISO 8601]
+- [UTC time zone]
 - [calendar::clock_type]
 - [calendar::duration_type]
+- [calendar::is_datetime]
 - [calendar::make_datetime]
 - [namespace calendar]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[UTC time zone]: https://en.wikipedia.org/wiki/Time_zone
 [calendar::clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
 [calendar::duration_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-duration_type
+[calendar::is_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-is_datetime
 [calendar::make_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_datetime
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
