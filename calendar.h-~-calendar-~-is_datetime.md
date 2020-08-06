@@ -15,16 +15,16 @@ Returns true if the specified date/time representation is valid [ISO 8601].
 ### Parameters
 
 (Mandatory)
-- ```datetime``` --> [datetime_type][calendar::datetime_type] structure.
-- ```year``` --> Gregorian year.
-- ```month``` --> Month in a year.
-- ```day``` --> Day in a month.
-- ```hour``` --> Hour in a day.
-- ```min``` --> Minute in a hour.
-- ```sec``` --> Second in a minute.
-- ```milli``` --> Millisecond in a second.
-- ```utctz``` --> [UTC time zone] offset.
-- ```str``` --> String representation of a date/time.
+- ```datetime``` --> [datetime_type][calendar::datetime_type] structure
+- ```year``` --> Year
+- ```month``` --> Month
+- ```day``` --> Day of month
+- ```hour``` --> Hour
+- ```min``` --> Minute
+- ```sec``` --> Second
+- ```milli``` --> Millisecond
+- ```utctz``` --> [UTC time zone]
+- ```str``` --> String representation of a date/time
 
 ### Return value
 
