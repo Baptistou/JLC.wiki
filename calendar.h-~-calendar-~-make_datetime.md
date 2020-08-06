@@ -16,7 +16,7 @@ Initializes a valid [ISO 8601] [datetime_type][calendar::datetime_type] structur
 - ```min``` --> Minute from 0 to 59
 - ```sec``` --> Second from 0 to 59
 - ```milli``` --> Millisecond from 0 to 999
-- ```utctz``` --> UTC time zone from -1800 to +1800
+- ```utctz``` --> [UTC time zone] offset from -1800 to +1800
 
 ### Return value
 
@@ -49,11 +49,13 @@ Week of year = 50
 ### See also
 
 - [ISO 8601]
+- [UTC time zone]
 - [calendar::datetime_type]
 - [calendar::make_duration]
 - [namespace calendar]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
+[UTC time zone]: https://en.wikipedia.org/wiki/Time_zone
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
 [calendar::make_duration]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-make_duration
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
