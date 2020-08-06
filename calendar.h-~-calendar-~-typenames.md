@@ -44,8 +44,8 @@ int main(){
 
 ### See also
 
+- [calendar::constants]
 - [namespace calendar]
-- [constants]
 
+[calendar::constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-constants
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
-[constants]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-constants
