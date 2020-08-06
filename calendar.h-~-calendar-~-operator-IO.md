@@ -109,7 +109,7 @@ namespace i18n::french {
         case august : return out << "Août";
         case september : return out << "Septembre";
         case october : return out << "Octobre";
-        case november : return out << "Novemre";
+        case november : return out << "Novembre";
         case december : return out << "Décembre";
         default : return out << "(N/A)";}
     }
