@@ -67,7 +67,7 @@ using namespace JLC;
 using calendar::operator<<;
 
 int main(){
-    const Date today = Date(2020,4,1);
+    const Date today = Date::now();
     std::cout << "Today is "
         << today.day_of_week() << " "
         << today.day_of_month() << " "
@@ -80,7 +80,7 @@ int main(){
 Today is Wednesday 1st April 2020
 ```
 
-It is also possible to overload these operators and provides a translation for example.
+It is also possible to overload these operators in order to provide custom formatting or translations for example.
 
 ```c++
 #include <iostream>
