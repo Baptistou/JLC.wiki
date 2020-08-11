@@ -1,0 +1,35 @@
+```c++
+constexpr clock_type plus(const clock_type &left, const clock_type &right) noexcept;
+constexpr clock_type plus(const datetime_type &left, const datetime_type &right) noexcept;
+```
+
+### Description
+
+Sum operation on [clock_type][calendar::clock_type] and [datetime_type][calendar::datetime_type].
+
+### Parameters
+
+(Mandatory)
+- ```left```
+- ```rigth```
+
+### Return value
+
+If ```left``` and ```right``` can be summed without overflow, then returns ```left+right``` else returns ```CLOCK_NAN```.
+If ```left``` and ```right``` are [datetime_type][calendar::datetime_type], then calendar constraints are taken into account.
+
+### Exceptions
+
+Never throws exception.
+
+### See also
+
+- [calendar::clock_type]
+- [calendar::datetime_type]
+- [calendar::minus]
+- [namespace calendar]
+
+[calendar::clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
+[calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[calendar::minus]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-minus
+[namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
