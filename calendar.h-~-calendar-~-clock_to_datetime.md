@@ -28,10 +28,12 @@ Never throws exception.
 - [calendar::clock_type]
 - [calendar::datetime_to_clock]
 - [calendar::datetime_type]
+- [calendar::timezone_type]
 - [namespace calendar]
 
 [ISO 8601]: https://en.wikipedia.org/wiki/ISO_8601
 [calendar::clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-clock_type
 [calendar::datetime_to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_to_clock
 [calendar::datetime_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-datetime_type
+[calendar::timezone_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-calendar-~-timezone_type
 [namespace calendar]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-namespace-calendar
