@@ -37,6 +37,7 @@ Defines a container class of a date/time representation.
 | [now]                   | Returns current date.                                                                      |
 | [format]                | Returns date as string with the specified format.                                          |
 | [parse]                 | Constructs a new date from string with the specified format.                               |
+| [swap]                  | Swaps the contents.                                                                        |
 
 ### Operators
 
@@ -82,6 +83,7 @@ Defines a container class of a date/time representation.
 [operator timezone]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-operator-timezone
 [parse]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-parse
 [second]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-second
+[swap]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-swap
 [timezone]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-timezone
 [to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-to_clock
 [to_datetime]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-date-~-to_datetime
