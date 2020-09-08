@@ -16,7 +16,7 @@ Utility for [ISO 8601] date/time, period and interval manipulation.
 | Name                    | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
 | [class Date]            | Defines a container class of a date/time representation.                                   |
-| [class Interval]        | Defines of a container class of a range of date/time representations.                      |
+| [class Interval]        | Defines a container class of a range of date/time representations.                      |
 | [class Period]          | Defines a container class of a duration/period representation.                             |
 | [exceptions]            | Provides a set of exceptions used within [class Date], [class Interval] and [class Period]. |
 | [macros]                | Provides a set of constants as preprocessor macros.                                        |
