@@ -47,7 +47,7 @@ Defines a container class of a date/time representation.
 | [operator datetime_type] | Returns date's internal datetime structure.                                               |
 | [operator=][operator assign] | Assigns a date.                                                                       |
 | [operator<=>][operator compare] | Compares two dates.                                                                |
-| [operator+ <br> operator- <br> operator* <br> operator+= <br> operator-=][operator arithmetic] | Arithmetics with date. |
+| [operator+ <br> operator- <br> operator* <br> operator+= <br> operator-=][operator arithmetic] | Arithmetics with dates. |
 | [operator&][operator timezone] | Sets date's time zone.                                                              |
 | [operator>> <br> operator<<][operator IO] | I/O stream operators for dates.                                          |
 
