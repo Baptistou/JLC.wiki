@@ -42,6 +42,7 @@ Defines a container class of a duration/period representation.
 | [now]                   | Returns current processor time elapsed since program execution start.                      |
 | [format]                | Returns period as string with the specified format.                                        |
 | [parse]                 | Constructs a new period from string with the specified format.                             |
+| [swap]                  | Swaps the contents.                                                                        |
 
 ### Operators
 
@@ -90,6 +91,7 @@ Defines a container class of a duration/period representation.
 [period::null]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-null_type
 [second]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-second
 [seconds]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-seconds
+[swap]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-swap
 [to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-to_clock
 [to_duration]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-to_duration
 [week]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-period-~-week
