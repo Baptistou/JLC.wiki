@@ -26,6 +26,7 @@ Defines a container class of a range of date/time representations.
 | [end]                   | Returns interval's end date.                                                               |
 | [convex_union]          | Returns the convex union of two intervals.                                                 |
 | [intersect]             | Returns the intersection of two intervals.                                                 |
+| [swap]                  | Swaps the contents.                                                                        |
 
 ### Operators
 
@@ -60,4 +61,5 @@ Defines a container class of a range of date/time representations.
 [operator bool]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-operator-bool
 [operator clock_type]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-operator-clock_type
 [operator equals]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-operator-equals
+[swap]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-swap
 [to_clock]: https://github.com/Baptistou/JLC/wiki/calendar.h-~-interval-~-to_clock
