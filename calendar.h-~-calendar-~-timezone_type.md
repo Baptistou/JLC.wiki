@@ -23,7 +23,7 @@ For example :
 | Name               | Description                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | ```UTC```          | Represents the zero or zulu [UTC time zone].                                                    |
-| ```UTCLTZ```       | Represents the [UTC time zone] of local machine, which equals to the local time zone plus [Daylight Saving Time]. |
+| ```LTZ```          | Represents the local time zone of the machine, which equals to the current [UTC time zone] plus [Daylight Saving Time]. |
 
 ### Member functions
 
@@ -44,7 +44,7 @@ using namespace calendar::timezone;
 
 int main(){
     const Date today = Date::now();
-    std::cout << "Local    = " << (today & UTCLTZ) << std::endl;
+    std::cout << "Local    = " << (today & LTZ) << std::endl;
     std::cout << "London   = " << (today & UTC) << std::endl;
     std::cout << "New York = " << (today & UTC-500) << std::endl;
     std::cout << "Tehran   = " << (today & UTC+330) << std::endl;
