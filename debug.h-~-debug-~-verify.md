@@ -22,7 +22,7 @@ Never throws exception.
 
 ### Examples
 
-In the following example, we loop until user input a valid integer.
+In the following example, we loop until user input is a valid integer.
 
 ```c++
 #include <iostream>
