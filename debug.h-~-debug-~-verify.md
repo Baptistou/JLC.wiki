@@ -14,7 +14,7 @@ Typical usage of this function is to apply user input validation inside a loop.
 
 ### Return value
 
-Returns true if the failbit or badbit of input stream is set else returns false.
+Returns true if input stream has no errors otherwise returns false.
 
 ### Exceptions
 
@@ -32,8 +32,8 @@ int main(){
     int num;
     do{
         std::cout << "num = ";
-        std::cin >> num;
-    }while(!debug::verify(std::cin));
+        std::cin >> num;}
+    while(!debug::verify(std::cin));
     std::cout << num << std::endl;
 }
 ```
