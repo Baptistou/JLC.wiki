@@ -22,7 +22,7 @@ Defines a set of C++ attributes as preprocessor macros in order to be compatible
 
 | Attribute               | Description                                                                                |
 |-------------------------|--------------------------------------------------------------------------------------------|
-| TRIVIAL                 | Specifies that a class/struct defined with non-trivial constructors and destructor does not have any side effects and informs the compiler that variables of this type should be warned about if unused just like variables of fundamental types. |
+| TRIVIAL                 | Specifies that a class/struct is defined with non-trivial constructors and destructor does not have any side effects and informs the compiler that variables of this type should be warned about if unused just like variables of fundamental types. |
 
 ### Function attributes
 
