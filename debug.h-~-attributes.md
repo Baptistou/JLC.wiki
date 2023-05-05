@@ -14,7 +14,7 @@ Defines a set of C++ attributes as preprocessor macros in order to be compatible
 | DEPRECATED              | Specifies that a name is allowed to be used but discouraged because it might be removed or replaced in future releases. |
 | ERROR(message)          | Specifies that a name is not allowed to be used resulting in compilation failure.          |
 | EXPERIMENTAL            | Specifies that a name is allowed to be used but might evolve in future updates.            |
-| GCCATTR(attrib)         | Adds the specified attribute to a name --> expands to ```__attribute__((attrib))``` or ```[[gnu::attrib]]```. |
+| GNUATTRIB(attrib)       | Adds the specified attribute to a name --> expands to ```__attribute__((attrib))``` or ```[[gnu::attrib]]```. |
 | UNUSED                  | Prevents the compiler to emit diagnostic if a name is not used in the program.             |
 | WARNING(message)        | Specifies that a name might be incorrectly used and emits the specified message.           |
 
